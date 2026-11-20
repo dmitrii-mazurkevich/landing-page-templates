@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k59">neomatic - creative 3D agency</title>
+<meta name="description" content="neomatic - creative 3D agency">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #140A2E; --fg: #F4F0FF; --mut: #B5A8DD; --acc: #FFFFFF; --acc-fg: #140A2E; --card: rgba(255,255,255,.06); --line: rgba(255,255,255,.14); --r: 26px; --rb: 999px; --fh: Sora, sans-serif; --fb: Sora, sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+body { background: radial-gradient(90% 60% at 80% 0%, #3B1D7A 0%, #140A2E 60%) fixed, #140A2E; }
+.logo i { width: 30px; height: 30px; border-radius: 50%; background: conic-gradient(#FF7AC6, #7AE7FF, #B69CFF, #FFD27A, #FF7AC6); animation: spin 6s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.sh h2 { font-weight: 800; } .sh h2 em { font-style: normal; background: linear-gradient(90deg, #FF7AC6, #B69CFF, #7AE7FF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero { position: relative; min-height: min(90vh, 780px); display: grid; align-items: center; overflow: hidden; }
+.hero h1 { font: 800 clamp(44px, 7vw, 104px)/.98 var(--fh); letter-spacing: -.04em; max-width: 12ch; position: relative; z-index: 2; }
+.hero h1 em { font-style: normal; background: linear-gradient(90deg, #FF7AC6, #B69CFF, #7AE7FF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero p { color: var(--mut); max-width: 44ch; margin: 18px 0 24px; position: relative; z-index: 2; }
+.search { display: flex; gap: 8px; align-items: center; max-width: 520px; background: rgba(255,255,255,.08); border: 1px solid var(--line); border-radius: 999px; padding: 6px 6px 6px 20px; position: relative; z-index: 2; backdrop-filter: blur(10px); }
+.search input { flex: 1; border: 0; background: none; color: var(--fg); font: 500 1rem var(--fb); outline: none; min-width: 0; }
+.search input::placeholder { color: var(--mut); }
+.shapes { position: absolute; inset: 0; pointer-events: none; }
+.sh3 { position: absolute; transform: translate(calc(var(--mx, 0) * var(--d)), calc(var(--my, 0) * var(--d))); transition: transform .4s cubic-bezier(.2,.7,.2,1); }
+.sh3 > i { display: block; animation: fl 7s ease-in-out infinite var(--dl, 0s); }
+@keyframes fl { 50% { transform: translateY(-18px) rotate(8deg); } }
+.ball > i { width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 30% 28%, #fff 0, var(--c1) 22%, var(--c2) 70%, #1B0D42 100%); box-shadow: 0 30px 60px -20px var(--c2); }
+.ring > i { width: 100%; height: 100%; border-radius: 50%; border: calc(var(--s) * .16) solid transparent; background: linear-gradient(#0000, #0000) padding-box, conic-gradient(from 90deg, #FF7AC6, #B69CFF, #7AE7FF, #FFD27A, #FF7AC6) border-box; transform: rotateX(62deg); box-shadow: 0 0 40px rgba(182,156,255,.3); }
+.cube > i { width: 100%; height: 100%; border-radius: 22%; background: linear-gradient(145deg, #FFE1A0, #FF8A4C 60%, #B84A1A); transform: rotate(18deg); box-shadow: inset -10px -14px 24px rgba(0,0,0,.25), 0 30px 50px -24px #FF8A4C; }
+.pill > i { width: 100%; height: 100%; border-radius: 999px; background: linear-gradient(160deg, #7AE7FF, #3B7BFF 70%, #1B2A80); transform: rotate(-30deg); box-shadow: inset -8px -10px 20px rgba(0,0,0,.25); }
+.cards { display: grid; gap: 14px; }
+@media (min-width: 900px) { .cards { grid-template-columns: repeat(4, 1fr); } }
+.cd { background: var(--card); border: 1px solid var(--line); border-radius: 26px; padding: 22px; min-height: 250px; display: grid; align-content: space-between; backdrop-filter: blur(12px); transform: perspective(800px) rotateX(var(--ry, 0deg)) rotateY(var(--rx, 0deg)); transition: transform .25s, border-color .3s, opacity .3s; }
+.cd:hover { border-color: var(--cc); }
+.cd.is-off { opacity: .2; }
+.cd .ic { width: 72px; height: 72px; border-radius: 22px; background: radial-gradient(circle at 30% 26%, #fff 0, var(--cc) 30%, #3B1D7A 110%); box-shadow: 0 20px 30px -14px var(--cc); display: grid; place-items: center; font: 800 1.6rem var(--fh); color: #140A2E; }
+.cd b { font: 700 1.2rem var(--fh); } .cd span { color: var(--mut); font-size: .92rem; }
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+@media (min-width: 900px) { .stats { grid-template-columns: repeat(4, 1fr); } }
+.stats div { border-radius: 22px; border: 1px solid var(--line); padding: 22px; background: var(--card); }
+.stats b { display: block; font: 800 clamp(34px, 4vw, 52px)/1 var(--fh); background: linear-gradient(90deg, #FF7AC6, #7AE7FF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.stats span { color: var(--mut); }
+.prj { display: grid; gap: 14px; }
+@media (min-width: 900px) { .prj { grid-template-columns: repeat(3, 1fr); } }
+.pj { border-radius: 26px; overflow: hidden; border: 1px solid var(--line); background: var(--card); cursor: pointer; text-align: left; color: inherit; font: inherit; padding: 0; transition: transform .35s; }
+.pj:hover { transform: translateY(-8px); }
+.pj .im { display: block; aspect-ratio: 16 / 11; background: var(--g); position: relative; overflow: hidden; }
+.pj .im::before { content: ""; position: absolute; width: 46%; aspect-ratio: 1; left: 27%; top: 20%; border-radius: 50%; background: radial-gradient(circle at 30% 28%, rgba(255,255,255,.9), rgba(255,255,255,.1) 60%); animation: fl 6s ease-in-out infinite; }
+.pj .im::after { content: ""; position: absolute; left: 10%; right: 10%; bottom: 10%; height: 14%; border-radius: 12px; background: rgba(255,255,255,.25); backdrop-filter: blur(6px); }
+.pj div { padding: 18px; } .pj b { font: 700 1.15rem var(--fh); display: block; } .pj small { color: var(--mut); }
+.end { border-radius: 34px; padding: clamp(28px, 5vw, 64px); background: linear-gradient(135deg, #5B2BE0, #9B3BD8 50%, #FF7AC6); display: grid; gap: 18px; position: relative; overflow: hidden; }
+.end h2 { font: 800 clamp(34px, 5vw, 70px)/1 var(--fh); max-width: 14ch; }
+.end::after { content: ""; position: absolute; right: -60px; bottom: -60px; width: 300px; aspect-ratio: 1; border-radius: 50%; border: 40px solid rgba(255,255,255,.15); animation: spin 20s linear infinite; }
+dialog.mdl { background: #1E1145; color: var(--fg); border-radius: 24px; } .fm input, .fm textarea, .fm select { border-color: var(--line); background: rgba(255,255,255,.05); color: var(--fg); } .fm select option { color: #140A2E; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top"><i></i>neomatic</a>
+  <nav class="nav" data-nav><a href="#services"><span data-t="k1">Services</span></a><a href="#work"><span data-t="k2">Projects</span></a><a href="#about"><span data-t="k3">About</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k4">Get a quote</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k5"><span></span></button></div>
+</header>
+<main id="top">
+<section class="hero" data-par><div class="shapes" aria-hidden="true">
+  <span class="sh3 ball" style="--d:30px;right:8%;top:14%;width:clamp(120px,16vw,240px);height:clamp(120px,16vw,240px);--c1:#FFB3E2;--c2:#C03BD8"><i></i></span>
+  <span class="sh3 ring" style="--d:-40px;--s:clamp(140px,18vw,260px);right:24%;top:46%;width:var(--s);height:var(--s);--dl:-2s"><i></i></span>
+  <span class="sh3 cube" style="--d:20px;right:4%;bottom:12%;width:clamp(80px,10vw,150px);height:clamp(80px,10vw,150px);--dl:-4s"><i></i></span>
+  <span class="sh3 pill" style="--d:-24px;right:40%;top:10%;width:clamp(60px,8vw,110px);height:clamp(130px,16vw,220px);--dl:-1s"><i></i></span>
+  <span class="sh3 ball" style="--d:50px;right:46%;bottom:8%;width:60px;height:60px;--c1:#B5F5FF;--c2:#2B8BFF;--dl:-3s"><i></i></span>
+</div><div class="w">
+  <h1 class="rv"><span data-th="k6">Ideas into <em>amazing</em> experiences</span></h1>
+  <p class="rv d1" data-t="k7">We design, animate and build digital products that turn people into customers. Strategy, 3D, video and code under one roof.</p>
+  <label class="search rv d2"><input type="search" data-q placeholder="What do you need? Try &quot;video&quot; or &quot;3D&quot;" data-ta="placeholder:k8"><a class="btn btn--s" href="#services"><span data-t="k9">Find</span></a></label>
+</div></section>
+<section class="w sec" id="services"><div class="sh rv"><span class="k" data-t="k10">Our services</span><h2 data-th="k11">What we <em>do</em></h2><p data-t="k12">Type in the search above and the cards below react. Move the mouse over a card.</p></div>
+  <div class="cards"><div class="cd rv" style="--cc:#FF7AC6" data-kw="graphic design графический дизайн g" data-tilt3><span class="ic">G</span><span><b data-t="k13">Graphic design</b><br><span data-t="k14">Identity, packaging and posters.</span></span></div><div class="cd rv d1" style="--cc:#7AE7FF" data-kw="video production видеопродакшн v видео video" data-tilt3><span class="ic">V</span><span><b data-t="k15">Video production</b><br><span data-t="k16">Ads, reels and product films.</span></span></div><div class="cd rv d2" style="--cc:#B69CFF" data-kw="web development веб-разработка w" data-tilt3><span class="ic">W</span><span><b data-t="k17">Web development</b><br><span data-t="k18">Sites and landing pages that move.</span></span></div><div class="cd rv d3" style="--cc:#FFD27A" data-kw="3d and motion 3d и моушн m 3d" data-tilt3><span class="ic">M</span><span><b data-t="k19">3D and motion</b><br><span data-t="k20">Objects, scenes and animation.</span></span></div></div></section>
+<section class="w sec" id="about"><div class="stats"><div class="rv"><b>150+</b><span data-t="k21">happy clients</span></div><div class="rv d1"><b>300+</b><span data-t="k22">projects done</span></div><div class="rv d2"><b>5+</b><span data-t="k23">years of experience</span></div><div class="rv d3"><b>100%</b><span data-t="k24">client satisfaction</span></div></div></section>
+<section class="w sec" id="work"><div class="sh rv"><span class="k" data-t="k25">Recent projects</span><h2 data-th="k26">Made to <em>move</em></h2></div>
+  <div class="prj"><button class="pj rv" type="button" data-open="#order" style="--g:linear-gradient(135deg,#5B2BE0,#FF7AC6)"><span class="im" aria-hidden="true"></span><div><b data-t="k27">Aurora bank app</b><small><span data-t="k28">web, motion</span></small></div></button><button class="pj rv d1" type="button" data-open="#order" style="--g:linear-gradient(135deg,#00B3C7,#B69CFF)"><span class="im" aria-hidden="true"></span><div><b data-t="k29">Bloom cosmetics</b><small><span data-t="k30">packaging, 3D</span></small></div></button><button class="pj rv d2" type="button" data-open="#order" style="--g:linear-gradient(135deg,#FF8A4C,#FFD27A)"><span class="im" aria-hidden="true"></span><div><b data-t="k31">Volt scooters</b><small><span data-t="k32">video, web</span></small></div></button></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k33">Questions</span><h2 data-th="k34">How we <em>work</em></h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k35">How long does a project take?</span></summary><p data-t="k36">A landing with 3D takes three to four weeks, a full identity six to eight.</p></details><details class="rv"><summary><span data-t="k37">Can you work with our team?</span></summary><p data-t="k38">Yes, we join your designers and developers or take the whole project.</p></details><details class="rv"><summary><span data-t="k39">Do you make 3D for print?</span></summary><p data-t="k40">Yes, renders for posters and packaging in any size.</p></details></div></section>
+<section class="w sec"><div class="end rv"><h2><span data-t="k41">Bring your vision to life</span></h2><p data-t="k42">Creative solutions for a digital future. Tell us about the project.</p><p><button class="btn" type="button" data-open="#order"><span data-t="k43">Get started</span></button></p></div></section>
+</main>
+<footer class="w ft"><span>© 2026 neomatic studio</span><span><span data-th="k44">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k45">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k46">Tell us about the project</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k47">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k48">Service</span> <small><span data-t="k49">optional</span></small></span><select name="service"><option value="0" data-t="k50">Graphic design</option><option value="1" data-t="k51">Video production</option><option value="2" data-t="k52">Web development</option><option value="3" data-t="k53">3D and motion</option></select></label>
+        <label><span><span data-t="k54">Comment</span> <small><span data-t="k55">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k56"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k57">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k58">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<script>(function(){var hero=document.querySelector('[data-par]');addEventListener('pointermove',function(e){hero.style.setProperty('--mx',(e.clientX/innerWidth-.5).toFixed(3));hero.style.setProperty('--my',(e.clientY/innerHeight-.5).toFixed(3));},{passive:true});
+document.querySelectorAll('[data-tilt3]').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--rx',((e.clientX-r.left)/r.width-.5)*14+'deg');c.style.setProperty('--ry',-((e.clientY-r.top)/r.height-.5)*14+'deg');});c.addEventListener('pointerleave',function(){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg');});});
+var q=document.querySelector('[data-q]');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase();document.querySelectorAll('[data-kw]').forEach(function(c){c.classList.toggle('is-off',!!v&&c.getAttribute('data-kw').indexOf(v)<0);});});})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k60">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Услуги","k2":"Проекты","k3":"О нас","k4":"Узнать цену","k5":"Меню","k6":"Идеи в <em>яркие</em> впечатления","k7":"Проектируем, анимируем и разрабатываем цифровые продукты, которые превращают людей в клиентов. Стратегия, 3D, видео и код под одной крышей.","k8":"Что нужно? Попробуйте «видео» или «3D»","k9":"Найти","k10":"Наши услуги","k11":"Что мы <em>делаем</em>","k12":"Начните печатать в поиске выше, и карточки ниже отреагируют. Наведите мышь на карточку.","k13":"Графический дизайн","k14":"Айдентика, упаковка и плакаты.","k15":"Видеопродакшн","k16":"Реклама, рилсы и фильмы о продукте.","k17":"Веб-разработка","k18":"Сайты и лендинги, которые двигаются.","k19":"3D и моушн","k20":"Объекты, сцены и анимация.","k21":"довольных клиентов","k22":"проектов сделано","k23":"лет опыта","k24":"клиентов довольны","k25":"Свежие проекты","k26":"Сделано, чтобы <em>двигаться</em>","k27":"Приложение банка «Аврора»","k28":"веб, моушн","k29":"Косметика Bloom","k30":"упаковка, 3D","k31":"Самокаты Volt","k32":"видео, веб","k33":"Вопросы","k34":"Как мы <em>работаем</em>","k35":"Сколько длится проект?","k36":"Лендинг с 3D занимает три-четыре недели, полная айдентика шесть-восемь.","k37":"Можете работать с нашей командой?","k38":"Да, подключаемся к вашим дизайнерам и разработчикам или берём проект целиком.","k39":"Делаете 3D для печати?","k40":"Да, рендеры для плакатов и упаковки в любом размере.","k41":"Оживим вашу идею","k42":"Креативные решения для цифрового будущего. Расскажите о проекте.","k43":"Начать","k44":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k45":"Закрыть","k46":"Расскажите о проекте","k47":"Телефон или мессенджер","k48":"Услуга","k49":"необязательно","k50":"Графический дизайн","k51":"Видеопродакшн","k52":"Веб-разработка","k53":"3D и моушн","k54":"Комментарий","k55":"необязательно","k56":"Пара слов о задаче","k57":"Отправить заявку","k58":"Спасибо! Перезвоним в течение 15 минут.","k59":"neomatic - креативное 3D-агентство","k60":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

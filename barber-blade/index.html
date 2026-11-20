@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k81">Blade &amp; Beard - barbershop</title>
+<meta name="description" content="Blade &amp; Beard - barbershop">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #111111; --fg: #F2EFEA; --mut: #9B958C; --acc: #C9A45C; --acc-fg: #111; --card: #191919; --line: #2B2B2B; --r: 4px; --fh: Oswald, sans-serif; --fb: Inter, sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+body { background-color: #111; background-image: linear-gradient(#1E1E1E 1px, transparent 1px), linear-gradient(90deg, #1E1E1E 1px, transparent 1px); background-size: 80px 80px; }
+.logo { font: 700 1.3rem var(--fh); text-transform: uppercase; letter-spacing: .06em; } .logo em { font-style: normal; color: var(--acc); }
+.btn { text-transform: uppercase; letter-spacing: .12em; font: 500 .82rem var(--fb); }
+.sh h2 { text-transform: uppercase; font-weight: 700; } .sh h2 em { font-style: normal; color: var(--acc); }
+.hero { display: grid; gap: 26px; align-items: center; padding-block: 30px 50px; }
+@media (min-width: 960px) { .hero { grid-template-columns: 1fr 1fr; } }
+.hero h1 { font: 700 clamp(52px, 9vw, 130px)/.9 var(--fh); text-transform: uppercase; }
+.hero h1 em { font-style: normal; color: var(--acc); display: block; }
+.hero p { color: var(--mut); max-width: 42ch; margin: 18px 0 24px; }
+.hero .pic { position: relative; aspect-ratio: 4 / 3; border: 1px solid var(--line); padding: 10px; }
+.hero .pic img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(.3) contrast(1.05); }
+.pole { position: absolute; right: -12px; top: 30px; width: 24px; height: 140px; border-radius: 12px; background: repeating-linear-gradient(45deg, #fff 0 10px, #C0392B 10px 20px, #fff 20px 30px, #2C5AA0 30px 40px); background-size: 100% 56px; animation: pole 2s linear infinite; border: 3px solid #C9A45C; }
+@keyframes pole { to { background-position: 0 56px; } }
+.tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+@media (min-width: 900px) { .tiles { grid-template-columns: repeat(4, 1fr); } }
+.tl { position: relative; aspect-ratio: 1; overflow: hidden; border: 0; padding: 0; background: #111; cursor: pointer; color: #fff; text-align: left; font: inherit; }
+.tl img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) brightness(.75); transition: filter .5s, transform 1s; }
+.tl:hover img { filter: none; transform: scale(1.06); }
+.tl span { position: absolute; left: 14px; right: 14px; bottom: 12px; display: flex; justify-content: space-between; align-items: end; gap: 8px; }
+.tl b { font: 500 1.05rem/1.1 var(--fh); text-transform: uppercase; letter-spacing: .03em; }
+.tl em { font-style: normal; background: var(--acc); color: #111; padding: 3px 8px; font-weight: 600; font-size: .86rem; }
+.tl i { position: absolute; top: 12px; left: 14px; font: 500 .74rem var(--fh); color: var(--acc); font-style: normal; letter-spacing: .1em; }
+dialog.cut { width: min(760px, calc(100% - 24px)); background: #191919; color: var(--fg); border-radius: 4px; }
+.cut .mdl__in { display: grid; gap: 18px; } @media (min-width: 700px) { .cut .mdl__in { grid-template-columns: 1fr 1fr; align-items: center; } }
+.cut img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.cut h2 { font: 700 2rem var(--fh); text-transform: uppercase; } .cut .pr { font: 700 2.4rem var(--fh); color: var(--acc); }
+.slots { display: flex; gap: 8px; flex-wrap: wrap; }
+.slots button { border: 1px solid var(--line); background: var(--card); color: var(--fg); padding: 12px 16px; cursor: pointer; font: 600 .95rem var(--fb); transition: background .2s, border-color .2s; }
+.slots button:hover { border-color: var(--acc); } .slots button:disabled { opacity: .3; text-decoration: line-through; cursor: not-allowed; }
+.masters { display: grid; gap: 14px; }
+@media (min-width: 900px) { .masters { grid-template-columns: repeat(3, 1fr); } }
+.ms { border: 1px solid var(--line); background: var(--card); padding: 22px; display: grid; gap: 6px; transition: border-color .3s; } .ms:hover { border-color: var(--acc); }
+.ms b { font: 700 1.4rem var(--fh); text-transform: uppercase; } .ms span { color: var(--mut); } .ms em { font-style: normal; color: var(--acc); }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top">Blade <em>&amp;</em> Beard</a>
+  <nav class="nav" data-nav><a href="#cuts"><span data-t="k1">Haircuts</span></a><a href="#today"><span data-t="k2">Today</span></a><a href="#masters"><span data-t="k3">Barbers</span></a><a href="#contact"><span data-t="k4">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k5">Book</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k6"><span></span></button></div>
+</header>
+<main id="top">
+<section class="w hero">
+  <div class="rv"><h1><span data-th="k7">Sharp<em>since 2015</em></span></h1>
+    <p data-t="k8">A barbershop for men and boys: haircuts, beards and a royal shave. Hot towels, good coffee and no waiting if you book online.</p>
+    <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="button" data-open="#order"><span data-t="k9">Book a chair</span></button><a class="btn btn--o" href="#cuts"><span data-t="k10">12 haircuts</span></a></p></div>
+  <div class="pic rv d1"><img src="../_img/ba-1.webp" srcset="../_img/ba-1-sm.webp 700w, ../_img/ba-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Barbershop" loading="lazy" decoding="async"><span class="pole" aria-hidden="true"></span></div>
+</section>
+<section class="w sec" id="cuts"><div class="sh rv"><span class="k" data-t="k11">Menu</span><h2 data-th="k12">Twelve <em>haircuts</em></h2><p data-t="k13">Tap a tile: a card with the price opens and you can book exactly this haircut.</p></div>
+  <div class="tiles"><button class="tl" type="button" data-cut="0"><img src="../_img/ba-10.webp" srcset="../_img/ba-10-sm.webp 700w, ../_img/ba-10.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>01</i><span><b data-t="k14">Classic pompadour</b><em>$35</em></span></button><button class="tl" type="button" data-cut="1"><img src="../_img/ba-6.webp" srcset="../_img/ba-6-sm.webp 700w, ../_img/ba-6.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>02</i><span><b data-t="k15">Beard sculpt</b><em>$25</em></span></button><button class="tl" type="button" data-cut="2"><img src="../_img/ba-11.webp" srcset="../_img/ba-11-sm.webp 700w, ../_img/ba-11.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>03</i><span><b data-t="k16">Skin fade</b><em>$30</em></span></button><button class="tl" type="button" data-cut="3"><img src="../_img/ba-12.webp" srcset="../_img/ba-12-sm.webp 700w, ../_img/ba-12.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>04</i><span><b data-t="k17">Textured crop</b><em>$30</em></span></button><button class="tl" type="button" data-cut="4"><img src="../_img/ba-3.webp" srcset="../_img/ba-3-sm.webp 700w, ../_img/ba-3.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>05</i><span><b data-t="k18">Wash and style</b><em>$15</em></span></button><button class="tl" type="button" data-cut="5"><img src="../_img/ba-5.webp" srcset="../_img/ba-5-sm.webp 700w, ../_img/ba-5.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>06</i><span><b data-t="k19">Razor line-up</b><em>$15</em></span></button><button class="tl" type="button" data-cut="6"><img src="../_img/ba-9.webp" srcset="../_img/ba-9-sm.webp 700w, ../_img/ba-9.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>07</i><span><b data-t="k20">Beard trim</b><em>$20</em></span></button><button class="tl" type="button" data-cut="7"><img src="../_img/ba-8.webp" srcset="../_img/ba-8-sm.webp 700w, ../_img/ba-8.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>08</i><span><b data-t="k21">Scissor cut</b><em>$35</em></span></button><button class="tl" type="button" data-cut="8"><img src="../_img/ba-7.webp" srcset="../_img/ba-7-sm.webp 700w, ../_img/ba-7.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>09</i><span><b data-t="k22">Father and son</b><em>$50</em></span></button><button class="tl" type="button" data-cut="9"><img src="../_img/ba-13.webp" srcset="../_img/ba-13-sm.webp 700w, ../_img/ba-13.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>10</i><span><b data-t="k23">Buzz cut</b><em>$18</em></span></button><button class="tl" type="button" data-cut="10"><img src="../_img/ba-2.webp" srcset="../_img/ba-2-sm.webp 700w, ../_img/ba-2.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>11</i><span><b data-t="k24">Royal shave</b><em>$30</em></span></button><button class="tl" type="button" data-cut="11"><img src="../_img/ba-14.webp" srcset="../_img/ba-14-sm.webp 700w, ../_img/ba-14.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>12</i><span><b data-t="k25">Full service</b><em>$60</em></span></button></div></section>
+<section class="w sec" id="today"><div class="sh rv"><span class="k" data-t="k26">Today</span><h2 data-th="k27">Free <em>slots</em></h2><p data-t="k28">Crossed-out time is booked. Tap a free slot to book it.</p></div>
+  <div class="slots rv"><button type="button" data-slot="10:00">10:00</button><button type="button" data-slot="10:45" disabled>10:45</button><button type="button" data-slot="11:30">11:30</button><button type="button" data-slot="12:15" disabled>12:15</button><button type="button" data-slot="13:00" disabled>13:00</button><button type="button" data-slot="14:30">14:30</button><button type="button" data-slot="15:15">15:15</button><button type="button" data-slot="16:00">16:00</button><button type="button" data-slot="16:45" disabled>16:45</button><button type="button" data-slot="17:30">17:30</button><button type="button" data-slot="18:15">18:15</button><button type="button" data-slot="19:00">19:00</button></div></section>
+<section class="w sec" id="masters"><div class="sh rv"><span class="k" data-t="k29">Barbers</span><h2 data-th="k30">Three <em>chairs</em></h2></div>
+  <div class="masters"><div class="ms rv"><b data-t="k31">Giorgi</b><span data-t="k32">fades and short cuts</span><em><span data-t="k33">11 years</span></em></div><div class="ms rv d1"><b data-t="k34">Luka</b><span data-t="k35">beards and royal shave</span><em><span data-t="k36">8 years</span></em></div><div class="ms rv d2"><b data-t="k37">Sandro</b><span data-t="k38">scissor cuts and long hair</span><em><span data-t="k39">6 years</span></em></div></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k40">Questions</span><h2 data-th="k41">Good to <em>know</em></h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k42">Can I come without booking?</span></summary><p data-t="k43">Yes, if a chair is free. With a booking you never wait.</p></details><details class="rv"><summary><span data-t="k44">Do you cut children?</span></summary><p data-t="k45">From 5 years old. The &quot;father and son&quot; package is the most popular on Saturdays.</p></details><details class="rv"><summary><span data-t="k46">How do I pay?</span></summary><p data-t="k47">Card or cash after the visit. Gift cards at the bar.</p></details></div></section>
+<section class="w sec" id="contact"><div class="sh rv"><span class="k" data-t="k48">Contacts</span><h2 data-th="k49">On the <em>corner</em></h2></div>
+  <div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k50">Address</span></dt><dd><span data-t="k51">1 Barber Corner, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k52">Phone</span></dt><dd>+995 555 15 15 15</dd></div>
+  <div><dt><span data-t="k53">Hours</span></dt><dd><span data-t="k54">Every day, 10:00-20:00</span></dd></div>
+  
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k55">Book a chair</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Aghmashenebeli%20Avenue%2C%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></section>
+</main>
+<footer class="w ft"><span>© 2026 Blade &amp; Beard</span><span><span data-th="k56">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl cut" id="cut" aria-labelledby="cut-t"><div class="mdl__in"><button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k57">×</button><img src="" alt="" data-ci><div><h2 id="cut-t" data-ct></h2><p class="pr" data-cp></p><p data-cd style="color:var(--mut);margin:10px 0 18px"></p><button class="btn" type="button" data-open="#order" data-close data-cb><span data-t="k58">Book this haircut</span></button></div></div></dialog>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k59">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k60">Book a chair</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k61">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k62">Service</span> <small><span data-t="k63">optional</span></small></span><select name="service"><option value="0" data-t="k64">Classic pompadour</option><option value="1" data-t="k65">Beard sculpt</option><option value="2" data-t="k66">Skin fade</option><option value="3" data-t="k67">Textured crop</option><option value="4" data-t="k68">Wash and style</option><option value="5" data-t="k69">Razor line-up</option><option value="6" data-t="k70">Beard trim</option><option value="7" data-t="k71">Scissor cut</option><option value="8" data-t="k72">Father and son</option><option value="9" data-t="k73">Buzz cut</option><option value="10" data-t="k74">Royal shave</option><option value="11" data-t="k75">Full service</option></select></label>
+        <label><span><span data-t="k76">Comment</span> <small><span data-t="k77">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k78"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k79">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k80">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<script>(function(){var C=[["ba-10","Classic pompadour","Классический помпадур",35,"Volume on top, a clean fade on the sides.","Объём сверху, чистый переход по бокам."],["ba-6","Beard sculpt","Скульптура бороды",25,"Shape, line-up and hot towel.","Форма, контур и горячее полотенце."],["ba-11","Skin fade","Скин-фейд",30,"From zero to the length you want, seamless.","От нуля до нужной длины без ступенек."],["ba-12","Textured crop","Текстурный кроп",30,"Short fringe and texture, easy in the morning.","Короткая чёлка и текстура, легко утром."],["ba-3","Wash and style","Мытьё и укладка",15,"Wash, blow-dry and a product that holds.","Мытьё, сушка и средство, которое держит."],["ba-5","Razor line-up","Контур бритвой",15,"Sharp edges with a straight razor.","Чёткие края опасной бритвой."],["ba-9","Beard trim","Стрижка бороды",20,"Length and shape with scissors.","Длина и форма ножницами."],["ba-8","Scissor cut","Стрижка ножницами",35,"For longer hair and a natural look.","Для длинных волос и естественного вида."],["ba-7","Father and son","Отец и сын",50,"Two cuts at the same time, two barbers.","Две стрижки одновременно, два мастера."],["ba-13","Buzz cut","Под машинку",18,"One length, ten minutes.","Одна длина, десять минут."],["ba-2","Royal shave","Королевское бритьё",30,"Hot towels, a straight razor and a balm.","Горячие полотенца, опасная бритва и бальзам."],["ba-14","Full service","Полный сервис",60,"Haircut, beard, shave and a coffee.","Стрижка, борода, бритьё и кофе."]],d=document.getElementById('cut');
+document.querySelectorAll('[data-cut]').forEach(function(b){b.addEventListener('click',function(){var i=+b.getAttribute('data-cut'),c=C[i],ru=window.TPL&&TPL.lang()==='ru';d.querySelector('[data-ci]').src='../_img/'+c[0]+'.webp';d.querySelector('[data-ct]').textContent=ru?c[2]:c[1];d.querySelector('[data-cp]').textContent='$'+c[3];d.querySelector('[data-cd]').textContent=ru?c[5]:c[4];d.querySelector('[data-cb]').setAttribute('data-pick',i);d.showModal();});});
+document.addEventListener('click',function(e){var b=e.target.closest('#cut [data-open]');if(b)d.close();},true);
+document.querySelectorAll('[data-slot]').forEach(function(b){b.addEventListener('click',function(){var m=document.querySelector('#order textarea');if(m)m.value=(window.TPL&&TPL.lang()==='ru'?'Сегодня в ':'Today at ')+b.getAttribute('data-slot');document.getElementById('order').showModal();});});})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k82">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Стрижки","k2":"Сегодня","k3":"Мастера","k4":"Контакты","k5":"Записаться","k6":"Меню","k7":"Чётко<em>с 2015</em>","k8":"Барбершоп для мужчин и мальчиков: стрижки, бороды и королевское бритьё. Горячие полотенца, хороший кофе и без ожидания, если записаться онлайн.","k9":"Записаться","k10":"12 стрижек","k11":"Меню","k12":"Двенадцать <em>стрижек</em>","k13":"Нажмите на плитку: откроется карточка с ценой, и можно записаться именно на эту стрижку.","k14":"Классический помпадур","k15":"Скульптура бороды","k16":"Скин-фейд","k17":"Текстурный кроп","k18":"Мытьё и укладка","k19":"Контур бритвой","k20":"Стрижка бороды","k21":"Стрижка ножницами","k22":"Отец и сын","k23":"Под машинку","k24":"Королевское бритьё","k25":"Полный сервис","k26":"Сегодня","k27":"Свободное <em>время</em>","k28":"Зачёркнутое время занято. Нажмите на свободное, чтобы записаться.","k29":"Мастера","k30":"Три <em>кресла</em>","k31":"Гиорги","k32":"фейды и короткие стрижки","k33":"11 лет","k34":"Лука","k35":"бороды и королевское бритьё","k36":"8 лет","k37":"Сандро","k38":"ножницы и длинные волосы","k39":"6 лет","k40":"Вопросы","k41":"Полезно <em>знать</em>","k42":"Можно прийти без записи?","k43":"Да, если есть свободное кресло. С записью не ждёте никогда.","k44":"Стрижёте детей?","k45":"С 5 лет. Пакет «отец и сын» самый популярный по субботам.","k46":"Как оплатить?","k47":"Картой или наличными после визита. Подарочные карты у бара.","k48":"Контакты","k49":"На <em>углу</em>","k50":"Адрес","k51":"Барбер-угол, 1, Тбилиси","k52":"Телефон","k53":"Часы работы","k54":"Каждый день, 10:00-20:00","k55":"Записаться","k56":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k57":"Закрыть","k58":"Записаться на эту стрижку","k59":"Закрыть","k60":"Запись","k61":"Телефон или мессенджер","k62":"Услуга","k63":"необязательно","k64":"Классический помпадур","k65":"Скульптура бороды","k66":"Скин-фейд","k67":"Текстурный кроп","k68":"Мытьё и укладка","k69":"Контур бритвой","k70":"Стрижка бороды","k71":"Стрижка ножницами","k72":"Отец и сын","k73":"Под машинку","k74":"Королевское бритьё","k75":"Полный сервис","k76":"Комментарий","k77":"необязательно","k78":"Пара слов о задаче","k79":"Отправить заявку","k80":"Спасибо! Перезвоним в течение 15 минут.","k81":"Blade & Beard - барбершоп","k82":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

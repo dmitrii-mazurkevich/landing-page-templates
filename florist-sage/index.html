@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k86">Sage - flower studio of Anna Belova</title>
+<meta name="description" content="Sage - flower studio of Anna Belova">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&family=Marck+Script&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --cream: #F5EFE6; --cream2: #EDE4D6; --sage: #6E7B5E; --sage2: #5B6750; --terra: #B8735A; --ink: #2E2A24; --muted: #7A7064; }
+body { background: var(--cream); color: var(--ink); font: 400 16px/1.7 "Manrope", sans-serif; }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(18px, 5vw, 56px); }
+.serif { font-family: "Cormorant Garamond", serif; }
+.cap { font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; color: var(--terra); font-weight: 600; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; border: 1px solid var(--ink); color: var(--ink); background: transparent; text-decoration: none; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; cursor: pointer; transition: background .3s, color .3s; }
+.btn:hover { background: var(--ink); color: var(--cream); }
+.btn--light { border-color: var(--cream); color: var(--cream); } .btn--light:hover { background: var(--cream); color: var(--sage2); }
+/* header */
+.hd { display: flex; align-items: center; gap: 24px; min-height: 96px; }
+.mark { width: 64px; height: 64px; border: 1px solid var(--muted); border-radius: 50%; display: grid; place-items: center; color: var(--sage); flex: none; }
+.mark svg { width: 30px; }
+.nav { display: none; gap: 34px; font-size: .74rem; letter-spacing: .2em; text-transform: uppercase; }
+.nav a { text-decoration: none; } .nav a:hover { color: var(--terra); }
+.hd .tools { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+.lang { display: inline-flex; border: 1px solid var(--muted); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 11px; font-size: .72rem; letter-spacing: .1em; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--sage); color: var(--cream); }
+@media (min-width: 900px) { .nav { display: flex; margin-left: 40px; } }
+/* hero */
+.hero { display: grid; gap: 36px; align-items: center; padding-block: 20px 70px; position: relative; }
+.hero h1 { font: 400 clamp(52px, 8vw, 112px)/.92 "Cormorant Garamond", serif; color: var(--sage2); }
+.hero h1 i { display: block; }
+.hero .tag { margin-top: 26px; font-size: .9rem; letter-spacing: .2em; text-transform: uppercase; color: var(--terra); font-weight: 600; line-height: 1.7; }
+.hero p.l { max-width: 40ch; margin-top: 14px; color: var(--muted); }
+.sign { font: 400 2.2rem/1 "Marck Script", cursive; color: var(--terra); margin-top: 22px; display: block; }
+.hero .acts { margin-top: 26px; display: flex; gap: 14px; flex-wrap: wrap; }
+.blob { position: relative; aspect-ratio: 1; max-width: 520px; justify-self: center; width: 100%; }
+.blob img { width: 100%; height: 100%; object-fit: cover; border-radius: 58% 42% 50% 50% / 46% 52% 48% 54%; animation: morph 14s ease-in-out infinite; }
+@keyframes morph { 50% { border-radius: 44% 56% 40% 60% / 58% 42% 58% 42%; } }
+.blob svg { position: absolute; right: -6%; top: 8%; width: 46%; color: var(--terra); pointer-events: none; }
+@media (min-width: 900px) { .hero { grid-template-columns: 1fr 1fr; } }
+/* sage band */
+.band { background: var(--sage); color: var(--cream); }
+.about { display: grid; gap: 34px; align-items: center; padding-block: 70px; }
+.arch { border-radius: 999px 999px 0 0; overflow: hidden; aspect-ratio: 3 / 4; max-width: 300px; }
+.arch img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s; }
+.arch:hover img { transform: scale(1.06); }
+.about h2 { font: 400 clamp(32px, 3.6vw, 48px)/1.1 "Cormorant Garamond", serif; }
+.about p { opacity: .9; margin: 14px 0 22px; max-width: 46ch; }
+.about .cap { color: #F0D7C9; }
+.svc { display: grid; gap: 14px; }
+.svc li { display: grid; grid-template-columns: 54px 1fr; gap: 14px; align-items: center; padding: 10px; border-radius: 12px; transition: background .3s; cursor: default; }
+.svc li:hover { background: rgba(255,255,255,.08); }
+.svc .ci { width: 54px; height: 54px; border: 1px solid rgba(245,239,230,.6); border-radius: 50%; display: grid; place-items: center; }
+.svc .ci svg { width: 24px; }
+.svc b { font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 600; display: block; }
+.svc span { font-size: .86rem; opacity: .8; }
+@media (min-width: 960px) { .about { grid-template-columns: .8fr 1.2fr .9fr; gap: 50px; } .about .txt { border-left: 1px solid rgba(245,239,230,.35); padding-left: 44px; } }
+/* bouquets */
+.sec { padding-block: 72px; }
+.head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
+.head a { font-size: .74rem; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
+.head a:hover { color: var(--terra); }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+.chips button { border: 1px solid var(--muted); background: transparent; padding: 8px 16px; border-radius: 999px; font-size: .78rem; letter-spacing: .08em; cursor: pointer; transition: all .25s; }
+.chips button[aria-pressed="true"], .chips button:hover { background: var(--sage); border-color: var(--sage); color: var(--cream); }
+.cards { display: grid; gap: 26px; }
+@media (min-width: 760px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+.card { text-align: center; text-decoration: none; display: block; cursor: pointer; background: none; border: 0; padding: 0; }
+.card .ph { display: block; overflow: hidden; aspect-ratio: 4 / 3; border-radius: 4px; position: relative; }
+.card .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s; }
+.card:hover .ph img { transform: scale(1.07); }
+.card .ph::after { content: attr(data-hover); position: absolute; inset: auto 0 0 0; padding: 12px; background: rgba(46,42,36,.6); color: var(--cream); font-size: .74rem; letter-spacing: .18em; text-transform: uppercase; transform: translateY(100%); transition: transform .35s; }
+.card:hover .ph::after { transform: none; }
+.card b { display: block; margin-top: 14px; font: 600 .82rem/1.3 "Manrope"; letter-spacing: .2em; text-transform: uppercase; }
+.card i { font: italic 400 1.15rem "Cormorant Garamond", serif; color: var(--muted); }
+.card em { display: block; font-style: normal; color: var(--terra); font-weight: 600; margin-top: 2px; }
+/* process */
+.proc { background: var(--cream2); border-radius: 6px; display: grid; gap: 22px; padding: 34px; align-items: center; }
+.proc ol { display: grid; gap: 22px; counter-reset: s; }
+.proc li { counter-increment: s; }
+.proc li::before { content: "0" counter(s); font: 400 2.6rem/1 "Cormorant Garamond", serif; color: var(--terra); display: block; margin-bottom: 6px; }
+.proc b { font-size: .76rem; letter-spacing: .2em; text-transform: uppercase; display: block; }
+.proc span { font-size: .88rem; color: var(--muted); }
+.proc .arch2 { background: var(--terra); color: var(--cream); border-radius: 999px 999px 8px 8px; padding: 44px 26px 30px; text-align: center; font: italic 400 1.2rem/1.4 "Cormorant Garamond", serif; transition: transform .3s; }
+.proc .arch2:hover { transform: translateY(-6px); }
+@media (min-width: 960px) { .proc { grid-template-columns: 3fr 1fr; } .proc ol { grid-template-columns: repeat(4, 1fr); } }
+/* reviews */
+.kind { text-align: center; }
+.rv3 { display: grid; gap: 30px; margin-top: 30px; align-items: center; }
+.rv3 blockquote { margin: 0; font: italic 400 1.3rem/1.5 "Cormorant Garamond", serif; }
+.rv3 cite { display: block; font: 600 .72rem "Manrope"; letter-spacing: .2em; text-transform: uppercase; margin-top: 12px; font-style: normal; color: var(--muted); }
+.rv3 .mid { width: 220px; height: 220px; border-radius: 50% 50% 46% 54% / 60% 60% 40% 40%; overflow: hidden; margin: 0 auto; }
+.rv3 .mid img { width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 900px) { .rv3 { grid-template-columns: 1fr auto 1fr; } .rv3 blockquote { text-align: left; } }
+/* contact */
+.ct { display: grid; gap: 0; border-radius: 6px; overflow: hidden; margin-bottom: 70px; }
+.ct .go { background: var(--sage); color: var(--cream); text-align: center; padding: 48px 26px; border-radius: 0 180px 0 0; display: grid; gap: 14px; justify-items: center; align-content: center; }
+.ct .go h2 { font: 400 clamp(30px, 3vw, 42px)/1.1 "Cormorant Garamond", serif; }
+.ct .info { padding: 36px 30px; display: grid; gap: 12px; align-content: center; background: var(--cream2); }
+.ct .info a { text-decoration: none; } .ct .info a:hover { color: var(--terra); }
+.ct .info span { display: flex; gap: 10px; align-items: center; }
+.ct .mp { min-height: 320px; }
+@media (min-width: 960px) { .ct { grid-template-columns: 1fr 1fr 1.3fr; } }
+.ft { border-top: 1px solid var(--cream2); padding-block: 26px 70px; font-size: .82rem; color: var(--muted); }
+.ft a { color: var(--sage2); }
+dialog.mdl { background: var(--cream); color: var(--ink); border-radius: 4px; }
+.mdl__t { font: 400 2rem/1.1 "Cormorant Garamond", serif; color: var(--sage2); margin-bottom: 14px; padding-right: 40px; }
+.mdl .btn { justify-content: center; }
+.dg { display: grid; gap: 14px; }
+.dg img { aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="w hd">
+  <span class="mark" aria-hidden="true"><svg viewBox="0 0 100 160" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M50 158C50 110 44 60 20 8"/><path d="M47 120c-14-6-26-20-28-38 14 4 26 16 28 38zM44 86c12-8 18-24 16-40-12 8-18 22-16 40zM36 54c-12-6-18-18-18-32 12 6 18 18 18 32z"/></svg></span>
+  <nav class="nav" data-nav><a href="#bouquets"><span data-t="k1">Bouquets</span></a><a href="#about"><span data-t="k2">Studio</span></a><a href="#process"><span data-t="k3">How we work</span></a><a href="#contact"><span data-t="k4">Contact</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn" type="button" data-open="#order"><span data-t="k5">Order</span></button></div>
+</header>
+
+<section class="w hero">
+  <div>
+    <h1><i><span data-t="k6">Sage</span></i><span data-t="k7">Flowers</span></h1>
+    <p class="tag"><span data-th="k8">Bouquets with meaning.<br>Flowers that last.</span></p>
+    <p class="l" data-t="k9">A small flower studio of Anna Belova. Seasonal bouquets, arrangements for home and weddings, same-day delivery across the city.</p>
+    <span class="sign">Anna Belova</span>
+    <div class="acts"><a class="btn" href="#bouquets"><span data-t="k10">See bouquets</span></a><button class="btn" type="button" data-open="#order"><span data-t="k11">Order for today</span></button></div>
+  </div>
+  <div class="blob"><img src="../_img/fl-hero.webp" srcset="../_img/fl-hero-sm.webp 700w, ../_img/fl-hero.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" decoding="async"><svg viewBox="0 0 100 160" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M50 158C50 110 44 60 20 8"/><path d="M47 120c-14-6-26-20-28-38 14 4 26 16 28 38zM44 86c12-8 18-24 16-40-12 8-18 22-16 40zM36 54c-12-6-18-18-18-32 12 6 18 18 18 32z"/></svg></div>
+</section>
+
+<section class="band" id="about"><div class="w about">
+  <div class="arch rv"><img src="../_img/fl-work.webp" srcset="../_img/fl-work-sm.webp 700w, ../_img/fl-work.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></div>
+  <div class="txt rv d1">
+    <p class="cap" data-t="k12">About the studio</p>
+    <h2 data-t="k13">A bouquet is care you can hold</h2>
+    <p data-t="k14">Anna has been working with flowers for nine years. Before making a bouquet she asks who it is for and why. That is how a bunch of flowers turns into a gift people remember.</p>
+    <button class="btn btn--light" type="button" data-open="#order"><span data-t="k15">Talk to Anna</span></button>
+  </div>
+  <ul class="svc rv d2">
+    <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="8" r="4"/><path d="M12 12v9M8 21h8"/></svg></span><div><b data-t="k16">Bouquets</b><span data-t="k17">for any occasion, from $25</span></div></li>
+    <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></span><div><b data-t="k18">Events</b><span data-t="k19">weddings, dinners, openings</span></div></li>
+    <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><div><b data-t="k20">Subscription</b><span data-t="k21">fresh flowers every week</span></div></li>
+  </ul>
+</div></section>
+
+<section class="w sec" id="bouquets">
+  <div class="head"><p class="cap" data-t="k22">Bouquets</p><a href="#contact"><span data-t="k23">Custom order →</span></a></div>
+  <div class="chips" data-filters role="group">
+    <button type="button" data-f="all" aria-pressed="true"><span data-t="k24">All</span></button>
+    <button type="button" data-f="bouquet" aria-pressed="false"><span data-t="k25">Bouquets</span></button>
+    <button type="button" data-f="interior" aria-pressed="false"><span data-t="k26">For home</span></button>
+    <button type="button" data-f="event" aria-pressed="false"><span data-t="k27">Events</span></button>
+  </div>
+  <div class="cards"><button class="card rv" type="button" data-cat="bouquet" data-open="#order" data-pick="0"><span class="ph" data-hover="Order this bouquet" data-ta="data-hover:k28"><img src="../_img/fl-glass.webp" srcset="../_img/fl-glass-sm.webp 700w, ../_img/fl-glass.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><b data-t="k29">Morning garden</b><i data-t="k30">peony roses, eucalyptus</i><em data-t="k31">$45</em></button><button class="card rv d1" type="button" data-cat="bouquet" data-open="#order" data-pick="0"><span class="ph" data-hover="Order this bouquet" data-ta="data-hover:k32"><img src="../_img/fl-wild.webp" srcset="../_img/fl-wild-sm.webp 700w, ../_img/fl-wild.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><b data-t="k33">Field walk</b><i data-t="k34">wildflowers in a jug</i><em data-t="k35">$35</em></button><button class="card rv d2" type="button" data-cat="interior" data-open="#order" data-pick="0"><span class="ph" data-hover="Order this bouquet" data-ta="data-hover:k36"><img src="../_img/fl-vase.webp" srcset="../_img/fl-vase-sm.webp 700w, ../_img/fl-vase.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><b data-t="k37">White silence</b><i data-t="k38">white flowers, ceramic vase</i><em data-t="k39">$60</em></button><button class="card rv" type="button" data-cat="interior" data-open="#order" data-pick="0"><span class="ph" data-hover="Order this bouquet" data-ta="data-hover:k40"><img src="../_img/fl-basket.webp" srcset="../_img/fl-basket-sm.webp 700w, ../_img/fl-basket.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><b data-t="k41">Market basket</b><i data-t="k42">seasonal mix in a basket</i><em data-t="k43">$55</em></button><button class="card rv d1" type="button" data-cat="event" data-open="#order" data-pick="0"><span class="ph" data-hover="Order this bouquet" data-ta="data-hover:k44"><img src="../_img/fl-work.webp" srcset="../_img/fl-work-sm.webp 700w, ../_img/fl-work.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><b data-t="k45">Wedding table</b><i data-t="k46">arrangement for an event</i><em data-t="k47">from $150</em></button><button class="card rv d2" type="button" data-cat="event" data-open="#order" data-pick="0"><span class="ph" data-hover="Order this bouquet" data-ta="data-hover:k48"><img src="../_img/fl-hero.webp" srcset="../_img/fl-hero-sm.webp 700w, ../_img/fl-hero.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><b data-t="k49">Bride bouquet</b><i data-t="k50">made to the dress</i><em data-t="k51">from $90</em></button></div>
+</section>
+
+<section class="w sec" id="process" style="padding-top:0">
+  <div class="head"><p class="cap" data-t="k52">How we work</p></div>
+  <div class="proc">
+    <ol>
+      <li><b data-t="k53">Discover</b><span data-t="k54">Tell us who the flowers are for and the mood</span></li>
+      <li><b data-t="k55">Sketch</b><span data-t="k56">Anna sends 2-3 options with photos from today</span></li>
+      <li><b data-t="k57">Make</b><span data-t="k58">The bouquet is made in front of you on video</span></li>
+      <li><b data-t="k59">Deliver</b><span data-t="k60">In 2 hours, with a photo at the door</span></li>
+    </ol>
+    <div class="arch2"><span data-t="k61">Every bouquet is made for one person, never from a template.</span></div>
+  </div>
+</section>
+
+<section class="w sec kind" style="padding-top:0">
+  <p class="cap" data-t="k62">Kind words</p>
+  <div class="rv3">
+    <blockquote><span data-t="k63">Anna caught the mood exactly. Mum cried, in the good way.</span><cite><span data-t="k64">Julia, birthday</span></cite></blockquote>
+    <div class="mid"><img src="../_img/fl-vase.webp" srcset="../_img/fl-vase-sm.webp 700w, ../_img/fl-vase.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></div>
+    <blockquote><span data-t="k65">Flowers for our wedding stood for a week. Guests asked for the contact.</span><cite><span data-t="k66">Kirill and Dasha, wedding</span></cite></blockquote>
+  </div>
+</section>
+
+<section class="w" id="contact"><div class="ct">
+  <div class="go"><h2 data-t="k67">Let's make something beautiful</h2><button class="btn btn--light" type="button" data-open="#order"><span data-t="k68">Order a bouquet</span></button></div>
+  <div class="info">
+    <span>☎ <a href="tel:+79000000000">+7 900 000-00-00</a></span>
+    <span>✉ <a href="mailto:hello@sage.example.com">hello@sage.example.com</a></span>
+    <span>⌂ <span data-t="k69">St. Petersburg, Bolshaya Konyushennaya</span></span>
+    <span>◷ <span data-t="k70">Daily 9:00-21:00</span></span>
+  </div>
+  <div class="mp"><iframe class="map-frame" src="https://maps.google.com/maps?q=%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F%20%D0%9A%D0%BE%D0%BD%D1%8E%D1%88%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div>
+</div></section>
+<footer class="w ft"><span data-th="k71">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></footer>
+
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k72">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k73">Order flowers</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k74">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k75">Service</span> <small><span data-t="k76">optional</span></small></span><select name="service"><option value="0" data-t="k77">Bouquet</option><option value="1" data-t="k78">Arrangement for home</option><option value="2" data-t="k79">Event or wedding</option><option value="3" data-t="k80">Weekly subscription</option></select></label>
+        <label><span><span data-t="k81">Comment</span> <small><span data-t="k82">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k83"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k84">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k85">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k87">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Букеты","k2":"Мастерская","k3":"Как работаем","k4":"Контакты","k5":"Заказать","k6":"Шалфей","k7":"Цветы","k8":"Букеты со смыслом.<br>Цветы, которые стоят.","k9":"Небольшая цветочная мастерская Анны Беловой. Сезонные букеты, композиции для дома и свадеб, доставка по городу в день заказа.","k10":"Смотреть букеты","k11":"Заказать на сегодня","k12":"О мастерской","k13":"Букет - это забота, которую можно подержать в руках","k14":"Анна работает с цветами девять лет. Перед тем как собрать букет, она спрашивает, для кого он и по какому поводу. Так букет становится подарком, который запоминают.","k15":"Написать Анне","k16":"Букеты","k17":"на любой повод, от 2 000 ₽","k18":"События","k19":"свадьбы, ужины, открытия","k20":"Подписка","k21":"свежие цветы каждую неделю","k22":"Букеты","k23":"Индивидуальный заказ →","k24":"Все","k25":"Букеты","k26":"Для дома","k27":"События","k28":"Заказать этот букет","k29":"Утренний сад","k30":"пионовидные розы, эвкалипт","k31":"3 900 ₽","k32":"Заказать этот букет","k33":"Прогулка в поле","k34":"полевые цветы в кувшине","k35":"2 900 ₽","k36":"Заказать этот букет","k37":"Белая тишина","k38":"белые цветы, керамическая ваза","k39":"5 200 ₽","k40":"Заказать этот букет","k41":"Корзина с рынка","k42":"сезонный микс в корзине","k43":"4 600 ₽","k44":"Заказать этот букет","k45":"Свадебный стол","k46":"композиция для события","k47":"от 12 000 ₽","k48":"Заказать этот букет","k49":"Букет невесты","k50":"собираем под платье","k51":"от 7 500 ₽","k52":"Как мы работаем","k53":"Знакомство","k54":"Расскажите, для кого цветы и какое настроение","k55":"Эскиз","k56":"Анна пришлёт 2-3 варианта с фото сегодняшних цветов","k57":"Сборка","k58":"Букет собирают у вас на глазах по видео","k59":"Доставка","k60":"За 2 часа, с фото у двери","k61":"Каждый букет собирается для одного человека, а не по шаблону.","k62":"Тёплые слова","k63":"Анна точно поймала настроение. Мама плакала, в хорошем смысле.","k64":"Юлия, день рождения","k65":"Цветы со свадьбы простояли неделю. Гости просили контакт.","k66":"Кирилл и Даша, свадьба","k67":"Создадим что-то красивое","k68":"Заказать букет","k69":"Санкт-Петербург, Большая Конюшенная","k70":"Ежедневно 9:00-21:00","k71":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k72":"Закрыть","k73":"Заказать цветы","k74":"Телефон или мессенджер","k75":"Услуга","k76":"необязательно","k77":"Букет","k78":"Композиция для дома","k79":"Событие или свадьба","k80":"Подписка на неделю","k81":"Комментарий","k82":"необязательно","k83":"Пара слов о задаче","k84":"Отправить заявку","k85":"Спасибо! Перезвоним в течение 15 минут.","k86":"Шалфей - цветочная мастерская Анны Беловой","k87":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k98">Pravo &amp; Partners - law firm</title>
+<meta name="description" content="Pravo &amp; Partners - law firm">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #F7F5F0; --fg: #14213D; --mut: #5B6478; --acc: #B08A3E; --acc-fg: #fff; --card: #FFFFFF; --line: #E2DCCD; --r: 6px; --fh: "Libre Baskerville", serif; --fb: "Source Sans 3", sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+.logo { font: 700 1.2rem var(--fh); } .logo i { color: var(--acc); font-style: normal; }
+.sh h2 { font-weight: 700; font-size: clamp(30px, 4vw, 50px); } .sh h2 em { color: var(--acc); }
+.hero { display: grid; align-items: center; gap: 30px; padding-block: 30px 60px; }
+@media (min-width: 960px) { .hero { grid-template-columns: 1.1fr .9fr; } }
+.hero h1 { font: 700 clamp(36px, 5vw, 66px)/1.08 var(--fh); } .hero h1 em { color: var(--acc); }
+.hero p { color: var(--mut); font-size: 1.12rem; margin: 18px 0 26px; max-width: 46ch; }
+.hero .pic { position: relative; } .hero .pic img { border-radius: 6px; aspect-ratio: 4 / 5; object-fit: cover; width: 100%; filter: grayscale(.25); }
+.hero .pic::before { content: ""; position: absolute; inset: -16px 16px 16px -16px; border: 2px solid var(--acc); border-radius: 6px; z-index: -1; }
+.trust { display: flex; gap: 30px; flex-wrap: wrap; margin-top: 26px; } .trust b { display: block; font: 700 2rem var(--fh); color: var(--fg); } .trust span { color: var(--mut); font-size: .9rem; }
+.prs { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+@media (min-width: 760px) { .prs { grid-template-columns: repeat(2, 1fr); } } @media (min-width: 1100px) { .prs { grid-template-columns: repeat(3, 1fr); } }
+.pr { background: var(--card); padding: 26px; display: grid; gap: 10px; align-content: start; transition: background .35s, color .35s; cursor: pointer; border: 0; text-align: left; font: inherit; color: inherit; }
+.pr:hover { background: var(--fg); color: #fff; } .pr:hover span { color: #C9CEDB; }
+.pr i { font-style: normal; font-size: 1.8rem; } .pr b { font: 700 1.25rem var(--fh); } .pr span { color: var(--mut); transition: color .35s; } .pr em { font-style: normal; color: var(--acc); font-weight: 700; font-size: .9rem; }
+.q { background: var(--fg); color: #fff; border-radius: 6px; padding: clamp(22px, 4vw, 48px); display: grid; gap: 20px; }
+@media (min-width: 900px) { .q { grid-template-columns: 1fr 1fr; } }
+.q h2 { font: 700 clamp(28px, 3.6vw, 44px)/1.1 var(--fh); } .q h2 em { color: #E4C37F; }
+.q .st { display: grid; gap: 10px; } .q .st b { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: #E4C37F; }
+.q .op { display: flex; gap: 8px; flex-wrap: wrap; } .q .op button { border: 1px solid #3A4A6B; background: none; color: #fff; padding: 10px 14px; border-radius: 4px; cursor: pointer; font: 600 .95rem var(--fb); transition: background .2s; }
+.q .op button[aria-pressed="true"], .q .op button:hover { background: #E4C37F; color: var(--fg); border-color: #E4C37F; }
+.q .res { background: #fff; color: var(--fg); border-radius: 4px; padding: 22px; display: grid; gap: 10px; align-content: start; min-height: 200px; }
+.q .res b { font: 700 1.4rem var(--fh); } .q .res p { color: var(--mut); }
+.team { display: grid; gap: 16px; } @media (min-width: 900px) { .team { grid-template-columns: repeat(3, 1fr); } }
+.tm { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 22px; display: grid; gap: 6px; transition: border-color .3s, transform .3s; } .tm:hover { border-color: var(--acc); transform: translateY(-4px); }
+.tm .av { width: 64px; height: 64px; border-radius: 50%; background: var(--fg); color: #E4C37F; display: grid; place-items: center; font: 700 1.3rem var(--fh); }
+.tm b { font: 700 1.15rem var(--fh); } .tm span { color: var(--mut); }
+.cs { display: grid; gap: 16px; } @media (min-width: 900px) { .cs { grid-template-columns: repeat(3, 1fr); } }
+.cs div { border-top: 3px solid var(--acc); background: var(--card); padding: 22px; display: grid; gap: 8px; } .cs strong { font: 700 2rem var(--fh); color: var(--fg); } .cs span { color: var(--mut); }
+.office { border-radius: 6px; overflow: hidden; aspect-ratio: 21 / 8; } .office img { width: 100%; height: 100%; object-fit: cover; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top">Pravo <i>&amp;</i> Partners</a>
+  <nav class="nav" data-nav><a href="#practice"><span data-t="k1">Practice areas</span></a><a href="#which"><span data-t="k2">Which lawyer</span></a><a href="#team"><span data-t="k3">Team</span></a><a href="#contact"><span data-t="k4">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k5">Free consultation</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k6"><span></span></button></div>
+</header>
+<main id="top">
+<section class="w hero">
+  <div class="rv"><h1><span data-th="k7">Legal help in plain <em>words</em></span></h1>
+    <p data-t="k8">Family, business, property and employment cases. We explain your options and the price before we start, and we answer within one working day.</p>
+    <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="button" data-open="#order"><span data-t="k9">Free 20-minute consultation</span></button><a class="btn btn--o" href="#which"><span data-t="k10">Which lawyer do I need?</span></a></p>
+    <div class="trust"><div><b>18</b><span data-t="k11">years of practice</span></div><div><b>2,400+</b><span data-t="k12">cases</span></div><div><b>87%</b><span data-t="k13">won or settled</span></div></div></div>
+  <div class="pic rv d1"><img src="../_img/lw-1.webp" srcset="../_img/lw-1-sm.webp 700w, ../_img/lw-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Law library" loading="lazy" decoding="async"></div>
+</section>
+<section class="w sec" id="practice"><div class="sh rv"><span class="k" data-t="k14">Practice areas</span><h2 data-th="k15">What we <em>help</em> with</h2><p data-t="k16">Six areas where we have the most cases. Tap one to ask about your situation.</p></div>
+  <div class="prs"><button class="pr rv" type="button" data-open="#order" data-pick="0"><i>⚖</i><b data-t="k17">Family law</b><span data-t="k18">Divorce, property division, alimony, custody agreements.</span><em><span data-t="k19">Ask →</span></em></button><button class="pr rv d1" type="button" data-open="#order" data-pick="1"><i>📑</i><b data-t="k20">Business and contracts</b><span data-t="k21">Contracts, company registration, disputes with partners.</span><em><span data-t="k22">Ask →</span></em></button><button class="pr rv d2" type="button" data-open="#order" data-pick="2"><i>🏠</i><b data-t="k23">Real estate</b><span data-t="k24">Checking a flat before purchase, deals, land disputes.</span><em><span data-t="k25">Ask →</span></em></button><button class="pr rv" type="button" data-open="#order" data-pick="3"><i>💼</i><b data-t="k26">Employment</b><span data-t="k27">Unfair dismissal, unpaid salary, contracts with staff.</span><em><span data-t="k28">Ask →</span></em></button><button class="pr rv d1" type="button" data-open="#order" data-pick="4"><i>🛂</i><b data-t="k29">Migration</b><span data-t="k30">Residence permits, work permits and citizenship.</span><em><span data-t="k31">Ask →</span></em></button><button class="pr rv d2" type="button" data-open="#order" data-pick="5"><i>🏛</i><b data-t="k32">Court representation</b><span data-t="k33">We represent you in court so you do not have to go.</span><em><span data-t="k34">Ask →</span></em></button></div></section>
+<section class="w sec" id="which"><div class="q rv">
+  <div><h2><span data-th="k35">Which lawyer do <em>you</em> need?</span></h2><p data-t="k36">Three questions, and you will know which practice to contact and what to bring to the first meeting.</p>
+  <div class="st" data-st="0" style="margin-top:16px"><b data-t="k37">Who is involved?</b><div class="op"><button type="button" data-v="me" aria-pressed="false"><span data-t="k38">Only me</span></button><button type="button" data-v="family" aria-pressed="false"><span data-t="k39">Family</span></button><button type="button" data-v="company" aria-pressed="false"><span data-t="k40">A company</span></button></div></div><div class="st" data-st="1" style="margin-top:16px"><b data-t="k41">What is it about?</b><div class="op"><button type="button" data-v="money" aria-pressed="false"><span data-t="k42">Money or a debt</span></button><button type="button" data-v="property" aria-pressed="false"><span data-t="k43">A flat or land</span></button><button type="button" data-v="job" aria-pressed="false"><span data-t="k44">A job</span></button><button type="button" data-v="papers" aria-pressed="false"><span data-t="k45">Documents, permits</span></button></div></div><div class="st" data-st="2" style="margin-top:16px"><b data-t="k46">Is there a court case?</b><div class="op"><button type="button" data-v="no" aria-pressed="false"><span data-t="k47">Not yet</span></button><button type="button" data-v="yes" aria-pressed="false"><span data-t="k48">Yes</span></button></div></div></div>
+  <div class="res" data-res><p data-t="k49">Answer the three questions on the left.</p></div></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k50">Results</span><h2 data-th="k51">Recent <em>cases</em></h2></div>
+  <div class="cs"><div class="rv"><strong>$42,000</strong><span data-t="k52">returned to a client by a supplier who broke the contract</span></div><div class="rv d1"><strong><span data-t="k53">3 weeks</span></strong><span data-t="k54">to get a residence permit for a family of four</span></div><div class="rv d2"><strong><span data-t="k55">0</span></strong><span data-t="k56">risky clauses left in a flat purchase deal after our check</span></div></div></section>
+<section class="w sec" id="team"><div class="sh rv"><span class="k" data-t="k57">Team</span><h2 data-th="k58">Partners</h2></div>
+  <div class="team"><div class="tm rv"><span class="av">NB</span><b data-t="k59">Nino Beridze</b><span data-t="k60">family law, 18 years</span></div><div class="tm rv d1"><span class="av">GK</span><b data-t="k61">Giorgi Kapanadze</b><span data-t="k62">business and contracts, 14 years</span></div><div class="tm rv d2"><span class="av">AL</span><b data-t="k63">Anna Lebedeva</b><span data-t="k64">migration and employment, 9 years</span></div></div>
+  <div class="office rv" style="margin-top:20px"><img src="../_img/lw-4.webp" srcset="../_img/lw-4-sm.webp 700w, ../_img/lw-4.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Meeting room" loading="lazy" decoding="async"></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k65">Questions</span><h2 data-th="k66">Before the <em>first</em> meeting</h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k67">Is the first consultation really free?</span></summary><p data-t="k68">Yes, 20 minutes by phone or in the office. We tell you the options and the price.</p></details><details class="rv"><summary><span data-t="k69">How do you charge?</span></summary><p data-t="k70">A fixed price for clear tasks, hourly for complex disputes. Always agreed in writing before the start.</p></details><details class="rv"><summary><span data-t="k71">Do you work online?</span></summary><p data-t="k72">Yes, most documents can be signed electronically, meetings by video.</p></details></div></section>
+<section class="w sec" id="contact"><div class="sh rv"><span class="k" data-t="k73">Contacts</span><h2 data-th="k74">The <em>office</em></h2></div>
+  <div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k75">Address</span></dt><dd><span data-t="k76">5 Justice Street, floor 4, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k77">Phone</span></dt><dd>+995 555 30 30 30</dd></div>
+  <div><dt><span data-t="k78">Hours</span></dt><dd><span data-t="k79">Mon-Fri, 9:00-19:00</span></dd></div>
+  <div><dt>Email</dt><dd>office@pravo.example</dd></div>
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k80">Free consultation</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Rustaveli%20Avenue%2C%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></section>
+</main>
+<footer class="w ft"><span>© 2026 Pravo &amp; Partners</span><span><span data-th="k81">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k82">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k83">Free consultation</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k84">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k85">Service</span> <small><span data-t="k86">optional</span></small></span><select name="service"><option value="0" data-t="k87">Family law</option><option value="1" data-t="k88">Business and contracts</option><option value="2" data-t="k89">Real estate</option><option value="3" data-t="k90">Employment</option><option value="4" data-t="k91">Migration</option><option value="5" data-t="k92">Court representation</option></select></label>
+        <label><span><span data-t="k93">Comment</span> <small><span data-t="k94">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k95"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k96">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k97">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<script>(function(){var A={},res=document.querySelector('[data-res]');
+var T={family:['Family law','Семейное право',0,'Bring the marriage certificate and documents on property.','Возьмите свидетельство о браке и документы на имущество.'],property:['Real estate','Недвижимость',2,'Bring the extract from the registry and the draft contract.','Возьмите выписку из реестра и проект договора.'],job:['Employment','Трудовые споры',3,'Bring the work contract, orders and payslips.','Возьмите трудовой договор, приказы и расчётные листы.'],papers:['Migration','Миграция',4,'Bring your passport and current permits.','Возьмите паспорт и действующие разрешения.'],money:['Business and contracts','Бизнес и договоры',1,'Bring the contract, invoices and the letters with the other side.','Возьмите договор, счета и переписку с другой стороной.']};
+document.querySelectorAll('[data-st]').forEach(function(s){s.addEventListener('click',function(e){var b=e.target.closest('[data-v]');if(!b)return;s.querySelectorAll('[data-v]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});A[s.getAttribute('data-st')]=b.getAttribute('data-v');show();});});
+function show(){if(!(A[0]&&A[1]&&A[2]))return;var ru=window.TPL&&TPL.lang()==='ru',k=A[0]==='family'?'family':A[1];var t=T[k]||T.money;if(A[2]==='yes')t=[t[0]+(ru?'':' + court'),t[1]+(ru?' + суды':''),5,t[3],t[4]];
+res.innerHTML='<span style="color:#B08A3E;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem">'+(ru?'Вам к практике':'Your practice')+'</span><b>'+(ru?t[1]:t[0])+'</b><p>'+(ru?t[4]:t[3])+(A[2]==='yes'?(ru?' Если есть дело в суде, возьмите все его документы и даты заседаний.':' If there is a court case, bring all its papers and hearing dates.'):'')+'</p><button class="btn" type="button" data-open="#order" data-pick="'+t[2]+'">'+(ru?'Записаться бесплатно':'Book for free')+'</button>';}
+document.addEventListener('langchange',show);})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k99">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Практики","k2":"Какой юрист","k3":"Команда","k4":"Контакты","k5":"Бесплатная консультация","k6":"Меню","k7":"Юридическая помощь простыми <em>словами</em>","k8":"Семейные дела, бизнес, недвижимость и трудовые споры. Объясняем варианты и цену до начала работы и отвечаем в течение рабочего дня.","k9":"Бесплатная консультация 20 минут","k10":"Какой юрист мне нужен?","k11":"лет практики","k12":"дел","k13":"выиграно или урегулировано","k14":"Практики","k15":"С чем <em>помогаем</em>","k16":"Шесть направлений, где у нас больше всего дел. Нажмите, чтобы спросить о своей ситуации.","k17":"Семейное право","k18":"Развод, раздел имущества, алименты, соглашения об опеке.","k19":"Спросить →","k20":"Бизнес и договоры","k21":"Договоры, регистрация компаний, споры с партнёрами.","k22":"Спросить →","k23":"Недвижимость","k24":"Проверка квартиры до покупки, сделки, земельные споры.","k25":"Спросить →","k26":"Трудовые споры","k27":"Незаконное увольнение, невыплата зарплаты, договоры с сотрудниками.","k28":"Спросить →","k29":"Миграция","k30":"ВНЖ, разрешения на работу и гражданство.","k31":"Спросить →","k32":"Суды","k33":"Представляем вас в суде, чтобы вам не приходилось ходить.","k34":"Спросить →","k35":"Какой юрист нужен <em>вам</em>?","k36":"Три вопроса, и вы поймёте, к кому обратиться и что взять на первую встречу.","k37":"Кто участвует?","k38":"Только я","k39":"Семья","k40":"Компания","k41":"О чём вопрос?","k42":"Деньги или долг","k43":"Квартира или земля","k44":"Работа","k45":"Документы, разрешения","k46":"Есть дело в суде?","k47":"Пока нет","k48":"Да","k49":"Ответьте на три вопроса слева.","k50":"Результаты","k51":"Недавние <em>дела</em>","k52":"вернули клиенту от поставщика, нарушившего договор","k53":"3 недели","k54":"на ВНЖ для семьи из четырёх человек","k55":"0","k56":"рискованных пунктов осталось в сделке по квартире после нашей проверки","k57":"Команда","k58":"Партнёры","k59":"Нино Беридзе","k60":"семейное право, 18 лет","k61":"Гиорги Капанадзе","k62":"бизнес и договоры, 14 лет","k63":"Анна Лебедева","k64":"миграция и трудовые споры, 9 лет","k65":"Вопросы","k66":"Перед <em>первой</em> встречей","k67":"Первая консультация правда бесплатная?","k68":"Да, 20 минут по телефону или в офисе. Расскажем варианты и цену.","k69":"Как вы берёте оплату?","k70":"Фиксированная цена за понятные задачи, почасовая за сложные споры. Всегда письменно до начала работы.","k71":"Работаете онлайн?","k72":"Да, большинство документов подписываем электронно, встречи по видео.","k73":"Контакты","k74":"<em>Офис</em>","k75":"Адрес","k76":"ул. Правосудия, 5, 4 этаж, Тбилиси","k77":"Телефон","k78":"Часы работы","k79":"Пн-Пт, 9:00-19:00","k80":"Бесплатная консультация","k81":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k82":"Закрыть","k83":"Бесплатная консультация","k84":"Телефон или мессенджер","k85":"Услуга","k86":"необязательно","k87":"Семейное право","k88":"Бизнес и договоры","k89":"Недвижимость","k90":"Трудовые споры","k91":"Миграция","k92":"Суды","k93":"Комментарий","k94":"необязательно","k95":"Пара слов о задаче","k96":"Отправить заявку","k97":"Спасибо! Перезвоним в течение 15 минут.","k98":"Право и партнёры - юридическая фирма","k99":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

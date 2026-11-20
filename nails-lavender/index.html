@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k99">Lavender - nail studio of Maria Sokolova</title>
+<meta name="description" content="Lavender - nail studio of Maria Sokolova">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #F4F0FA; --card: #FFFFFF; --lav: #E6DDF5; --pur: #6B4FA0; --pur2: #523A80; --ink: #241B33; --muted: #776F86; }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 "Golos Text", sans-serif; }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(18px, 4vw, 44px); }
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 999px; background: var(--pur); color: #fff; border: 0; text-decoration: none; font-weight: 600; cursor: pointer; transition: transform .2s, background .2s; }
+.btn:hover { transform: translateY(-2px); background: var(--pur2); }
+.btn--ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn--ghost:hover { background: var(--ink); color: #fff; }
+.hd { display: flex; align-items: center; gap: 22px; min-height: 76px; }
+.logo { font: 700 1.2rem "Unbounded"; color: var(--pur); text-decoration: none; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .82rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.nav a { text-decoration: none; } .nav a:hover { color: var(--pur); }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; background: var(--lav); border-radius: 999px; padding: 3px; }
+.lang button { border: 0; background: transparent; padding: 6px 11px; border-radius: 999px; font-weight: 700; font-size: .74rem; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--pur); color: #fff; }
+@media (min-width: 980px) { .nav { display: flex; } .tools { margin-left: 26px; } }
+@media (max-width: 440px) { .hd { gap: 10px; } .hd .tools .btn { padding: 0 14px; min-height: 40px; font-size: .82rem; } .logo { font-size: 1.1rem; } }
+/* hero */
+.hero { display: grid; gap: 30px; padding-block: 24px 40px; align-items: center; position: relative; }
+.hero .hi { font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; color: var(--pur); }
+.hero h1 { font: 700 clamp(48px, 8.6vw, 124px)/.9 "Unbounded"; letter-spacing: -.03em; margin: 14px 0 18px; }
+.hero h1 span { display: block; color: var(--pur); }
+.hero p { max-width: 40ch; color: var(--muted); margin-bottom: 26px; }
+.acts { display: flex; gap: 12px; flex-wrap: wrap; }
+.ph { position: relative; justify-self: center; width: min(100%, 460px); }
+.ph .ring { position: absolute; inset: -6% -3% auto auto; width: 78%; aspect-ratio: 1; border-radius: 50%; background: var(--lav); z-index: -1; }
+.ph img { border-radius: 40% 40% 24px 24px; aspect-ratio: 4 / 5; object-fit: cover; box-shadow: 0 30px 60px rgba(107,79,160,.25); }
+.ph .badge { position: absolute; right: -10px; bottom: 30px; background: #fff; border-radius: 18px; padding: 12px 16px; font: 700 .9rem/1.2 "Golos Text"; box-shadow: 0 10px 30px rgba(36,27,51,.12); transform: rotate(-4deg); }
+.ph .badge small { display: block; font-weight: 500; color: var(--muted); }
+@media (min-width: 900px) { .hero { grid-template-columns: 1.2fr 1fr; } }
+/* numbers */
+.nums { display: grid; grid-template-columns: repeat(2, 1fr); background: var(--card); border-radius: 22px; padding: 12px; gap: 6px; box-shadow: 0 10px 40px rgba(107,79,160,.08); }
+@media (min-width: 900px) { .nums { grid-template-columns: repeat(4, 1fr); } }
+.nums div { padding: 18px; border-radius: 16px; text-align: center; transition: background .25s; }
+.nums div:hover { background: var(--lav); }
+.nums b { display: block; font: 700 clamp(28px, 3vw, 40px)/1 "Unbounded"; color: var(--pur); }
+.nums span { font-size: .84rem; color: var(--muted); }
+/* services */
+.sec { padding-block: 64px 10px; }
+.h2 { font: 700 clamp(24px, 2.6vw, 34px)/1.1 "Unbounded"; margin-bottom: 22px; }
+.h2 small { display: block; font: 600 .76rem "Golos Text"; letter-spacing: .14em; color: var(--pur); text-transform: uppercase; margin-bottom: 8px; }
+.cards { display: grid; gap: 16px; }
+@media (min-width: 900px) { .cards { grid-template-columns: repeat(4, 1fr); } }
+.card { background: var(--card); border-radius: 22px; overflow: hidden; text-align: left; border: 0; padding: 0; cursor: pointer; transition: transform .3s, box-shadow .3s; display: flex; flex-direction: column; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(107,79,160,.18); }
+.card .im { display: block; aspect-ratio: 4 / 3; overflow: hidden; }
+.card .im img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.card:hover .im img { transform: scale(1.08); }
+.card div.t { padding: 16px 18px 20px; display: grid; gap: 4px; }
+.card b { font: 700 1.05rem "Unbounded"; }
+.card span { color: var(--muted); font-size: .88rem; }
+.card em { font-style: normal; color: var(--pur); font-weight: 700; margin-top: 6px; }
+/* palette */
+.pal { display: grid; gap: 22px; background: var(--card); border-radius: 26px; padding: 26px; align-items: center; }
+.sw { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.sw button { aspect-ratio: 1; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1px #ddd; cursor: pointer; transition: transform .2s, box-shadow .2s; }
+.sw button:hover { transform: scale(1.1); }
+.sw button[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--pur); }
+.hand { position: relative; height: 240px; display: grid; place-items: center; }
+.hand svg { height: 100%; width: 100%; max-width: 360px; }
+.hand g path.nail { transition: fill .4s; }
+.hand .nail { transition: fill .4s; }
+.pal p.nm { font: 700 1.2rem "Unbounded"; }
+@media (min-width: 900px) { .pal { grid-template-columns: 1fr 1.3fr; } }
+
+/* gallery */
+.gal { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+@media (min-width: 900px) { .gal { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; } .gal button:nth-child(1) { grid-row: span 2; grid-column: span 2; } }
+.gal button { border: 0; padding: 0; border-radius: 20px; overflow: hidden; cursor: zoom-in; position: relative; aspect-ratio: 1; background: none; }
+@media (min-width: 900px) { .gal button { aspect-ratio: auto; } }
+.gal img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.gal button:hover img { transform: scale(1.08); }
+.gal button span { position: absolute; left: 10px; bottom: 10px; background: #fff; color: var(--ink); font-size: .78rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; opacity: 0; transform: translateY(8px); transition: all .3s; }
+.gal button:hover span, .gal button:focus-visible span { opacity: 1; transform: none; }
+@media (hover: none) { .gal button span { opacity: 1; transform: none; } }
+/* reviews */
+.rws { display: grid; gap: 14px; }
+@media (min-width: 900px) { .rws { grid-template-columns: repeat(3, 1fr); } }
+.rws li { background: var(--card); border-radius: 22px; padding: 22px; display: grid; gap: 12px; transition: transform .3s; }
+.rws li:hover { transform: translateY(-6px) rotate(-.6deg); }
+.rws .who { display: flex; gap: 10px; align-items: center; }
+.rws .av { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font: 700 .9rem "Unbounded"; color: #fff; flex: none; }
+.rws small { color: var(--muted); display: block; }
+.rws .st { color: #F2A93B; letter-spacing: 2px; }
+/* faq */
+.faq { display: grid; gap: 10px; max-width: 820px; }
+.faq details { background: var(--card); border-radius: 18px; padding: 18px 22px; }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 14px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font: 700 1.3rem/1 "Unbounded"; color: var(--pur); transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { margin-top: 10px; color: var(--muted); }
+.zoom img { border-radius: 16px; width: 100%; }
+/* process */
+.steps { display: grid; gap: 14px; }
+@media (min-width: 900px) { .steps { grid-template-columns: repeat(4, 1fr); } }
+.steps li { background: var(--card); border-radius: 20px; padding: 22px; display: grid; gap: 6px; transition: background .25s, color .25s; }
+.steps li:hover { background: var(--pur); color: #fff; }
+.steps li:hover span { color: #E6DDF5; }
+.steps i { font: 700 1.4rem "Unbounded"; font-style: normal; color: var(--pur); }
+.steps li:hover i { color: #fff; }
+.steps span { color: var(--muted); font-size: .9rem; }
+/* booking + map */
+.book { display: grid; gap: 18px; margin-block: 64px; }
+.book .card2 { background: var(--pur); color: #fff; border-radius: 26px; padding: 30px; display: grid; gap: 14px; }
+.book h2 { font: 700 clamp(26px, 3vw, 40px)/1.05 "Unbounded"; }
+.slots { display: flex; flex-wrap: wrap; gap: 8px; }
+.slots button { border: 1.5px solid rgba(255,255,255,.6); background: transparent; color: #fff; padding: 8px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; transition: background .2s, color .2s; }
+.slots button:hover, .slots button[aria-pressed="true"] { background: #fff; color: var(--pur); }
+.book .btn { background: #fff; color: var(--pur); justify-self: start; }
+.book .mp { border-radius: 26px; overflow: hidden; min-height: 320px; }
+@media (min-width: 900px) { .book { grid-template-columns: 1fr 1fr; } }
+.ft { padding-block: 10px 80px; font-size: .84rem; color: var(--muted); }
+.ft a { color: var(--pur); }
+dialog.mdl { background: #fff; color: var(--ink); border-radius: 24px; }
+.mdl__t { font: 700 1.4rem "Unbounded"; margin-bottom: 14px; padding-right: 40px; }
+.mdl .btn { justify-content: center; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="w hd">
+  <a class="logo" href="#">Lavanda</a>
+  <nav class="nav"><a href="#services"><span data-t="k7">Services</span></a><a href="#palette"><span data-t="k8">Palette</span></a><a href="#works"><span data-t="k9">Works</span></a><a href="#steps"><span data-t="k10">Process</span></a><a href="#book"><span data-t="k11">Booking</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn" type="button" data-open="#order"><span data-t="k12">Let's book</span></button></div>
+</header>
+
+<section class="w hero">
+  <div>
+    <p class="hi"><span data-t="k13">Hello, I'm Maria</span></p>
+    <h1><span data-t="k14">Nail</span><span><span data-t="k15">artist</span></span></h1>
+    <p data-t="k16">Neat manicure that lasts a month, gentle care for the cuticle and designs from minimal to bold. A private studio without queues and loud music.</p>
+    <div class="acts"><button class="btn" type="button" data-open="#order"><span data-t="k17">Book a visit →</span></button><a class="btn btn--ghost" href="#services"><span data-t="k18">See prices</span></a></div>
+  </div>
+  <div class="ph"><span class="ring"></span><img src="../_img/na-salon.webp" srcset="../_img/na-salon-sm.webp 700w, ../_img/na-salon.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" decoding="async"><span class="badge">4.9 ★<small><span data-t="k19">320 reviews</span></small></span></div>
+</section>
+
+<section class="w"><div class="nums">
+  <div><b>6+</b><span data-t="k20">years of practice</span></div>
+  <div><b>4 200</b><span data-t="k21">manicures done</span></div>
+  <div><b>180</b><span data-t="k22">shades in the palette</span></div>
+  <div><b>4</b><span data-t="k23">weeks of wear</span></div>
+</div></section>
+
+<section class="w sec" id="services">
+  <h2 class="h2"><small data-t="k24">My expertise</small><span data-t="k25">Services and prices</span></h2>
+  <div class="cards"><button class="card rv" type="button" data-open="#order" data-pick="0"><span class="im"><img src="../_img/na-pink.webp" srcset="../_img/na-pink-sm.webp 700w, ../_img/na-pink.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div class="t"><b data-t="k26">Manicure + gel</b><span data-t="k27">lasts 3-4 weeks</span><em data-t="k28">$25</em></div></button><button class="card rv d1" type="button" data-open="#order" data-pick="1"><span class="im"><img src="../_img/na-glitter.webp" srcset="../_img/na-glitter-sm.webp 700w, ../_img/na-glitter.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div class="t"><b data-t="k29">Nail art</b><span data-t="k30">from a dot to a painting</span><em data-t="k31">from $5</em></div></button><button class="card rv d2" type="button" data-open="#order" data-pick="2"><span class="im"><img src="../_img/na-textile.webp" srcset="../_img/na-textile-sm.webp 700w, ../_img/na-textile.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div class="t"><b data-t="k32">Strengthening</b><span data-t="k33">for thin and soft nails</span><em data-t="k34">$10</em></div></button><button class="card rv d3" type="button" data-open="#order" data-pick="3"><span class="im"><img src="../_img/na-black.webp" srcset="../_img/na-black-sm.webp 700w, ../_img/na-black.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div class="t"><b data-t="k35">Extensions</b><span data-t="k36">any shape and length</span><em data-t="k37">$40</em></div></button></div>
+</section>
+
+<section class="w sec" id="palette">
+  <h2 class="h2"><small data-t="k38">Try a shade</small><span data-t="k39">Pick a colour</span></h2>
+  <div class="pal">
+    <div class="hand" aria-hidden="true"><svg viewBox="0 0 300 220"><ellipse cx="150" cy="200" rx="130" ry="12" fill="#E6DDF5"/><g transform="translate(28 70) rotate(-14) scale(0.95)"><path class="nail" d="M0 70C0 26 10 0 22 0s22 26 22 70c0 14-10 22-22 22S0 84 0 70z" fill="#C8A2C8"/><path d="M9 62C9 34 14 14 20 8" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" fill="none"/></g><g transform="translate(82 34) rotate(-6) scale(1.12)"><path class="nail" d="M0 70C0 26 10 0 22 0s22 26 22 70c0 14-10 22-22 22S0 84 0 70z" fill="#C8A2C8"/><path d="M9 62C9 34 14 14 20 8" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" fill="none"/></g><g transform="translate(140 22) rotate(0) scale(1.2)"><path class="nail" d="M0 70C0 26 10 0 22 0s22 26 22 70c0 14-10 22-22 22S0 84 0 70z" fill="#C8A2C8"/><path d="M9 62C9 34 14 14 20 8" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" fill="none"/></g><g transform="translate(200 36) rotate(7) scale(1.1)"><path class="nail" d="M0 70C0 26 10 0 22 0s22 26 22 70c0 14-10 22-22 22S0 84 0 70z" fill="#C8A2C8"/><path d="M9 62C9 34 14 14 20 8" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" fill="none"/></g><g transform="translate(250 78) rotate(15) scale(0.9)"><path class="nail" d="M0 70C0 26 10 0 22 0s22 26 22 70c0 14-10 22-22 22S0 84 0 70z" fill="#C8A2C8"/><path d="M9 62C9 34 14 14 20 8" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" fill="none"/></g></svg></div>
+    <div>
+      <p data-t="k40">Tap a swatch and see how it looks. In the studio I have 180 shades, these are the most popular this season.</p>
+      <p class="nm" data-shade data-t="k1">Lilac</p>
+      <div class="sw" role="group" aria-label="Shades"><button type="button" style="background:#C8A2C8" data-color="#C8A2C8" data-name="k1" aria-pressed="true" aria-label="Lilac"></button><button type="button" style="background:#E8B4B8" data-color="#E8B4B8" data-name="k2" aria-pressed="false" aria-label="Powder"></button><button type="button" style="background:#B5172F" data-color="#B5172F" data-name="k3" aria-pressed="false" aria-label="Cherry"></button><button type="button" style="background:#2B2436" data-color="#2B2436" data-name="k4" aria-pressed="false" aria-label="Night"></button><button type="button" style="background:#F2E8DC" data-color="#F2E8DC" data-name="k5" aria-pressed="false" aria-label="Milk"></button><button type="button" style="background:#7B9E87" data-color="#7B9E87" data-name="k6" aria-pressed="false" aria-label="Sage"></button></div>
+      <p style="margin-top:18px"><button class="btn" type="button" data-open="#order"><span data-t="k41">Book with this shade</span></button></p>
+    </div>
+  </div>
+</section>
+
+<section class="w sec" id="steps">
+  <h2 class="h2"><small data-t="k42">My process</small><span data-t="k43">Two hours for yourself</span></h2>
+  <ol class="steps">
+    <li><i>01</i><b data-t="k44">Talk</b><span data-t="k45">Shape, length and the look you want</span></li>
+    <li><i>02</i><b data-t="k46">Care</b><span data-t="k47">Hardware manicure, cuticle, sterile tools</span></li>
+    <li><i>03</i><b data-t="k48">Colour</b><span data-t="k49">Base, colour and design in two layers</span></li>
+    <li><i>04</i><b data-t="k50">Aftercare</b><span data-t="k51">Oil as a gift and a reminder in 3 weeks</span></li>
+  </ol>
+</section>
+
+
+<section class="w sec" id="works">
+  <h2 class="h2"><small data-t="k52">Fresh works</small><span data-t="k53">From the last weeks</span></h2>
+  <div class="gal"><button type="button" data-open="#zoom" data-zoom="na-black"><img src="../_img/na-black.webp" srcset="../_img/na-black-sm.webp 700w, ../_img/na-black.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k54">Black almonds</span></button><button type="button" data-open="#zoom" data-zoom="na-pink"><img src="../_img/na-pink.webp" srcset="../_img/na-pink-sm.webp 700w, ../_img/na-pink.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k55">Nude gel</span></button><button type="button" data-open="#zoom" data-zoom="na-glitter"><img src="../_img/na-glitter.webp" srcset="../_img/na-glitter-sm.webp 700w, ../_img/na-glitter.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k56">Lilac art</span></button><button type="button" data-open="#zoom" data-zoom="na-textile"><img src="../_img/na-textile.webp" srcset="../_img/na-textile-sm.webp 700w, ../_img/na-textile.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k57">Milk french</span></button><button type="button" data-open="#zoom" data-zoom="na-salon"><img src="../_img/na-salon.webp" srcset="../_img/na-salon-sm.webp 700w, ../_img/na-salon.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k58">Hardware care</span></button></div>
+</section>
+
+<section class="w sec">
+  <h2 class="h2"><small data-t="k59">Reviews</small><span data-t="k60">What clients say</span></h2>
+  <ul class="rws">
+    <li><span class="st">★★★★★</span><p data-t="k61">The manicure lasted almost five weeks. Maria is careful with the cuticle, nothing hurts.</p><span class="who"><span class="av" style="background:#6E4EA3">A</span><span><span data-t="k62">Anya</span><small><span data-t="k63">regular client</span></small></span></span></li>
+    <li><span class="st">★★★★★</span><p data-t="k64">Came with a photo from Pinterest, left with exactly that. Booked the next visit right away.</p><span class="who"><span class="av" style="background:#C97A9B">K</span><span><span data-t="k65">Katya</span><small><span data-t="k66">nail art</span></small></span></span></li>
+    <li><span class="st">★★★★★</span><p data-t="k67">Quiet, cosy and on time. Two hours that really feel like a rest.</p><span class="who"><span class="av" style="background:#7B9E87">O</span><span><span data-t="k68">Olga</span><small><span data-t="k69">extensions</span></small></span></span></li>
+  </ul>
+</section>
+
+<section class="w sec">
+  <h2 class="h2"><small data-t="k70">Questions</small><span data-t="k71">Before the first visit</span></h2>
+  <div class="faq">
+    <details open><summary><span data-t="k72">How long does the gel last?</span></summary><p data-t="k73">Usually 3-4 weeks. If a nail chips in the first week, I fix it for free.</p></details>
+    <details><summary><span data-t="k74">Are the tools sterile?</span></summary><p data-t="k75">Yes. A dry heat sterilizer and a sealed craft pack I open in front of you.</p></details>
+    <details><summary><span data-t="k76">Can I bring my own design idea?</span></summary><p data-t="k77">Of course. Send a photo when booking and I will plan the time.</p></details>
+    <details><summary><span data-t="k78">What if I am late?</span></summary><p data-t="k79">Write me. Up to 15 minutes is fine, longer and we move the visit.</p></details>
+  </div>
+</section>
+
+<section class="w book" id="book">
+  <div class="card2">
+    <h2 data-t="k80">Book for this week</h2>
+    <p data-t="k81">Pick a free slot, I will confirm in a messenger.</p>
+    <div class="slots" role="group" aria-label="Slots"><button type="button" aria-pressed="false">Пн 10:00</button><button type="button" aria-pressed="false">Пн 14:00</button><button type="button" aria-pressed="true">Вт 12:00</button><button type="button" aria-pressed="false">Ср 16:30</button><button type="button" aria-pressed="false">Чт 11:00</button><button type="button" aria-pressed="false">Пт 18:00</button><button type="button" aria-pressed="false">Сб 10:00</button></div>
+    <button class="btn" type="button" data-open="#order"><span data-t="k82">Confirm the slot</span></button>
+    <p style="font-size:.86rem;opacity:.85"><span data-t="k83">Moscow, Patriarch Ponds area · Tue-Sun 10:00-21:00</span></p>
+  </div>
+  <div class="mp"><iframe class="map-frame" src="https://maps.google.com/maps?q=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9F%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%80%D1%88%D0%B8%D0%B5%20%D0%BF%D1%80%D1%83%D0%B4%D1%8B&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div>
+</section>
+<footer class="w ft"><span data-th="k84">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></footer>
+
+<dialog class="mdl" id="zoom"><div class="mdl__in zoom"><button class="mdl__x" type="button" data-close aria-label="Close">×</button><img data-zoom-img src="" alt=""></div></dialog>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k85">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k86">Book a visit</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k87">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k88">Service</span> <small><span data-t="k89">optional</span></small></span><select name="service"><option value="0" data-t="k90">Manicure + gel</option><option value="1" data-t="k91">Nail art</option><option value="2" data-t="k92">Strengthening</option><option value="3" data-t="k93">Extensions</option></select></label>
+        <label><span><span data-t="k94">Comment</span> <small><span data-t="k95">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k96"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k97">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k98">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var sw = document.querySelectorAll('.sw button'), nm = document.querySelector('[data-shade]');
+    sw.forEach(function (b) { b.addEventListener('click', function () {
+      sw.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      document.querySelectorAll('.nail').forEach(function (n) { n.setAttribute('fill', b.getAttribute('data-color')); });
+      var k = b.getAttribute('data-name'); nm.setAttribute('data-t', k);
+      nm.textContent = (window.TPL && TPL.lang() === 'ru' && TPL_RU[k]) ? TPL_RU[k] : b.getAttribute('aria-label');
+    }); });
+    document.addEventListener('langchange', function () {
+      var b = document.querySelector('.sw button[aria-pressed="true"]'); if (!b) return;
+      var k = b.getAttribute('data-name');
+      nm.textContent = (TPL.lang() === 'ru' && TPL_RU[k]) ? TPL_RU[k] : b.getAttribute('aria-label');
+    });
+    document.querySelectorAll('[data-zoom]').forEach(function (b) { b.addEventListener('click', function () { document.querySelector('[data-zoom-img]').src = '../_img/' + b.getAttribute('data-zoom') + '.webp'; }); });
+    document.querySelectorAll('.slots button').forEach(function (b, i, all) { b.addEventListener('click', function () { all.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); }); });
+  });
+</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k100">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Сирень","k2":"Пудра","k3":"Вишня","k4":"Ночь","k5":"Молоко","k6":"Шалфей","k7":"Услуги","k8":"Палитра","k9":"Работы","k10":"Процесс","k11":"Запись","k12":"Записаться","k13":"Привет, я Мария","k14":"Нейл","k15":"мастер","k16":"Аккуратный маникюр, который держится месяц, бережная работа с кутикулой и дизайн от минимализма до смелого. Частная студия без очередей и громкой музыки.","k17":"Записаться →","k18":"Смотреть цены","k19":"320 отзывов","k20":"лет практики","k21":"маникюров сделано","k22":"оттенков в палитре","k23":"недели носки","k24":"Что я делаю","k25":"Услуги и цены","k26":"Маникюр + гель","k27":"держится 3-4 недели","k28":"2 200 ₽","k29":"Дизайн ногтей","k30":"от точки до росписи","k31":"от 300 ₽","k32":"Укрепление","k33":"для тонких и мягких ногтей","k34":"800 ₽","k35":"Наращивание","k36":"любая форма и длина","k37":"3 500 ₽","k38":"Примерьте оттенок","k39":"Выберите цвет","k40":"Нажмите на цвет и посмотрите, как он смотрится. В студии 180 оттенков, здесь самые популярные в этом сезоне.","k41":"Записаться с этим цветом","k42":"Как проходит визит","k43":"Два часа для себя","k44":"Разговор","k45":"Форма, длина и какой образ хочется","k46":"Уход","k47":"Аппаратный маникюр, кутикула, стерильный инструмент","k48":"Цвет","k49":"База, цвет и дизайн в два слоя","k50":"После","k51":"Масло в подарок и напоминание через 3 недели","k52":"Свежие работы","k53":"За последние недели","k54":"Чёрный миндаль","k55":"Нюд гель","k56":"Сиреневый дизайн","k57":"Молочный френч","k58":"Аппаратный уход","k59":"Отзывы","k60":"Что говорят клиентки","k61":"Маникюр продержался почти пять недель. Мария аккуратно работает с кутикулой, ничего не больно.","k62":"Аня","k63":"постоянная клиентка","k64":"Пришла с фото из Pinterest, ушла ровно с таким же. Сразу записалась на следующий раз.","k65":"Катя","k66":"дизайн","k67":"Тихо, уютно и вовремя. Два часа, которые правда ощущаются как отдых.","k68":"Ольга","k69":"наращивание","k70":"Вопросы","k71":"Перед первым визитом","k72":"Сколько держится гель?","k73":"Обычно 3-4 недели. Если ноготь отколется в первую неделю, исправлю бесплатно.","k74":"Инструменты стерильные?","k75":"Да. Сухожар и крафт-пакет, который вскрываю при вас.","k76":"Можно прийти со своей идеей дизайна?","k77":"Конечно. Пришлите фото при записи, и я заложу время.","k78":"Что если я опаздываю?","k79":"Напишите мне. До 15 минут не страшно, дольше перенесём визит.","k80":"Запись на эту неделю","k81":"Выберите свободное окно, подтвержу в мессенджере.","k82":"Подтвердить запись","k83":"Москва, район Патриарших · Вт-Вс 10:00-21:00","k84":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k85":"Закрыть","k86":"Записаться","k87":"Телефон или мессенджер","k88":"Услуга","k89":"необязательно","k90":"Маникюр + гель","k91":"Дизайн ногтей","k92":"Укрепление","k93":"Наращивание","k94":"Комментарий","k95":"необязательно","k96":"Пара слов о задаче","k97":"Отправить заявку","k98":"Спасибо! Перезвоним в течение 15 минут.","k99":"Лаванда - студия маникюра Марии Соколовой","k100":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k90">Alisa Marlow - cosmetologist</title>
+<meta name="description" content="Alisa Marlow - cosmetologist">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #F4EEE6; --fg: #1A1714; --mut: #6F665D; --acc: #B08D57; --acc-fg: #fff; --card: #FBF8F3; --line: #E2D6C6; --r: 0px; --fh: "Cormorant Garamond", serif; --fb: Jost, sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+.logo { font: 600 1.5rem var(--fh); letter-spacing: .02em; }
+.btn { text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; font-weight: 500; background: var(--fg); color: var(--bg); }
+.btn:hover { background: var(--acc); box-shadow: none; }
+.sh h2 { font-weight: 500; font-size: clamp(36px, 5vw, 64px); }
+.sh h2 em { color: var(--acc); }
+.hero { display: grid; gap: 30px; align-items: center; padding-block: 30px 60px; position: relative; }
+@media (min-width: 960px) { .hero { grid-template-columns: 1.1fr .9fr; } }
+.hero .k { font: 500 .78rem var(--fb); letter-spacing: .3em; text-transform: uppercase; color: var(--acc); }
+.hero h1 { font: 500 clamp(64px, 10.5vw, 160px)/.9 var(--fh); letter-spacing: -.02em; margin: 14px 0 26px; }
+.hero h1 em { display: block; font-style: italic; color: var(--acc); padding-left: .6em; }
+.hero p { color: var(--mut); max-width: 44ch; font-weight: 300; font-size: 1.08rem; }
+.hero .acts { display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap; }
+.arch { position: relative; width: min(100%, 420px); justify-self: center; aspect-ratio: 3 / 4; }
+.arch img { width: 100%; height: 100%; object-fit: cover; border-radius: 220px 220px 0 0; filter: saturate(.85); }
+.arch::before { content: ""; position: absolute; inset: -14px 14px 14px -14px; border: 1px solid var(--acc); border-radius: 220px 220px 0 0; z-index: -1; transition: inset .5s; }
+.arch:hover::before { inset: -6px 6px 6px -6px; }
+.seal { position: absolute; right: -10px; bottom: 40px; width: 120px; aspect-ratio: 1; border-radius: 50%; background: var(--fg); color: var(--bg); display: grid; place-content: center; text-align: center; font: italic 500 1.1rem/1.1 var(--fh); animation: spin 18s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.tr { display: grid; gap: 2px; background: var(--fg); }
+@media (min-width: 760px) { .tr { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .tr { grid-template-columns: repeat(4, 1fr); } }
+.t { position: relative; aspect-ratio: 3 / 4; overflow: hidden; border: 0; padding: 0; cursor: pointer; background: var(--fg); color: #fff; text-align: left; font: inherit; }
+.t img { width: 100%; height: 100%; object-fit: cover; opacity: .72; transition: transform 1.2s, opacity .4s; }
+.t:hover img { transform: scale(1.06); opacity: .5; }
+.t span { position: absolute; left: 20px; right: 20px; bottom: 18px; display: grid; gap: 4px; }
+.t b { font: 500 1.9rem/1 var(--fh); } .t small { letter-spacing: .14em; text-transform: uppercase; font-size: .72rem; }
+.t em { position: absolute; top: 18px; right: 18px; font: italic 500 1.4rem var(--fh); color: #E9D3A6; }
+.svc { display: grid; gap: 30px; }
+@media (min-width: 900px) { .svc { grid-template-columns: 1fr 1fr; align-items: center; } }
+.svc ol { display: grid; gap: 0; }
+.svc li { display: grid; grid-template-columns: 54px 1fr auto; gap: 14px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--line); transition: padding .3s, color .3s; cursor: pointer; }
+.svc li:hover { padding-left: 12px; color: var(--acc); }
+.svc li i { font: italic 500 1.4rem var(--fh); color: var(--acc); }
+.svc li b { font: 500 1.5rem var(--fh); } .svc li span { color: var(--mut); font-size: .9rem; }
+.quiz { background: var(--fg); color: var(--bg); padding: clamp(24px, 5vw, 56px); display: grid; gap: 22px; }
+.quiz h2 { font: 500 clamp(34px, 4.6vw, 58px)/1 var(--fh); } .quiz h2 em { color: #E9D3A6; }
+.q { display: grid; gap: 10px; } .q b { font-weight: 500; letter-spacing: .1em; text-transform: uppercase; font-size: .8rem; color: #E9D3A6; }
+.q div { display: flex; gap: 8px; flex-wrap: wrap; }
+.q button { border: 1px solid rgba(244,238,230,.4); background: transparent; color: var(--bg); padding: 10px 16px; cursor: pointer; font: 400 .95rem var(--fb); transition: background .25s, color .25s; }
+.q button[aria-pressed="true"], .q button:hover { background: var(--bg); color: var(--fg); }
+.res { border-top: 1px solid rgba(244,238,230,.3); padding-top: 18px; min-height: 80px; }
+.res b { display: block; font: italic 500 2rem var(--fh); color: #E9D3A6; }
+.prod { display: grid; gap: 26px; align-items: center; }
+@media (min-width: 900px) { .prod { grid-template-columns: 1fr 1fr; } }
+.prod img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.prod blockquote { margin: 0; font: italic 500 clamp(26px, 3vw, 40px)/1.15 var(--fh); }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top">Alisa Marlow</a>
+  <nav class="nav" data-nav><a href="#treat"><span data-t="k1">Treatments</span></a><a href="#quiz"><span data-t="k2">Find my care</span></a><a href="#prices"><span data-t="k3">Prices</span></a><a href="#contact"><span data-t="k4">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k5">Book</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k6"><span></span></button></div>
+</header>
+<main id="top">
+<section class="w hero">
+  <div class="rv"><span class="k" data-t="k7">Cosmetologist · aesthetic care</span><h1><span data-th="k8">Skin<em>ritual</em></span></h1>
+    <p data-t="k9">Treatments without needles and without rush: cleansing, massage, peels and home care chosen for your skin, not for a trend.</p>
+    <div class="acts"><button class="btn" type="button" data-open="#order"><span data-t="k10">Book a visit</span></button><a class="btn btn--o" href="#quiz"><span data-t="k11">Find my care</span></a></div></div>
+  <div class="arch rv d1"><img src="../_img/ph-5.webp" srcset="../_img/ph-5-sm.webp 700w, ../_img/ph-5.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Alisa Marlow" loading="lazy" decoding="async"><span class="seal"><span data-th="k12">since<br>2016</span></span></div>
+</section>
+<section class="w sec" id="treat"><div class="sh rv"><span class="k" data-t="k13">Treatments</span><h2 data-th="k14">Four <em>signature</em> treatments</h2><p data-t="k15">Tap a treatment to book it, the form opens with it already chosen.</p></div>
+  <div class="tr"><button class="t rv" type="button" data-open="#order" data-pick="0"><img src="../_img/co-1.webp" srcset="../_img/co-1-sm.webp 700w, ../_img/co-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><em>$70</em><span><b data-t="k16">Cleansing facial</b><small data-t="k17">75 min</small></span></button><button class="t rv d1" type="button" data-open="#order" data-pick="1"><img src="../_img/co-2.webp" srcset="../_img/co-2-sm.webp 700w, ../_img/co-2.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><em>$55</em><span><b data-t="k18">Lifting massage</b><small data-t="k19">60 min</small></span></button><button class="t rv d2" type="button" data-open="#order" data-pick="2"><img src="../_img/co-3.webp" srcset="../_img/co-3-sm.webp 700w, ../_img/co-3.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><em>$65</em><span><b data-t="k20">Peel and glow</b><small data-t="k21">50 min</small></span></button><button class="t rv d3" type="button" data-open="#order" data-pick="3"><img src="../_img/co-4.webp" srcset="../_img/co-4-sm.webp 700w, ../_img/co-4.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><em>$95</em><span><b data-t="k22">Evening ritual</b><small data-t="k23">90 min</small></span></button></div></section>
+<section class="w sec" id="quiz"><div class="quiz rv">
+  <h2><span data-th="k24">Not sure what you need? <em>Three questions</em></span></h2>
+  <div class="q" data-q="0"><b data-t="k25">Your skin</b><div><button type="button" data-a="dry" aria-pressed="false"><span data-t="k26">Dry</span></button><button type="button" data-a="oily" aria-pressed="false"><span data-t="k27">Oily</span></button><button type="button" data-a="mixed" aria-pressed="false"><span data-t="k28">Combination</span></button></div></div><div class="q" data-q="1"><b data-t="k29">What bothers you</b><div><button type="button" data-a="dull" aria-pressed="false"><span data-t="k30">Dull tone</span></button><button type="button" data-a="pores" aria-pressed="false"><span data-t="k31">Pores</span></button><button type="button" data-a="tired" aria-pressed="false"><span data-t="k32">Tired look</span></button></div></div><div class="q" data-q="2"><b data-t="k33">How much time</b><div><button type="button" data-a="fast" aria-pressed="false"><span data-t="k34">An hour</span></button><button type="button" data-a="slow" aria-pressed="false"><span data-t="k35">An evening</span></button></div></div>
+  <div class="res" data-res><span data-t="k36">Answer the three questions and I will suggest a treatment.</span></div>
+</div></section>
+<section class="w sec" id="prices"><div class="svc">
+  <div><div class="sh rv"><span class="k" data-t="k37">Prices</span><h2 data-th="k38">Care that <em>lasts</em></h2><p data-t="k39">Every visit starts with a short skin check. The first consultation is free.</p></div></div>
+  <ol><li class="rv" data-open="#order" data-pick="0"><i>01</i><span><b data-t="k40">Consultation and skin check</b><br><span data-t="k41">20 min</span></span><b>$0</b></li><li class="rv" data-open="#order" data-pick="0"><i>02</i><span><b data-t="k42">Cleansing facial</b><br><span data-t="k43">75 min</span></span><b>$70</b></li><li class="rv" data-open="#order" data-pick="1"><i>03</i><span><b data-t="k44">Lifting massage</b><br><span data-t="k45">60 min</span></span><b>$55</b></li><li class="rv" data-open="#order" data-pick="2"><i>04</i><span><b data-t="k46">Peel and glow</b><br><span data-t="k47">50 min</span></span><b>$65</b></li><li class="rv" data-open="#order" data-pick="3"><i>05</i><span><b data-t="k48">Evening ritual</b><br><span data-t="k49">90 min</span></span><b>$95</b></li></ol></div></section>
+<section class="w sec"><div class="prod">
+  <div class="rv"><img src="../_img/co-5.webp" srcset="../_img/co-5-sm.webp 700w, ../_img/co-5.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></div>
+  <div class="rv d1"><blockquote data-t="k50">Home care is half of the result. After every visit you get a short list of what to use in the morning and in the evening, with nothing extra to buy.</blockquote></div>
+</div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k51">Reviews</span><h2 data-th="k52">Words from <em>clients</em></h2></div>
+  <div class="rev"><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k53">The first person who did not sell me a jar after the visit, but told me what to stop using.</span></blockquote><figcaption><span data-t="k54">Maria, 34</span></figcaption></figure><figure class="rv d1"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k55">After the evening ritual I slept like a child. Skin glows for days.</span></blockquote><figcaption><span data-t="k56">Elena, 41</span></figcaption></figure><figure class="rv d2"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k57">Calm, clean, on time. I book the next visit right away.</span></blockquote><figcaption><span data-t="k58">Kate, 28</span></figcaption></figure></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k59">Questions</span><h2 data-th="k60">Good to <em>know</em></h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k61">Do I need to prepare?</span></summary><p data-t="k62">Come without make-up if you can. Tell me about allergies and medicines when you book.</p></details><details class="rv"><summary><span data-t="k63">How often should I come?</span></summary><p data-t="k64">Once a month is enough for most skin. Peels go in courses in autumn and winter.</p></details><details class="rv"><summary><span data-t="k65">Can I cancel a visit?</span></summary><p data-t="k66">Yes, free of charge up to 24 hours before.</p></details></div></section>
+<section class="w sec" id="contact"><div class="sh rv"><span class="k" data-t="k67">Contacts</span><h2 data-th="k68">A quiet room in the <em>centre</em></h2></div>
+  <div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k69">Address</span></dt><dd><span data-t="k70">8 Rose Street, room 3, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k71">Phone</span></dt><dd>+995 555 22 33 44</dd></div>
+  <div><dt><span data-t="k72">Hours</span></dt><dd><span data-t="k73">Tue-Sat, 10:00-20:00</span></dd></div>
+  
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k74">Book a visit</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Sololaki%2C%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></section>
+</main>
+<footer class="w ft"><span>© 2026 Alisa Marlow</span><span><span data-th="k75">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k76">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k77">Book a visit</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k78">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k79">Service</span> <small><span data-t="k80">optional</span></small></span><select name="service"><option value="0" data-t="k81">Cleansing facial</option><option value="1" data-t="k82">Lifting massage</option><option value="2" data-t="k83">Peel and glow</option><option value="3" data-t="k84">Evening ritual</option></select></label>
+        <label><span><span data-t="k85">Comment</span> <small><span data-t="k86">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k87"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k88">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k89">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<dialog class="lb" id="lb"><img src="" alt=""><p data-lbc></p></dialog>
+<script>(function(){var d=document.getElementById('lb');document.addEventListener('click',function(e){var z=e.target.closest('[data-zoom]');if(z){d.querySelector('img').src='../_img/'+z.getAttribute('data-zoom')+'.webp';var c=z.querySelector('[data-cap]');d.querySelector('[data-lbc]').textContent=c?c.textContent:'';d.showModal();return;}if(e.target===d||e.target.closest('#lb img'))d.close();});})();</script>
+<script>(function(){var A={},R={dry:{dull:['Evening ritual','Вечерний ритуал',3],pores:['Cleansing facial','Чистка лица',0],tired:['Lifting massage','Лифтинг-массаж',1]},oily:{dull:['Peel and glow','Пилинг и сияние',2],pores:['Cleansing facial','Чистка лица',0],tired:['Peel and glow','Пилинг и сияние',2]},mixed:{dull:['Peel and glow','Пилинг и сияние',2],pores:['Cleansing facial','Чистка лица',0],tired:['Lifting massage','Лифтинг-массаж',1]}};
+var res=document.querySelector('[data-res]');
+document.querySelectorAll('[data-q]').forEach(function(q){q.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;q.querySelectorAll('[data-a]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});A[q.getAttribute('data-q')]=b.getAttribute('data-a');
+if(A[0]&&A[1]&&A[2]){var r=R[A[0]][A[1]],ru=window.TPL&&TPL.lang()==='ru';if(A[2]==='slow'&&r[2]!==3)r=['Evening ritual','Вечерний ритуал',3];
+res.innerHTML='<b>'+(ru?r[1]:r[0])+'</b>'+(ru?'Подходит вашей коже и времени. ':'Fits your skin and your time. ')+'<button class="btn" type="button" style="margin-top:12px;background:#E9D3A6;color:#1A1714" data-open="#order" data-pick="'+r[2]+'">'+(ru?'Записаться на неё':'Book it')+'</button>';}});});})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k91">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Процедуры","k2":"Подобрать уход","k3":"Цены","k4":"Контакты","k5":"Записаться","k6":"Меню","k7":"Косметолог · эстетический уход","k8":"Кожа<em>ритуал</em>","k9":"Процедуры без игл и без спешки: чистка, массаж, пилинги и домашний уход, подобранный под вашу кожу, а не под тренд.","k10":"Записаться","k11":"Подобрать уход","k12":"с<br>2016","k13":"Процедуры","k14":"Четыре <em>авторские</em> процедуры","k15":"Нажмите на процедуру, и форма записи откроется уже с ней.","k16":"Чистка лица","k17":"75 мин","k18":"Лифтинг-массаж","k19":"60 мин","k20":"Пилинг и сияние","k21":"50 мин","k22":"Вечерний ритуал","k23":"90 мин","k24":"Не знаете, что нужно? <em>Три вопроса</em>","k25":"Ваша кожа","k26":"Сухая","k27":"Жирная","k28":"Комбинированная","k29":"Что беспокоит","k30":"Тусклый тон","k31":"Поры","k32":"Уставший вид","k33":"Сколько времени","k34":"Час","k35":"Целый вечер","k36":"Ответьте на три вопроса, и я подскажу процедуру.","k37":"Цены","k38":"Уход, который <em>держится</em>","k39":"Каждый визит начинается с короткой диагностики кожи. Первая консультация бесплатно.","k40":"Консультация и диагностика","k41":"20 мин","k42":"Чистка лица","k43":"75 мин","k44":"Лифтинг-массаж","k45":"60 мин","k46":"Пилинг и сияние","k47":"50 мин","k48":"Вечерний ритуал","k49":"90 мин","k50":"Домашний уход - половина результата. После каждого визита вы получаете короткий список, что использовать утром и вечером, без лишних покупок.","k51":"Отзывы","k52":"Слова <em>клиенток</em>","k53":"Первый человек, который после визита не продал мне баночку, а сказал, что перестать использовать.","k54":"Мария, 34","k55":"После вечернего ритуала спала как ребёнок. Кожа сияет несколько дней.","k56":"Елена, 41","k57":"Спокойно, чисто, вовремя. Сразу записываюсь на следующий раз.","k58":"Катя, 28","k59":"Вопросы","k60":"Полезно <em>знать</em>","k61":"Нужно ли готовиться?","k62":"Приходите без макияжа, если можете. Об аллергиях и лекарствах скажите при записи.","k63":"Как часто приходить?","k64":"Для большинства раз в месяц достаточно. Пилинги идут курсом осенью и зимой.","k65":"Можно отменить визит?","k66":"Да, бесплатно за 24 часа.","k67":"Контакты","k68":"Тихий кабинет в <em>центре</em>","k69":"Адрес","k70":"ул. Розовая, 8, кабинет 3, Тбилиси","k71":"Телефон","k72":"Часы работы","k73":"Вт-Сб, 10:00-20:00","k74":"Записаться","k75":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k76":"Закрыть","k77":"Запись на процедуру","k78":"Телефон или мессенджер","k79":"Услуга","k80":"необязательно","k81":"Чистка лица","k82":"Лифтинг-массаж","k83":"Пилинг и сияние","k84":"Вечерний ритуал","k85":"Комментарий","k86":"необязательно","k87":"Пара слов о задаче","k88":"Отправить заявку","k89":"Спасибо! Перезвоним в течение 15 минут.","k90":"Алиса Марлоу - косметолог","k91":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

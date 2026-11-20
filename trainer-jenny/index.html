@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k104">Jenny Scott - personal trainer</title>
+<meta name="description" content="Jenny Scott - personal trainer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #FBF6EC; --fg: #1E1B16; --mut: #6C6559; --acc: #FFC531; --acc-fg: #1E1B16; --card: #FFFFFF; --line: #EADFCB; --r: 22px; --rb: 999px; --fh: Outfit, sans-serif; --fb: Outfit, sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+.logo b { width: 34px; height: 34px; border-radius: 50%; background: var(--acc); display: grid; place-items: center; font-size: .9rem; }
+.sh h2 { font-weight: 700; } .sh h2 em { font-style: normal; background: var(--acc); padding: 0 .15em; border-radius: 10px; }
+.hero { display: grid; gap: 30px; align-items: center; padding-block: 20px 60px; }
+@media (min-width: 960px) { .hero { grid-template-columns: 1fr 1fr; } }
+.hero .badge { display: inline-flex; gap: 8px; align-items: center; background: #fff; border: 1px solid var(--line); padding: 6px 14px 6px 6px; border-radius: 999px; font-weight: 600; font-size: .86rem; }
+.hero .badge i { width: 26px; height: 26px; border-radius: 50%; background: var(--acc); display: grid; place-items: center; font-style: normal; }
+.hero h1 { font: 800 clamp(44px, 6.4vw, 92px)/.98 var(--fh); letter-spacing: -.035em; margin: 18px 0; }
+.hero h1 span { color: transparent; -webkit-text-stroke: 2px var(--fg); }
+.hero h1 em { font-style: normal; background: var(--acc); padding: 0 .12em; border-radius: 16px; }
+.hero p { color: var(--mut); font-size: 1.1rem; max-width: 44ch; }
+.hero .acts { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 24px; }
+.pic { position: relative; width: min(100%, 480px); aspect-ratio: 1; justify-self: center; }
+.pic::before { content: ""; position: absolute; inset: 4%; border-radius: 50%; background: var(--acc); }
+.pic::after { content: ""; position: absolute; inset: -2%; border-radius: 50%; border: 2px dashed #E3B11D; animation: spin 30s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.pic img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: cover; border-radius: 50%; }
+.chipf { position: absolute; background: #fff; border-radius: 18px; padding: 10px 14px; box-shadow: 0 18px 30px -18px rgba(30,27,22,.4); font-weight: 600; font-size: .86rem; display: grid; animation: fl 5s ease-in-out infinite; z-index: 2; }
+.chipf b { font-size: 1.5rem; line-height: 1; }
+.chipf.a { left: -4%; top: 18%; } .chipf.b { right: -2%; bottom: 16%; animation-delay: -2.5s; }
+@keyframes fl { 50% { transform: translateY(-12px); } }
+.acc { display: grid; gap: 10px; }
+.ac { background: #fff; border: 1px solid var(--line); border-radius: 24px; overflow: hidden; transition: background .35s; }
+.ac[open] { background: var(--fg); color: #fff; }
+.ac summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 54px 1fr 46px; align-items: center; gap: 14px; padding: 16px 18px; font: 700 1.25rem var(--fh); }
+.ac summary::-webkit-details-marker { display: none; }
+.ac summary i { font-style: normal; font-size: .8rem; color: var(--mut); }
+.ac summary em { width: 42px; height: 42px; border-radius: 50%; background: var(--acc); color: var(--fg); display: grid; place-items: center; font-style: normal; transition: transform .35s; }
+.ac[open] summary em { transform: rotate(45deg); }
+.ac > div { padding: 0 18px 20px 86px; display: grid; gap: 12px; }
+.ac > div p { color: #CFC8BB; } .ac .tags { display: flex; gap: 6px; flex-wrap: wrap; } .ac .tags span { border: 1px solid #4A443A; border-radius: 999px; padding: 4px 12px; font-size: .84rem; }
+.prog { display: grid; gap: 14px; }
+@media (min-width: 900px) { .prog { grid-template-columns: repeat(3, 1fr); } }
+.pg { background: #fff; border: 1px solid var(--line); border-radius: 28px; padding: 26px; display: grid; gap: 14px; align-content: start; transition: transform .4s cubic-bezier(.34,1.56,.64,1), box-shadow .4s; }
+.pg:hover { transform: translateY(-8px); box-shadow: 0 30px 50px -30px rgba(30,27,22,.5); }
+.pg.hot { background: var(--acc); border-color: var(--acc); }
+.pg b { font: 700 1.4rem var(--fh); } .pg .pr { font: 800 2.6rem/1 var(--fh); } .pg .pr small { font-size: 1rem; font-weight: 500; color: var(--mut); }
+.pg ul { display: grid; gap: 6px; } .pg li::before { content: "✓ "; font-weight: 800; }
+.cal { display: grid; gap: 24px; background: var(--fg); color: #fff; border-radius: 34px; padding: clamp(22px, 4vw, 48px); }
+@media (min-width: 900px) { .cal { grid-template-columns: 1.2fr 1fr; align-items: center; } }
+.cal h2 { font: 700 clamp(30px, 4vw, 52px)/1.02 var(--fh); } .cal h2 em { font-style: normal; color: var(--acc); }
+.cal .f { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 18px; }
+.cal label { display: grid; gap: 6px; font-size: .86rem; color: #CFC8BB; }
+.cal input, .cal select { min-height: 46px; border-radius: 14px; border: 1px solid #4A443A; background: #2A261F; color: #fff; padding: 0 12px; font: 600 1rem var(--fb); }
+.cal .out { background: var(--acc); color: var(--fg); border-radius: 26px; padding: 26px; display: grid; gap: 6px; }
+.cal .out b { font: 800 clamp(44px, 6vw, 72px)/1 var(--fh); }
+.cal .out small { font-size: .9rem; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top"><b>J</b>Jenny Scott</a>
+  <nav class="nav" data-nav><a href="#services"><span data-t="k1">Services</span></a><a href="#programs"><span data-t="k2">Programs</span></a><a href="#calc"><span data-t="k3">Calories</span></a><a href="#contact"><span data-t="k4">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k5">Free session</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k6"><span></span></button></div>
+</header>
+<main id="top">
+<section class="w hero">
+  <div class="rv"><span class="badge"><i>★</i><span data-t="k7">Certified trainer · 9 years</span></span>
+    <h1><span data-th="k8">I'm <em>Jenny</em>,<br><span>your</span> trainer</span></h1>
+    <p data-t="k9">Strength and a body you like, without starving and without living in the gym. Three hours a week and a plan that fits your life.</p>
+    <div class="acts"><button class="btn" type="button" data-open="#order"><span data-t="k10">Book a free session</span></button><a class="btn btn--o" href="#calc"><span data-t="k11">Count my calories</span></a></div></div>
+  <div class="pic rv d1"><img src="../_img/fi-me.webp" srcset="../_img/fi-me-sm.webp 700w, ../_img/fi-me.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Jenny Scott" loading="lazy" decoding="async"><span class="chipf a"><b>200+</b><span data-t="k12">clients</span></span><span class="chipf b"><b>4.9 ★</b><span data-t="k13">reviews</span></span></div>
+</section>
+<section class="w sec" id="services"><div class="sh rv"><span class="k" data-t="k14">My services</span><h2 data-th="k15">How I can <em>help</em></h2><p data-t="k16">Tap a line to open it.</p></div>
+  <div class="acc"><details class="ac rv" open><summary><i>01</i><span data-t="k17">Personal training</span><em>+</em></summary><div><p data-t="k18">One to one in the gym: technique, a plan for your goal and progress every week.</p><span class="tags"><span data-t="k19">Strength</span><span data-t="k20">Technique</span><span data-t="k21">Body shape</span></span></div></details><details class="ac rv"><summary><i>02</i><span data-t="k22">Online plan</span><em>+</em></summary><div><p data-t="k23">A program in the app, video of every exercise and a weekly check-in by chat.</p><span class="tags"><span data-t="k24">Home</span><span data-t="k25">Gym</span><span data-t="k26">Travel</span></span></div></details><details class="ac rv"><summary><i>03</i><span data-t="k27">Nutrition</span><em>+</em></summary><div><p data-t="k28">No diets: a simple plate method and calories that fit your day.</p><span class="tags"><span data-t="k29">Plate method</span><span data-t="k30">Recipes</span><span data-t="k31">Habits</span></span></div></details><details class="ac rv"><summary><i>04</i><span data-t="k32">Small groups</span><em>+</em></summary><div><p data-t="k33">Three to five people, the price is lower and the mood is higher.</p><span class="tags"><span data-t="k34">Mornings</span><span data-t="k35">Evenings</span><span data-t="k36">Weekends</span></span></div></details></div></section>
+<section class="w sec" id="programs"><div class="sh rv"><span class="k" data-t="k37">Programs</span><h2 data-th="k38">Pick your <em>pace</em></h2></div>
+  <div class="prog"><div class="pg rv"><b data-t="k39">Start</b><span class="pr">$90<small><span data-t="k40"> / month</span></small></span><p data-t="k41">8 sessions in a month, technique first</p><button class="btn" type="button" data-open="#order" data-pick="0"><span data-t="k42">Choose</span></button></div><div class="pg rv hot d1"><b data-t="k43">Progress</b><span class="pr">$150<small><span data-t="k44"> / month</span></small></span><p data-t="k45">12 sessions, a nutrition plan, weekly check-in</p><button class="btn btn--o" type="button" data-open="#order" data-pick="1"><span data-t="k46">Choose</span></button></div><div class="pg rv d2"><b data-t="k47">Online</b><span class="pr">$45<small><span data-t="k48"> / month</span></small></span><p data-t="k49">A plan in the app, video and a chat with me</p><button class="btn" type="button" data-open="#order" data-pick="2"><span data-t="k50">Choose</span></button></div></div></section>
+<section class="w sec" id="calc"><div class="cal rv">
+  <div><h2><span data-th="k51">How many calories do <em>you</em> need?</span></h2>
+  <div class="f"><label><span data-t="k52">Sex</span><select data-c="sex"><option value="f" data-t="k53">Female</option><option value="m" data-t="k54">Male</option></select></label>
+  <label><span data-t="k55">Age</span><input type="number" data-c="age" value="30" min="16" max="80"></label>
+  <label><span data-t="k56">Height, cm</span><input type="number" data-c="h" value="168" min="140" max="210"></label>
+  <label><span data-t="k57">Weight, kg</span><input type="number" data-c="w" value="64" min="40" max="160"></label>
+  <label style="grid-column:1/-1"><span data-t="k58">Activity</span><select data-c="act"><option value="1.2" data-t="k59">Office work, little walking</option><option value="1.375" selected data-t="k60">Training 2-3 times a week</option><option value="1.55" data-t="k61">Training 4-5 times a week</option></select></label></div></div>
+  <div class="out"><small><span data-t="k62">To keep your weight</span></small><b data-kcal>2 000</b><small><span data-t="k63">kcal a day. To lose fat calmly: about</span> <strong data-cut>1 600</strong></small><button class="btn" type="button" style="background:var(--fg);color:#fff;margin-top:10px" data-open="#order"><span data-t="k64">Get a plan for this</span></button></div>
+</div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k65">Reviews</span><h2 data-th="k66">Real <em>results</em></h2></div>
+  <div class="rev"><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k67">Minus 9 kg in four months and I finally like squats.</span></blockquote><figcaption><span data-t="k68">Olga, 36</span></figcaption></figure><figure class="rv d1"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k69">My back stopped hurting after the third week. Technique really matters.</span></blockquote><figcaption><span data-t="k70">Dmitry, 42</span></figcaption></figure><figure class="rv d2"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k71">Online plan works even on business trips, Jenny checks every week.</span></blockquote><figcaption><span data-t="k72">Kate, 29</span></figcaption></figure></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k73">Questions</span><h2 data-th="k74">Before the <em>first</em> session</h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k75">I have never trained. Is it for me?</span></summary><p data-t="k76">Yes, most of my clients start from zero. The first month is about technique and habits.</p></details><details class="rv"><summary><span data-t="k77">Where are the sessions?</span></summary><p data-t="k78">In a gym in the centre or online. Group sessions are in the park in summer.</p></details><details class="rv"><summary><span data-t="k79">What if I miss a session?</span></summary><p data-t="k80">Tell me a day before and we move it, no charge.</p></details></div></section>
+<section class="w sec" id="contact"><div class="sh rv"><span class="k" data-t="k81">Contacts</span><h2 data-th="k82">Come to the <em>gym</em></h2></div>
+  <div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k83">Address</span></dt><dd><span data-t="k84">Iron Gym, 5 Sport Street, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k85">Phone</span></dt><dd>+995 555 77 88 99</dd></div>
+  <div><dt><span data-t="k86">Hours</span></dt><dd><span data-t="k87">Every day, 7:00-22:00</span></dd></div>
+  
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k88">Book a free session</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Vake%20Park%2C%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></section>
+</main>
+<footer class="w ft"><span>© 2026 Jenny Scott</span><span><span data-th="k89">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k90">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k91">Book a free session</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k92">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k93">Service</span> <small><span data-t="k94">optional</span></small></span><select name="service"><option value="0" data-t="k95">Start</option><option value="1" data-t="k96">Progress</option><option value="2" data-t="k97">Online</option><option value="3" data-t="k98">Small groups</option></select></label>
+        <label><span><span data-t="k99">Comment</span> <small><span data-t="k100">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k101"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k102">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k103">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<script>(function(){var q=function(k){return document.querySelector('[data-c="'+k+'"]');};
+function calc(){var w=+q('w').value,h=+q('h').value,a=+q('age').value,s=q('sex').value==='m'?5:-161,b=10*w+6.25*h-5*a+s,t=Math.round(b*+q('act').value/10)*10;document.querySelector('[data-kcal]').textContent=t.toLocaleString('ru-RU');document.querySelector('[data-cut]').textContent=Math.round(t*.82/10*1)*10;}
+document.querySelectorAll('[data-c]').forEach(function(i){i.addEventListener('input',calc);});calc();})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k105">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Услуги","k2":"Программы","k3":"Калории","k4":"Контакты","k5":"Пробная тренировка","k6":"Меню","k7":"Сертифицированный тренер · 9 лет","k8":"Я <em>Женя</em>,<br><span>ваш</span> тренер","k9":"Сила и тело, которое нравится, без голодовок и без жизни в зале. Три часа в неделю и план, который вписывается в вашу жизнь.","k10":"Записаться на пробную","k11":"Посчитать калории","k12":"клиентов","k13":"отзывы","k14":"Мои услуги","k15":"Чем могу <em>помочь</em>","k16":"Нажмите на строку, чтобы раскрыть.","k17":"Персональные тренировки","k18":"Один на один в зале: техника, план под вашу цель и прогресс каждую неделю.","k19":"Сила","k20":"Техника","k21":"Фигура","k22":"Онлайн-план","k23":"Программа в приложении, видео каждого упражнения и еженедельная сверка в чате.","k24":"Дома","k25":"Зал","k26":"В поездках","k27":"Питание","k28":"Без диет: простой метод тарелки и калории, которые вписываются в ваш день.","k29":"Метод тарелки","k30":"Рецепты","k31":"Привычки","k32":"Мини-группы","k33":"Три-пять человек: цена ниже, а настроение выше.","k34":"Утро","k35":"Вечер","k36":"Выходные","k37":"Программы","k38":"Выберите <em>темп</em>","k39":"Старт","k40":" / месяц","k41":"8 тренировок в месяц, сначала техника","k42":"Выбрать","k43":"Прогресс","k44":" / месяц","k45":"12 тренировок, план питания, сверка каждую неделю","k46":"Выбрать","k47":"Онлайн","k48":" / месяц","k49":"План в приложении, видео и чат со мной","k50":"Выбрать","k51":"Сколько калорий нужно <em>вам</em>?","k52":"Пол","k53":"Женский","k54":"Мужской","k55":"Возраст","k56":"Рост, см","k57":"Вес, кг","k58":"Активность","k59":"Офис, мало хожу","k60":"Тренировки 2-3 раза в неделю","k61":"Тренировки 4-5 раз в неделю","k62":"Чтобы держать вес","k63":"ккал в день. Чтобы спокойно худеть: около","k64":"Получить план под это","k65":"Отзывы","k66":"Настоящие <em>результаты</em>","k67":"Минус 9 кг за четыре месяца, и я наконец люблю приседания.","k68":"Ольга, 36","k69":"Спина перестала болеть после третьей недели. Техника правда важна.","k70":"Дмитрий, 42","k71":"Онлайн-план работает даже в командировках, Женя проверяет каждую неделю.","k72":"Катя, 29","k73":"Вопросы","k74":"Перед <em>первой</em> тренировкой","k75":"Я никогда не тренировалась. Мне подойдёт?","k76":"Да, большинство моих клиентов начинают с нуля. Первый месяц про технику и привычки.","k77":"Где проходят тренировки?","k78":"В зале в центре или онлайн. Летом мини-группы занимаются в парке.","k79":"Что если пропущу тренировку?","k80":"Предупредите за день, и мы перенесём без оплаты.","k81":"Контакты","k82":"Приходите в <em>зал</em>","k83":"Адрес","k84":"Iron Gym, ул. Спортивная, 5, Тбилиси","k85":"Телефон","k86":"Часы работы","k87":"Каждый день, 7:00-22:00","k88":"Пробная тренировка","k89":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k90":"Закрыть","k91":"Запись на пробную тренировку","k92":"Телефон или мессенджер","k93":"Услуга","k94":"необязательно","k95":"Старт","k96":"Прогресс","k97":"Онлайн","k98":"Мини-группы","k99":"Комментарий","k100":"необязательно","k101":"Пара слов о задаче","k102":"Отправить заявку","k103":"Спасибо! Перезвоним в течение 15 минут.","k104":"Женя Скотт - персональный тренер","k105":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

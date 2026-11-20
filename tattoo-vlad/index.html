@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k91">Vlad Snezhin - tattoo artist</title>
+<meta name="description" content="Vlad Snezhin - tattoo artist">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Unbounded:wght@500;700;900&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #0F2E2C; --fg: #F2E9DC; --mut: #9DB8B2; --acc: #D8402F; --acc-fg: #fff; --card: #14403C; --line: #255A54; --r: 18px; --rb: 12px; --fh: Unbounded, sans-serif; --fb: Inter, sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+.sh h2 { font-weight: 700; font-size: clamp(28px, 4vw, 50px); } .sh h2 em { font-style: normal; color: var(--acc); }
+.hero { position: relative; display: grid; gap: 26px; padding-block: 20px 50px; align-items: center; }
+@media (min-width: 960px) { .hero { grid-template-columns: 1fr 1fr; } }
+.hero .scr { font: 700 clamp(72px, 12vw, 170px)/.8 Caveat, cursive; color: var(--fg); transform: rotate(-6deg); display: inline-block; }
+.hero .scr em { font-style: normal; color: var(--acc); }
+.hero h1 { font: 500 clamp(16px, 1.6vw, 22px)/1.3 var(--fh); margin-top: 18px; letter-spacing: .02em; }
+.hero p { color: var(--mut); max-width: 44ch; margin: 14px 0 24px; }
+.hero .art { position: relative; justify-self: center; width: min(100%, 460px); }
+.hero .art img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 26px; }
+.hero .art::before { content: ""; position: absolute; inset: 20px -20px -20px 20px; border-radius: 26px; background: var(--acc); z-index: -1; transition: inset .5s; }
+.hero .art:hover::before { inset: 10px -10px -10px 10px; }
+.drop { position: absolute; width: 90px; aspect-ratio: 1; background: var(--acc); border-radius: 50% 50% 50% 0; transform: rotate(-45deg); right: -18px; top: -18px; animation: dr 4s ease-in-out infinite; }
+@keyframes dr { 50% { transform: rotate(-45deg) translate(6px, -6px) scale(.92); } }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.chips button { border: 1.5px solid var(--line); background: none; color: var(--fg); padding: 9px 16px; border-radius: 999px; cursor: pointer; font: 500 .9rem var(--fb); transition: background .25s, border-color .25s; }
+.chips button[aria-pressed="true"], .chips button:hover { background: var(--acc); border-color: var(--acc); }
+.wk { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 900px) { .wk { grid-template-columns: repeat(3, 1fr); } }
+.wk button { border: 0; padding: 0; background: none; border-radius: 18px; overflow: hidden; position: relative; aspect-ratio: 4 / 5; }
+.wk img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s, filter .5s; filter: saturate(.8); }
+.wk button:hover img { transform: scale(1.06) rotate(1deg); filter: none; }
+.wk span { position: absolute; left: 10px; bottom: 10px; right: 10px; background: rgba(15,46,44,.85); padding: 8px 12px; border-radius: 10px; font-weight: 600; font-size: .85rem; color: var(--fg); text-align: left; }
+.who { display: grid; gap: 30px; }
+@media (min-width: 900px) { .who { grid-template-columns: .8fr 1.2fr; } }
+.who .ed { display: grid; gap: 10px; }
+.who .ed li { display: grid; grid-template-columns: 90px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.who .ed i { font-style: normal; color: var(--acc); font-weight: 600; font-size: .86rem; }
+.skills { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+.skills span { display: grid; place-items: center; width: 74px; height: 74px; border-radius: 18px; background: var(--card); font: 700 .7rem var(--fh); text-align: center; padding: 6px; transition: transform .3s, background .3s; }
+.skills span:hover { transform: rotate(-6deg) scale(1.08); background: var(--acc); }
+.price { display: grid; gap: 22px; background: var(--card); border-radius: 26px; padding: clamp(22px, 4vw, 44px); }
+@media (min-width: 900px) { .price { grid-template-columns: 1.2fr 1fr; align-items: center; } }
+.price b.l { display: block; font: 700 .8rem var(--fh); letter-spacing: .1em; text-transform: uppercase; color: var(--mut); margin: 14px 0 8px; }
+.seg { display: flex; gap: 6px; flex-wrap: wrap; }
+.seg button { border: 1.5px solid var(--line); background: var(--bg); color: var(--fg); padding: 10px 14px; border-radius: 12px; cursor: pointer; font: 600 .9rem var(--fb); display: grid; text-align: left; }
+.seg button small { font-weight: 400; color: var(--mut); font-size: .76rem; }
+.seg button[aria-pressed="true"] { border-color: var(--acc); background: var(--acc); } .seg button[aria-pressed="true"] small { color: #fff; }
+.out { background: var(--bg); border-radius: 22px; padding: 26px; display: grid; gap: 6px; }
+.out b { font: 900 clamp(40px, 5vw, 64px)/1 var(--fh); color: var(--acc); }
+.out span { color: var(--mut); }
+.steps { display: grid; gap: 12px; }
+@media (min-width: 900px) { .steps { grid-template-columns: repeat(4, 1fr); } }
+.steps li { background: var(--card); border-radius: 20px; padding: 20px; position: relative; overflow: hidden; }
+.steps li b { display: block; font: 700 1.05rem var(--fh); margin-bottom: 6px; }
+.steps li::after { content: attr(data-n); position: absolute; right: 10px; bottom: -14px; font: 900 5rem var(--fh); color: rgba(242,233,220,.06); }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top"><span style="font:700 2rem Caveat">Snezhin</span></a>
+  <nav class="nav" data-nav><a href="#work"><span data-t="k1">Works</span></a><a href="#about"><span data-t="k2">About</span></a><a href="#price"><span data-t="k3">Price</span></a><a href="#contact"><span data-t="k4">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k5">Book a session</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k6"><span></span></button></div>
+</header>
+<main id="top">
+<section class="w hero">
+  <div class="rv"><span class="scr"><span data-th="k7">Portfolio<em>/</em></span></span>
+    <h1><span data-t="k8">Vlad Snezhin, tattoo artist and illustrator</span></h1>
+    <p data-t="k9">Blackwork, old school and fine line. Every sketch is drawn for you, never repeated. A clean studio, single-use needles and honest advice on size and place.</p>
+    <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="button" data-open="#order"><span data-t="k10">Book a consultation</span></button><a class="btn btn--o" href="#price"><span data-t="k11">Estimate the price</span></a></p></div>
+  <div class="art rv d1"><img src="../_img/ta-me.webp" srcset="../_img/ta-me-sm.webp 700w, ../_img/ta-me.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Vlad at work" loading="lazy" decoding="async"><span class="drop" aria-hidden="true"></span></div>
+</section>
+<section class="w sec" id="work"><div class="sh rv"><span class="k" data-t="k12">Works</span><h2 data-th="k13">Done in <em>this</em> studio</h2><p data-t="k14">Filter by style, tap a photo to open it large.</p></div>
+  <div class="chips" data-filters role="group"><button type="button" data-f="all" aria-pressed="true"><span data-t="k15">All</span></button><button type="button" data-f="black" aria-pressed="false"><span data-t="k16">Blackwork</span></button><button type="button" data-f="color" aria-pressed="false"><span data-t="k17">Colour</span></button><button type="button" data-f="fine" aria-pressed="false"><span data-t="k18">Fine line</span></button><button type="button" data-f="flash" aria-pressed="false"><span data-t="k19">Flash</span></button></div>
+  <div class="wk"><button class="rv" type="button" data-zoom="ta-2" data-cat="color"><img src="../_img/ta-2.webp" srcset="../_img/ta-2-sm.webp 700w, ../_img/ta-2.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k20">Old school sleeve</span></button><button class="rv d1" type="button" data-zoom="ta-3" data-cat="color"><img src="../_img/ta-3.webp" srcset="../_img/ta-3-sm.webp 700w, ../_img/ta-3.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k21">Graffiti arm</span></button><button class="rv d2" type="button" data-zoom="ta-1" data-cat="black"><img src="../_img/ta-1.webp" srcset="../_img/ta-1-sm.webp 700w, ../_img/ta-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k22">Blackwork shading</span></button><button class="rv" type="button" data-zoom="ta-4" data-cat="fine"><img src="../_img/ta-4.webp" srcset="../_img/ta-4-sm.webp 700w, ../_img/ta-4.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k23">Fine line word</span></button><button class="rv d1" type="button" data-zoom="ta-6" data-cat="black"><img src="../_img/ta-6.webp" srcset="../_img/ta-6-sm.webp 700w, ../_img/ta-6.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k24">Dotwork in progress</span></button><button class="rv d2" type="button" data-zoom="ta-5" data-cat="flash"><img src="../_img/ta-5.webp" srcset="../_img/ta-5-sm.webp 700w, ../_img/ta-5.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span data-t="k25">Flash sheets</span></button></div></section>
+<section class="w sec" id="about"><div class="who">
+  <div><div class="sh rv"><span class="k" data-t="k26">Who am I</span><h2 data-th="k27">An illustrator who <em>tattoos</em></h2><p data-t="k28">I drew comics and book covers for eight years before the first tattoo. That is why my sketches have a story, not only lines.</p></div>
+    <div class="skills"><span>Blackwork</span><span>Old school</span><span>Fine line</span><span>Dotwork</span><span>Cover-up</span><span>Sketch</span></div></div>
+  <ol class="ed rv d1"><li><i>2008-2016</i><span data-t="k29">Illustration: comics, book covers, posters</span></li><li><i>2016</i><span data-t="k30">First tattoo, apprenticeship in a Tbilisi studio</span></li><li><i>2019</i><span data-t="k31">Guest spots in Berlin and Warsaw</span></li><li><i>2021</i><span data-t="k32">Own studio, 2,000+ tattoos</span></li></ol>
+</div></section>
+<section class="w sec" id="price"><div class="sh rv"><span class="k" data-t="k33">Price</span><h2 data-th="k34">How much will <em>mine</em> cost?</h2><p data-t="k35">Pick the size and the place. It is a guide, the final price is fixed after the sketch.</p></div>
+  <div class="price rv"><div>
+    <b class="l"><span data-t="k36">Size</span></b><div class="seg" data-g="s"><button type="button" data-v="60" aria-pressed="false">S<small><span data-t="k37">up to 5 cm</span></small></button><button type="button" data-v="140" aria-pressed="true">M<small><span data-t="k38">5-12 cm</span></small></button><button type="button" data-v="260" aria-pressed="false">L<small><span data-t="k39">12-20 cm</span></small></button><button type="button" data-v="900" aria-pressed="false">XL<small><span data-t="k40">sleeve, back</span></small></button></div>
+    <b class="l"><span data-t="k41">Place</span></b><div class="seg" data-g="p"><button type="button" data-v="1" aria-pressed="true"><span data-t="k42">Forearm</span></button><button type="button" data-v="1.05" aria-pressed="false"><span data-t="k43">Shoulder</span></button><button type="button" data-v="1.1" aria-pressed="false"><span data-t="k44">Calf</span></button><button type="button" data-v="1.35" aria-pressed="false"><span data-t="k45">Ribs</span></button><button type="button" data-v="1.25" aria-pressed="false"><span data-t="k46">Hand, fingers</span></button></div></div>
+    <div class="out"><span><span data-t="k47">about</span></span><b data-sum>$140</b><span data-time><span data-t="k48">one session, 2-3 hours</span></span><button class="btn" type="button" style="margin-top:12px" data-open="#order"><span data-t="k49">Send my idea</span></button></div></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k50">Process</span><h2 data-th="k51">From idea to <em>healed</em> tattoo</h2></div>
+  <ol class="steps"><li class="rv" data-n="01"><b data-t="k52">Idea</b><span data-t="k53">You send references and the place on the body.</span></li><li class="rv d1" data-n="02"><b data-t="k54">Sketch</b><span data-t="k55">I draw it in a week, we change what you want.</span></li><li class="rv d2" data-n="03"><b data-t="k56">Session</b><span data-t="k57">Clean studio, single-use needles, breaks when needed.</span></li><li class="rv d3" data-n="04"><b data-t="k58">Healing</b><span data-t="k59">A care guide and a free touch-up in two months.</span></li></ol></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k60">Aftercare and questions</span><h2 data-th="k61">Good to know</h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k62">Does it hurt?</span></summary><p data-t="k63">It depends on the place. Ribs and hands are the most sensitive, the forearm and the shoulder are easy.</p></details><details class="rv"><summary><span data-t="k64">How do I care for a new tattoo?</span></summary><p data-t="k65">A film for the first days, then a cream twice a day, no sun and no pools for two weeks.</p></details><details class="rv"><summary><span data-t="k66">Do you do cover-ups?</span></summary><p data-t="k67">Yes, after a look at the old work. Sometimes a laser session first makes the result better.</p></details></div></section>
+<section class="w sec" id="contact"><div class="sh rv"><span class="k" data-t="k68">Contacts</span><h2 data-th="k69">The <em>studio</em></h2></div>
+  <div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k70">Address</span></dt><dd><span data-t="k71">Ink Room, 9 Iron Street, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k72">Phone</span></dt><dd>+995 555 66 00 66</dd></div>
+  <div><dt><span data-t="k73">Hours</span></dt><dd><span data-t="k74">Tue-Sun, 12:00-21:00</span></dd></div>
+  
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k75">Book a consultation</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Marjanishvili%2C%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></section>
+</main>
+<footer class="w ft"><span>© 2026 Vlad Snezhin Tattoo</span><span><span data-th="k76">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k77">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k78">Tell me about your idea</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k79">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k80">Service</span> <small><span data-t="k81">optional</span></small></span><select name="service"><option value="0" data-t="k82">Consultation</option><option value="1" data-t="k83">Small tattoo</option><option value="2" data-t="k84">Big project</option><option value="3" data-t="k85">Cover-up</option></select></label>
+        <label><span><span data-t="k86">Comment</span> <small><span data-t="k87">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k88"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k89">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k90">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<dialog class="lb" id="lb"><img src="" alt=""><p data-lbc></p></dialog>
+<script>(function(){var d=document.getElementById('lb');document.addEventListener('click',function(e){var z=e.target.closest('[data-zoom]');if(z){d.querySelector('img').src='../_img/'+z.getAttribute('data-zoom')+'.webp';var c=z.querySelector('[data-cap]');d.querySelector('[data-lbc]').textContent=c?c.textContent:'';d.showModal();return;}if(e.target===d||e.target.closest('#lb img'))d.close();});})();</script>
+<script>(function(){var s=140,p=1;function upd(){var v=Math.round(s*p/10)*10,ru=window.TPL&&TPL.lang()==='ru';document.querySelector('[data-sum]').textContent='$'+v;document.querySelector('[data-time]').textContent=s>=900?(ru?'несколько сеансов по 4-5 часов':'several sessions of 4-5 hours'):s>=260?(ru?'один долгий сеанс, 4-6 часов':'one long session, 4-6 hours'):s>=140?(ru?'один сеанс, 2-3 часа':'one session, 2-3 hours'):(ru?'около часа':'about an hour');}
+document.querySelectorAll('[data-g]').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('[data-v]');if(!b)return;g.querySelectorAll('[data-v]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});if(g.getAttribute('data-g')==='s')s=+b.getAttribute('data-v');else p=+b.getAttribute('data-v');upd();});});document.addEventListener('langchange',upd);upd();})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k92">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Работы","k2":"Обо мне","k3":"Цена","k4":"Контакты","k5":"Записаться","k6":"Меню","k7":"Портфолио<em>/</em>","k8":"Влад Снежин, тату-мастер и иллюстратор","k9":"Блэкворк, олдскул и тонкая линия. Каждый эскиз рисую под вас и не повторяю. Чистая студия, одноразовые иглы и честный совет по размеру и месту.","k10":"Записаться на консультацию","k11":"Узнать цену","k12":"Работы","k13":"Сделано в <em>этой</em> студии","k14":"Фильтруйте по стилю, нажмите на фото, чтобы открыть крупно.","k15":"Все","k16":"Блэкворк","k17":"Цвет","k18":"Тонкая линия","k19":"Флеш","k20":"Олдскул рукав","k21":"Граффити на руке","k22":"Блэкворк, растушёвка","k23":"Тонкая надпись","k24":"Дотворк в процессе","k25":"Флеш-эскизы","k26":"Кто я","k27":"Иллюстратор, который <em>татуирует</em>","k28":"Восемь лет рисовал комиксы и обложки книг до первой татуировки. Поэтому в моих эскизах есть история, а не только линии.","k29":"Иллюстрация: комиксы, обложки, постеры","k30":"Первая татуировка, ученичество в студии Тбилиси","k31":"Гостевые сессии в Берлине и Варшаве","k32":"Своя студия, 2 000+ татуировок","k33":"Цена","k34":"Сколько будет стоить <em>моя</em>?","k35":"Выберите размер и место. Это ориентир, итоговую цену фиксирую после эскиза.","k36":"Размер","k37":"до 5 см","k38":"5-12 см","k39":"12-20 см","k40":"рукав, спина","k41":"Место","k42":"Предплечье","k43":"Плечо","k44":"Голень","k45":"Рёбра","k46":"Кисть, пальцы","k47":"примерно","k48":"один сеанс, 2-3 часа","k49":"Отправить идею","k50":"Как проходит","k51":"От идеи до <em>зажившей</em> татуировки","k52":"Идея","k53":"Вы присылаете референсы и место на теле.","k54":"Эскиз","k55":"Рисую за неделю, правим что хотите.","k56":"Сеанс","k57":"Чистая студия, одноразовые иглы, перерывы по просьбе.","k58":"Заживление","k59":"Памятка по уходу и бесплатная коррекция через два месяца.","k60":"Уход и вопросы","k61":"Полезно знать","k62":"Это больно?","k63":"Зависит от места. Рёбра и кисти самые чувствительные, предплечье и плечо переносятся легко.","k64":"Как ухаживать за новой татуировкой?","k65":"Плёнка первые дни, потом крем дважды в день, без солнца и бассейна две недели.","k66":"Вы перекрываете старые татуировки?","k67":"Да, после осмотра старой работы. Иногда сначала лучше сеанс лазера.","k68":"Контакты","k69":"<em>Студия</em>","k70":"Адрес","k71":"Ink Room, ул. Железная, 9, Тбилиси","k72":"Телефон","k73":"Часы работы","k74":"Вт-Вс, 12:00-21:00","k75":"Записаться на консультацию","k76":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k77":"Закрыть","k78":"Расскажите об идее","k79":"Телефон или мессенджер","k80":"Услуга","k81":"необязательно","k82":"Консультация","k83":"Маленькая татуировка","k84":"Большой проект","k85":"Перекрытие","k86":"Комментарий","k87":"необязательно","k88":"Пара слов о задаче","k89":"Отправить заявку","k90":"Спасибо! Перезвоним в течение 15 минут.","k91":"Влад Снежин - тату-мастер","k92":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

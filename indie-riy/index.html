@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k50">riy.games - indie game developer</title>
+<meta name="description" content="riy.games - indie game developer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #000; --fg: #F1EEFF; --mut: #A8A2C6; --acc: #8B5CF6; --card: #121016; --line: #2A2533; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 Inter, sans-serif; }
+.w { max-width: 1120px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+.px { font-family: "Press Start 2P", monospace; }
+.hd { display: flex; align-items: center; gap: 20px; min-height: 76px; }
+.logo { font: 400 1.6rem "Brush Script MT", "Segoe Script", cursive; color: var(--acc); text-decoration: none; font-style: italic; }
+.nav { margin-left: auto; display: none; gap: 24px; } .nav a { text-decoration: none; color: var(--mut); font-size: .92rem; } .nav a:hover, .nav a:first-child { color: var(--acc); }
+@media (min-width: 860px) { .nav { display: flex; } }
+.lang { display: inline-flex; gap: 2px; margin-left: auto; } @media (min-width: 860px) { .lang { margin-left: 16px; } }
+.lang button { border: 1px solid var(--line); background: none; color: var(--mut); padding: 5px 9px; font: 400 .6rem "Press Start 2P"; cursor: pointer; } .lang button[aria-pressed="true"] { background: var(--acc); color: #fff; border-color: var(--acc); }
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border: 0; background: var(--acc); color: #fff; font: 400 .7rem "Press Start 2P"; cursor: pointer; text-decoration: none; box-shadow: 4px 4px 0 #4C2BB0; transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #4C2BB0; } .btn:active { transform: translate(2px, 2px); box-shadow: 0 0 0 #4C2BB0; }
+.hero { display: grid; gap: 30px; align-items: center; padding-block: 50px 40px; }
+@media (min-width: 900px) { .hero { grid-template-columns: 1.2fr .8fr; } }
+.hero h1 { font: 700 clamp(34px, 5vw, 60px)/1.05 Inter; letter-spacing: -.02em; }
+.hero h1 span { color: var(--acc); }
+.hero p { color: var(--mut); margin: 16px 0 24px; max-width: 52ch; }
+.cat { display: grid; grid-template-columns: repeat(12, 1fr); width: min(100%, 300px); justify-self: center; aspect-ratio: 1; filter: drop-shadow(0 0 30px rgba(139,92,246,.35)); animation: bob 3s steps(4) infinite; }
+.cat i { background: transparent; } .cat i.on { background: var(--acc); } .cat i.eye { background: #fff; }
+.cat.blink i.eye { background: var(--acc); }
+@keyframes bob { 50% { transform: translateY(-8px); } }
+.spark { position: absolute; width: 10px; height: 10px; background: var(--acc); animation: tw 1.6s steps(2) infinite; }
+@keyframes tw { 50% { opacity: .2; } }
+.sec { padding-block: clamp(50px, 8vw, 90px); }
+h2.t { font: 700 clamp(26px, 3.4vw, 40px)/1.1 Inter; margin-bottom: 22px; }
+h2.t::before { content: "> "; color: var(--acc); font-family: "Press Start 2P"; font-size: .6em; vertical-align: middle; }
+.skills { display: grid; gap: 14px; }
+@media (min-width: 800px) { .skills { grid-template-columns: repeat(3, 1fr); } }
+.sk { background: var(--card); border: 1px solid var(--line); padding: 18px; transition: border-color .3s, transform .3s; }
+.sk:hover { border-color: var(--acc); transform: translateY(-4px); }
+.sk b { display: block; margin-bottom: 10px; }
+.sk span { display: inline-block; font: 400 .55rem "Press Start 2P"; background: #1D1828; color: #C9B8FF; padding: 6px 8px; margin: 0 4px 6px 0; }
+.games { display: grid; gap: 16px; }
+@media (min-width: 860px) { .games { grid-template-columns: repeat(3, 1fr); } }
+.g { background: var(--card); border: 1px solid var(--line); cursor: pointer; text-align: left; color: inherit; font: inherit; padding: 0; transition: transform .3s, border-color .3s; }
+.g:hover { transform: translateY(-6px); border-color: var(--gc); }
+.g .sc { display: block; aspect-ratio: 16 / 10; background: linear-gradient(var(--gc), #000); position: relative; overflow: hidden; image-rendering: pixelated; }
+.g .sc::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: repeating-linear-gradient(90deg, #000 0 16px, #111 16px 32px); }
+.g .sc::after { content: ""; position: absolute; left: 20%; bottom: 30%; width: 24px; height: 24px; background: #fff; box-shadow: 24px -24px 0 #fff, 120px -40px 0 var(--gc), 150px -10px 0 #fff; animation: run 2.4s steps(6) infinite; }
+@keyframes run { 50% { transform: translateX(60px); } }
+.g div { padding: 16px; display: grid; gap: 6px; } .g b { font-size: 1.15rem; } .g small { font: 400 .55rem "Press Start 2P"; color: var(--gc); } .g p { color: var(--mut); font-size: .92rem; }
+.tl { display: grid; gap: 14px; position: relative; padding-left: 40px; }
+.tl::before { content: ""; position: absolute; left: 13px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+.tl li { background: var(--card); border: 1px solid var(--line); padding: 18px; position: relative; }
+.tl li::before { content: attr(data-y); position: absolute; left: -40px; top: 16px; width: 28px; height: 28px; border-radius: 50%; background: var(--acc); font: 400 .45rem "Press Start 2P"; display: grid; place-items: center; }
+.tl b { display: block; } .tl em { font-style: normal; color: var(--acc); font-size: .86rem; }
+.pad { display: grid; gap: 20px; align-items: start; }
+@media (min-width: 860px) { .pad { grid-template-columns: auto 1fr; } }
+.grid { display: grid; grid-template-columns: repeat(12, 26px); grid-template-rows: repeat(12, 26px); gap: 1px; background: var(--line); border: 1px solid var(--line); touch-action: none; user-select: none; }
+@media (max-width: 420px) { .grid { grid-template-columns: repeat(12, 22px); grid-template-rows: repeat(12, 22px); } }
+.grid i { background: #0B0A0E; cursor: crosshair; }
+.pal { display: flex; gap: 6px; flex-wrap: wrap; margin: 14px 0; } .pal button { width: 34px; height: 34px; border: 2px solid var(--line); cursor: pointer; } .pal button[aria-pressed="true"] { border-color: #fff; }
+.cta { border: 2px solid var(--acc); padding: clamp(22px, 4vw, 44px); display: grid; gap: 16px; text-align: center; justify-items: center; box-shadow: 8px 8px 0 #2A1A5E; }
+.cta h2 { font: 400 clamp(14px, 2vw, 22px)/1.6 "Press Start 2P"; }
+.ft { border-top: 1px solid var(--line); padding-block: 22px 80px; color: var(--mut); font-size: .84rem; display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; } .ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); border: 2px solid var(--acc); border-radius: 0; }
+.fm input, .fm textarea, .fm select { border-color: var(--line); background: #0B0A0E; color: var(--fg); border-radius: 0; }
+.fm .btn { justify-content: center; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="w hd"><a class="logo" href="#top">riycreatess</a><nav class="nav"><a href="#top"><span data-t="k1">Home</span></a><a href="#about"><span data-t="k2">About</span></a><a href="#games"><span data-t="k3">Games</span></a><a href="#pad"><span data-t="k4">Pixel pad</span></a></nav><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div></header>
+<main id="top">
+<section class="w hero" style="position:relative">
+  <div class="rv"><span class="px" style="font-size:.7rem;color:var(--acc)">INDIE GAME DEV</span>
+    <h1><span data-th="k5">I make small games with <span>big hearts</span></span></h1>
+    <p data-t="k6">Over five years of building games for PC and the browser: pixel art, tight controls and stories that fit in an evening. I also help studios with prototypes and game feel.</p>
+    <p style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn" type="button" data-open="#order"><span data-t="k7">Start a project</span></button><a class="btn" style="background:#1D1828;box-shadow:4px 4px 0 #000" href="#games"><span data-t="k8">My games</span></a></p></div>
+  <div class="cat rv d1" data-cat aria-hidden="true"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="eye"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="eye"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class=""></i><i class="on"></i><i class="on"></i><i class=""></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
+  <span class="spark" style="right:8%;top:20%"></span><span class="spark" style="right:30%;top:70%;animation-delay:-.8s"></span>
+</section>
+<section class="w sec" id="about"><h2 class="t" data-t="k9">About me</h2>
+  <p class="rv" data-t="k10">I am a passionate creative developer and designer. I believe in the power of good design and clean code to solve real problems: in a game, a bad jump feels worse than a bug. When I am not coding, I draw pixel art, explore new design trends and play other people's jam games.</p>
+  <div class="skills" style="margin-top:26px"><div class="sk rv"><b data-t="k11">Engines</b><span>Godot</span><span>Unity</span><span>PICO-8</span><span>Phaser</span></div><div class="sk rv d1"><b data-t="k12">Code</b><span>GDScript</span><span>C#</span><span>Lua</span><span>TypeScript</span></div><div class="sk rv d2"><b data-t="k13">Art and sound</b><span>Aseprite</span><span>Figma</span><span>Bfxr</span><span>FL Studio</span></div></div></section>
+<section class="w sec" id="games"><h2 class="t" data-t="k14">Games</h2>
+  <div class="games"><button class="g rv" type="button" data-open="#order" style="--gc:#7C5CFF"><span class="sc" aria-hidden="true"></span><div><small>Godot · Steam</small><b data-t="k15">Moss Knight</b><p data-t="k16">A tiny metroidvania about a knight made of moss. 3 hours, 12 bosses.</p></div></button><button class="g rv d1" type="button" data-open="#order" style="--gc:#FF8A4C"><span class="sc" aria-hidden="true"></span><div><small>Unity · itch.io</small><b data-t="k17">Night Bakery</b><p data-t="k18">A cosy management game: bake for a city of ghosts until dawn.</p></div></button><button class="g rv d2" type="button" data-open="#order" style="--gc:#31D0AA"><span class="sc" aria-hidden="true"></span><div><small>PICO-8 · jam</small><b data-t="k19">Pixel Pond</b><p data-t="k20">A fishing game in 48 hours for a game jam, 2nd place.</p></div></button></div></section>
+<section class="w sec"><h2 class="t" data-t="k21">Experience</h2>
+  <ol class="tl"><li class="rv" data-y="25"><b data-t="k22">Lead developer, Night Bakery</b><em>2025</em> · <span data-t="k23">15,000 copies on Steam, 92% positive</span></li><li class="rv" data-y="23"><b data-t="k24">Gameplay programmer, small studio</b><em>2023</em> · <span data-t="k25">combat, enemies and save system</span></li><li class="rv" data-y="21"><b data-t="k26">First game jam win</b><em>2021</em> · <span data-t="k27">Pixel Pond, 2nd place of 400</span></li></ol></section>
+<section class="w sec" id="pad"><h2 class="t" data-t="k28">Draw something</h2>
+  <div class="pad rv"><div class="grid" data-grid><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div><p data-t="k29">Pick a colour and draw with the mouse or a finger. This is how every sprite of my games starts: twelve by twelve pixels and an idea.</p>
+    <div class="pal" role="group"><button type="button" style="background:#8B5CF6" data-c="#8B5CF6" aria-pressed="true" aria-label="#8B5CF6"></button><button type="button" style="background:#F1EEFF" data-c="#F1EEFF" aria-pressed="false" aria-label="#F1EEFF"></button><button type="button" style="background:#31D0AA" data-c="#31D0AA" aria-pressed="false" aria-label="#31D0AA"></button><button type="button" style="background:#FF8A4C" data-c="#FF8A4C" aria-pressed="false" aria-label="#FF8A4C"></button><button type="button" style="background:#FF5C8A" data-c="#FF5C8A" aria-pressed="false" aria-label="#FF5C8A"></button><button type="button" style="background:#FFD23F" data-c="#FFD23F" aria-pressed="false" aria-label="#FFD23F"></button><button type="button" style="background:#0B0A0E" data-c="#0B0A0E" aria-pressed="false" aria-label="#0B0A0E"></button></div>
+    <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="button" data-clear><span data-t="k30">Clear</span></button><button class="btn" type="button" data-catd style="background:#1D1828;box-shadow:4px 4px 0 #000"><span data-t="k31">Draw the cat</span></button></p></div></div></section>
+<section class="w sec"><div class="cta rv"><h2><span data-t="k32">Got a game idea?</span></h2><p data-t="k33">Prototypes, game feel, pixel art. Tell me about it.</p><button class="btn" type="button" data-open="#order"><span data-t="k34">Let's talk</span></button></div></section>
+</main>
+<footer class="w ft"><span>© 2026 riy.games</span><span><span data-th="k35">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k36">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k37">Tell me about your game</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k38">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k39">Service</span> <small><span data-t="k40">optional</span></small></span><select name="service"><option value="0" data-t="k41">Prototype</option><option value="1" data-t="k42">Game feel and polish</option><option value="2" data-t="k43">Pixel art</option><option value="3" data-t="k44">Game jam team</option></select></label>
+        <label><span><span data-t="k45">Comment</span> <small><span data-t="k46">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k47"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k48">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k49">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<script>(function(){var c=document.querySelector('[data-cat]');setInterval(function(){c.classList.add('blink');setTimeout(function(){c.classList.remove('blink');},160);},3200);
+var g=document.querySelector('[data-grid]'),col='#8B5CF6',down=false,cells=[].slice.call(g.children);
+function paint(e){var t=document.elementFromPoint(e.clientX,e.clientY);if(t&&t.parentNode===g)t.style.background=col;}
+g.addEventListener('pointerdown',function(e){down=true;paint(e);});addEventListener('pointermove',function(e){if(down)paint(e);});addEventListener('pointerup',function(){down=false;});
+document.querySelectorAll('[data-c]').forEach(function(b){b.addEventListener('click',function(){col=b.getAttribute('data-c');document.querySelectorAll('[data-c]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});});});
+document.querySelector('[data-clear]').addEventListener('click',function(){cells.forEach(function(i){i.style.background='';});});
+var CAT=["............",".#........#.",".##......##.",".##########.",".##e####e##.",".##########.",".####..####.","..########..","...######...","..########..","..##.##.##..","............"];document.querySelector('[data-catd]').addEventListener('click',function(){cells.forEach(function(i,n){var ch=CAT[Math.floor(n/12)][n%12];i.style.background=ch==='#'?'#8B5CF6':ch==='e'?'#F1EEFF':'';});});})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k51">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Главная","k2":"Обо мне","k3":"Игры","k4":"Пиксели","k5":"Делаю маленькие игры с <span>большим сердцем</span>","k6":"Больше пяти лет делаю игры для ПК и браузера: пиксель-арт, отзывчивое управление и истории на один вечер. Помогаю студиям с прототипами и ощущением от игры.","k7":"Начать проект","k8":"Мои игры","k9":"Обо мне","k10":"Увлечённый разработчик и дизайнер. Верю, что хороший дизайн и чистый код решают настоящие проблемы: в игре плохой прыжок ощущается хуже бага. Когда не программирую, рисую пиксель-арт, слежу за трендами и играю в чужие игры с геймджемов.","k11":"Движки","k12":"Код","k13":"Графика и звук","k14":"Игры","k15":"Моховой рыцарь","k16":"Маленькая метроидвания про рыцаря из мха. 3 часа, 12 боссов.","k17":"Ночная пекарня","k18":"Уютный менеджмент: печём хлеб для города призраков до рассвета.","k19":"Пиксельный пруд","k20":"Игра про рыбалку за 48 часов для геймджема, 2 место.","k21":"Опыт","k22":"Ведущий разработчик, Night Bakery","k23":"15 000 копий в Steam, 92% положительных","k24":"Геймплей-программист, небольшая студия","k25":"бой, враги и система сохранений","k26":"Первая победа на геймджеме","k27":"Pixel Pond, 2 место из 400","k28":"Нарисуйте что-нибудь","k29":"Выберите цвет и рисуйте мышью или пальцем. Так начинается каждый спрайт моих игр: двенадцать на двенадцать пикселей и идея.","k30":"Очистить","k31":"Нарисовать кота","k32":"Есть идея игры?","k33":"Прототипы, ощущение от игры, пиксель-арт. Расскажите.","k34":"Обсудить","k35":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k36":"Закрыть","k37":"Расскажите о вашей игре","k38":"Телефон или мессенджер","k39":"Услуга","k40":"необязательно","k41":"Прототип","k42":"Ощущение и полировка","k43":"Пиксель-арт","k44":"Команда на геймджем","k45":"Комментарий","k46":"необязательно","k47":"Пара слов о задаче","k48":"Отправить заявку","k49":"Спасибо! Перезвоним в течение 15 минут.","k50":"riy.games - инди-разработчик игр","k51":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

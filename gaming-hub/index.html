@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k65">PXL House - services for gamers</title>
+<meta name="description" content="PXL House - services for gamers">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #1B1C1A; --bg2: #262725; --grey: #C9CCCF; --grey2: #B7BABD; --ink: #121311; --lime: #C4FF2E; --muted: #8E918C; }
+body { background: var(--bg); color: #EDEEEA; font: 500 16px/1.55 "Inter Tight", system-ui, sans-serif; }
+.w { max-width: 1280px; margin: 0 auto; padding-inline: clamp(14px, 3vw, 40px); }
+.mono { font: 500 .72rem/1.3 "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase; }
+/* header */
+.hd { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; min-height: 76px; gap: 14px; font-size: .86rem; }
+.hd nav { display: none; gap: 26px; }
+.hd nav a { text-decoration: none; color: #DADBD6; position: relative; } .hd nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--lime); transition: right .3s; } .hd nav a:hover::after { right: 0; }
+@media (min-width: 900px) { .hd nav { display: flex; } }
+.logo { justify-self: center; display: grid; justify-items: center; gap: 2px; text-decoration: none; font: 600 .68rem "Inter Tight"; letter-spacing: .02em; }
+.logo svg { width: 40px; height: 40px; transition: transform .6s cubic-bezier(.34,1.56,.64,1); } .logo:hover svg { transform: rotate(90deg); }
+.hd .r { display: flex; gap: 14px; justify-content: flex-end; align-items: center; }
+.lang { display: inline-flex; gap: 2px; } .lang button { border: 0; background: none; color: var(--muted); font: 600 .78rem "Inter Tight"; cursor: pointer; padding: 4px 6px; } .lang button[aria-pressed="true"] { color: #fff; }
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 14px; border: 0; background: var(--lime); color: var(--ink); font: 700 .95rem "Inter Tight"; cursor: pointer; text-decoration: none; transition: transform .25s, background .25s; }
+.btn:hover { transform: translateY(-2px); background: #fff; }
+.btn--d { background: var(--ink); color: var(--lime); } .btn--d:hover { background: #000; }
+/* hero card with the goo blob */
+.hero { position: relative; margin-top: 8px; background: var(--grey); color: var(--ink); border-radius: 26px; overflow: hidden; min-height: min(88vh, 760px); display: grid; align-content: center; isolation: isolate; cursor: crosshair; }
+.hero canvas.goo { position: absolute; inset: 0; width: 100%; height: 100%; filter: url(#goo); z-index: -1; }
+.hero h1 { font: 600 clamp(40px, 7.4vw, 108px)/.98 "Inter Tight"; letter-spacing: -.04em; text-align: center; padding: 0 4%; position: relative; z-index: 2; pointer-events: none; }
+.hero h1 i { font-style: italic; font-weight: 800; letter-spacing: -.03em; }
+.hero .sub { text-align: center; margin-top: 18px; font-size: 1.05rem; color: #3C3E3B; position: relative; z-index: 2; pointer-events: none; }
+.hero .acts { display: flex; gap: 10px; justify-content: center; margin-top: 26px; position: relative; z-index: 2; flex-wrap: wrap; }
+.cube { position: absolute; right: 7%; top: 12%; width: clamp(90px, 13vw, 190px); aspect-ratio: 1; perspective: 700px; z-index: 1; pointer-events: none; }
+.cube__in { position: absolute; inset: 0; transform-style: preserve-3d; animation: cube 14s linear infinite; }
+.cube__in i { position: absolute; inset: 0; border: 2px solid rgba(18,19,17,.75); border-radius: 14px; background: linear-gradient(135deg, rgba(255,255,255,.55), rgba(255,255,255,.08)); backdrop-filter: blur(2px); }
+.cube__in i:nth-child(1) { transform: translateZ(calc(var(--s) / 2)); } .cube__in i:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); }
+.cube__in i:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); } .cube__in i:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); }
+.cube__in i:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); background: var(--lime); } .cube__in i:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); }
+@keyframes cube { from { transform: rotateX(-24deg) rotateY(0); } to { transform: rotateX(-24deg) rotateY(360deg); } }
+.cube2 { left: 5%; top: auto; bottom: 9%; right: auto; width: clamp(60px, 8vw, 110px); }
+.cube2 .cube__in { animation-duration: 20s; animation-direction: reverse; }
+.logos { position: absolute; left: 0; right: 0; bottom: 26px; display: flex; justify-content: center; gap: clamp(18px, 5vw, 70px); flex-wrap: wrap; font: 800 clamp(.9rem, 1.6vw, 1.3rem) "Inter Tight"; color: #6F726E; z-index: 2; letter-spacing: -.02em; }
+.logos span { display: inline-flex; gap: 8px; align-items: center; transition: color .25s; pointer-events: auto; } .logos span:hover { color: var(--ink); }
+.logos span::before { content: ""; width: 14px; height: 14px; border-radius: 4px; background: currentColor; }
+.hint-m { position: absolute; left: 50%; bottom: 74px; transform: translateX(-50%); width: 40px; height: 40px; border-radius: 12px; background: var(--lime); display: grid; place-items: center; z-index: 2; animation: hop 1.8s ease-in-out infinite; }
+@keyframes hop { 50% { transform: translate(-50%, 8px); } }
+@media (max-width: 700px) { .logos { bottom: 18px; gap: 12px 20px; } .hint-m { display: none; } .cube { right: 4%; top: 6%; } }
+/* statement lights up word by word while scrolling */
+.say { padding-block: clamp(80px, 12vw, 160px); }
+.say p { font: 600 clamp(30px, 4.6vw, 64px)/1.08 "Inter Tight"; letter-spacing: -.03em; max-width: 18ch; }
+.say p:nth-child(2) { margin-left: clamp(0px, 8vw, 120px); }
+.say .wd { color: #3A3B39; transition: color .3s; } .say .wd.on { color: var(--lime); }
+/* products */
+.sec { padding-block: clamp(50px, 8vw, 100px); }
+.sec-h { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 30px; }
+.sec-h h2 { font: 600 clamp(30px, 4.4vw, 58px)/1 "Inter Tight"; letter-spacing: -.035em; }
+.sec-h h2 i { font-style: italic; font-weight: 800; color: var(--lime); }
+.sec-h p { color: var(--muted); max-width: 46ch; }
+.prods { display: grid; gap: 14px; }
+@media (min-width: 760px) { .prods { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .prods { grid-template-columns: repeat(4, 1fr); } }
+.pr { position: relative; min-height: 300px; border-radius: 22px; background: var(--bg2); padding: 22px; display: grid; align-content: end; overflow: hidden; isolation: isolate; text-decoration: none; transition: color .35s; cursor: pointer; border: 0; text-align: left; color: inherit; font: inherit; }
+.pr::before { content: ""; position: absolute; inset: 0; background: var(--lime); clip-path: circle(0 at var(--mx, 50%) var(--my, 100%)); transition: clip-path .55s cubic-bezier(.6,0,.2,1); z-index: -1; }
+.pr:hover { color: var(--ink); } .pr:hover::before { clip-path: circle(150% at var(--mx, 50%) var(--my, 100%)); }
+.pr b { font: 800 1.7rem/1 "Inter Tight"; letter-spacing: -.03em; display: block; margin-top: 8px; }
+.pr span.d { color: var(--muted); transition: color .35s; display: block; margin-top: 10px; } .pr:hover span.d { color: #2A2B29; }
+.pr .ar { position: absolute; right: 18px; top: 18px; width: 42px; height: 42px; border-radius: 12px; background: #333431; display: grid; place-items: center; font-size: 1.2rem; transition: transform .4s, background .3s; }
+.pr:hover .ar { transform: rotate(45deg); background: var(--ink); color: var(--lime); }
+.pr .px { position: absolute; left: 22px; top: 22px; display: grid; grid-template-columns: repeat(4, 10px); gap: 3px; }
+.pr .px i { width: 10px; height: 10px; border-radius: 3px; background: #3A3B39; transition: background .3s; }
+.pr .px i.f { background: var(--lime); } .pr:hover .px i.f { background: var(--ink); }
+/* numbers */
+.nums { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 900px) { .nums { grid-template-columns: repeat(4, 1fr); } }
+.nums div { border-top: 2px solid #3A3B39; padding-top: 16px; transition: border-color .3s; } .nums div:hover { border-color: var(--lime); }
+.nums b { display: block; font: 800 clamp(40px, 6vw, 84px)/1 "Inter Tight"; letter-spacing: -.05em; color: #fff; font-variant-numeric: tabular-nums; }
+.nums span { color: var(--muted); }
+/* vacancies */
+.jobs-w { display: grid; gap: 30px; }
+@media (min-width: 900px) { .jobs-w { grid-template-columns: .7fr 1.3fr; } }
+.jobs-w .t { font: 600 clamp(30px, 3.6vw, 48px)/1 "Inter Tight"; letter-spacing: -.03em; }
+.jobs-w .t span { display: block; padding-left: 1.6em; }
+.jobs-w p { color: var(--muted); margin: 18px 0; max-width: 32ch; }
+.jobs-w .lk { color: var(--lime); font-weight: 600; text-decoration: none; }
+.jobs { border-top: 1px solid #3A3B39; }
+.job { width: 100%; display: grid; grid-template-columns: 110px 1fr 40px; gap: 14px; align-items: center; padding: 22px 6px; border: 0; border-bottom: 1px solid #3A3B39; background: none; color: inherit; font: 600 1.2rem "Inter Tight"; text-align: left; cursor: pointer; position: relative; isolation: isolate; transition: color .3s, padding .3s; }
+.job::before { content: ""; position: absolute; inset: 0; background: var(--lime); transform: scaleY(0); transform-origin: bottom; transition: transform .4s cubic-bezier(.6,0,.2,1); z-index: -1; border-radius: 10px; }
+.job:hover { color: var(--ink); padding-inline: 16px; } .job:hover::before { transform: scaleY(1); }
+.job .mono { color: var(--muted); transition: color .3s; } .job:hover .mono { color: #2A2B29; }
+.job small { display: block; font: 500 .82rem "Inter Tight"; color: var(--muted); } .job:hover small { color: #2A2B29; }
+.job .ar { font-size: 1.3rem; transition: transform .35s; } .job:hover .ar { transform: rotate(45deg); }
+.job.all { color: var(--lime); }
+/* big text with a floating object */
+.house { position: relative; padding-block: clamp(60px, 10vw, 140px); overflow: hidden; }
+.house h2 { font: 600 clamp(48px, 10vw, 160px)/.92 "Inter Tight"; letter-spacing: -.055em; color: var(--lime); position: relative; z-index: 2; }
+.house h2 span { display: block; padding-left: 18%; }
+.house .cube { right: 14%; top: 50%; transform: translateY(calc(-50% + var(--py, 0px))); width: clamp(120px, 20vw, 300px); z-index: 1; }
+.house .cube__in i { border-color: rgba(196,255,46,.7); background: linear-gradient(135deg, rgba(255,255,255,.18), rgba(255,255,255,.02)); }
+.house .cube__in i:nth-child(5) { background: rgba(196,255,46,.35); }
+/* footer with a pixel edge and squares that paint under the mouse */
+.ft { position: relative; background: var(--grey); color: var(--ink); margin-top: 60px; isolation: isolate; }
+.ft__edge { position: absolute; left: 0; right: 0; top: -80px; height: 82px; display: grid; grid-auto-flow: column; grid-auto-columns: 40px; align-items: end; overflow: hidden; pointer-events: none; }
+.ft__edge i { height: var(--h); background: var(--grey); border-radius: 12px 12px 0 0; margin-right: -2px; }
+.ft canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.ft__in { padding-block: 50px 40px; display: grid; gap: 36px; pointer-events: none; }
+.ft__in a, .ft__in button { pointer-events: auto; }
+.ft__top { display: grid; gap: 30px; }
+@media (min-width: 900px) { .ft__top { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
+.ft__mail { font: 600 clamp(26px, 3.4vw, 44px)/1 "Inter Tight"; letter-spacing: -.03em; text-decoration: none; }
+.ft h3 { font: 600 .78rem "Inter Tight"; color: #5A6B12; margin-bottom: 10px; }
+.ft ul { display: grid; gap: 6px; } .ft ul a { text-decoration: none; } .ft ul a:hover { text-decoration: underline; }
+.ft__bot { border-top: 1px solid #9FA2A5; padding-top: 18px; display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; font-size: .8rem; color: #4A4C49; }
+.ft__bot a { color: inherit; }
+/* modal */
+dialog.mdl { background: var(--grey); color: var(--ink); border-radius: 22px; }
+.mdl__t { font: 700 1.5rem "Inter Tight"; letter-spacing: -.02em; margin-bottom: 12px; padding-right: 40px; }
+.mdl .btn { background: var(--ink); color: var(--lime); }
+.fm input, .fm select, .fm textarea { border-color: #8E918C; background: #E2E4E6; }
+.fm label small { font-weight: 400; color: #5B5E5A; }
+.job-d { color: #3A3C39; margin-bottom: 14px; }
+.job-d ul { list-style: disc; padding-left: 20px; margin-top: 8px; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9" result="g"/><feBlend in="SourceGraphic" in2="g"/></filter></svg>
+<header class="w hd">
+  <nav><a href="#top"><span data-t="k1">About</span></a><a href="#products"><span data-t="k2">Products</span></a><a href="#jobs"><span data-t="k3">Careers</span></a></nav>
+  <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="11" height="11" rx="3" fill="#EDEEEA"/><rect x="15" y="15" width="11" height="11" rx="3" fill="#C4FF2E"/><rect x="27" y="2" width="11" height="11" rx="3" fill="#EDEEEA"/><rect x="2" y="27" width="11" height="11" rx="3" fill="#EDEEEA"/><rect x="27" y="27" width="11" height="11" rx="3" fill="#EDEEEA"/></svg>pxl.house</a>
+  <div class="r"><a href="#contacts" style="text-decoration:none"><span data-t="k4">Contacts</span></a><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div></div>
+</header>
+<main id="top">
+<div class="w"><section class="hero" data-goo>
+  <canvas class="goo" aria-hidden="true"></canvas>
+  <div class="cube " aria-hidden="true" style="--s:clamp(90px,13vw,190px)"><div class="cube__in"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="cube cube2" aria-hidden="true" style="--s:clamp(90px,13vw,190px)"><div class="cube__in"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  <h1><span data-th="k5">Services for gamers, built by people who <i>live</i> in games</span></h1>
+  <p class="sub" data-t="k6">Move the cursor over this card: the green follows you.</p>
+  <div class="acts"><a class="btn btn--d" href="#products"><span data-t="k7">Our products ↓</span></a><button class="btn" type="button" data-open="#join"><span data-t="k8">Join the team</span></button></div>
+  <span class="hint-m" aria-hidden="true">↓</span>
+  <div class="logos"><span>Replay Lab</span><span>Squadfinder</span><span>Arena Cup</span><span>Loot Ledger</span></div>
+</section></div>
+
+<section class="w say" data-say>
+  <p data-t="k9">A passion for games + serious technology</p>
+  <p data-t="k10">= honest emotions from competitive play</p>
+</section>
+
+<section class="w sec" id="products">
+  <div class="sec-h"><h2><span data-th="k11">Four products, <i>one</i> account</span></h2><p data-t="k12">Everything a player needs between matches: analysis, a team, tournaments and the inventory. Hover a card.</p></div>
+  <div class="prods"><button class="pr rv" type="button" data-open="#join" data-pr><span class="px" aria-hidden="true"><i class="f"></i><i class=""></i><i class=""></i><i class="f"></i><i class=""></i><i class="f"></i><i class=""></i><i class=""></i><i class="f"></i><i class=""></i><i class="f"></i><i class=""></i></span><span class="ar">↗</span><span><span class="mono"><span data-t="k13">analytics</span></span><b data-t="k14">Replay Lab</b><span class="d" data-t="k15">Match replays parsed into heatmaps, mistakes and a training plan for the next game.</span></span></button><button class="pr rv d1" type="button" data-open="#join" data-pr><span class="px" aria-hidden="true"><i class=""></i><i class="f"></i><i class=""></i><i class=""></i><i class="f"></i><i class=""></i><i class="f"></i><i class=""></i><i class=""></i><i class="f"></i><i class=""></i><i class="f"></i></span><span class="ar">↗</span><span><span class="mono"><span data-t="k16">social</span></span><b data-t="k17">Squadfinder</b><span class="d" data-t="k18">Find teammates by rank, role, language and the hours you actually play.</span></span></button><button class="pr rv d2" type="button" data-open="#join" data-pr><span class="px" aria-hidden="true"><i class="f"></i><i class=""></i><i class="f"></i><i class=""></i><i class=""></i><i class="f"></i><i class=""></i><i class="f"></i><i class=""></i><i class=""></i><i class="f"></i><i class=""></i></span><span class="ar">↗</span><span><span class="mono"><span data-t="k19">esports</span></span><b data-t="k20">Arena Cup</b><span class="d" data-t="k21">Weekly online cups with brackets, anti-cheat and prizes paid out in a day.</span></span></button><button class="pr rv d3" type="button" data-open="#join" data-pr><span class="px" aria-hidden="true"><i class=""></i><i class="f"></i><i class=""></i><i class="f"></i><i class=""></i><i class=""></i><i class="f"></i><i class=""></i><i class="f"></i><i class=""></i><i class=""></i><i class="f"></i></span><span class="ar">↗</span><span><span class="mono"><span data-t="k22">tools</span></span><b data-t="k23">Loot Ledger</b><span class="d" data-t="k24">Your inventory across games in one place, with prices and history.</span></span></button></div>
+</section>
+
+<section class="w sec">
+  <div class="nums">
+    <div class="rv"><b data-n="2400000">2.4M</b><span data-t="k25">players a month</span></div>
+    <div class="rv d1"><b data-n="18000">18K</b><span data-t="k26">cups played</span></div>
+    <div class="rv d2"><b data-n="140">140</b><span data-t="k27">people in the team</span></div>
+    <div class="rv d3"><b data-n="24">24</b><span data-t="k28">hours to pay a prize</span></div>
+  </div>
+</section>
+
+<section class="w sec" id="jobs">
+  <div class="jobs-w">
+    <div><div class="t"><span data-t="k29">looking for</span><span data-t="k30">players</span></div><p data-t="k31">Easy communication, bonuses twice a month, health insurance that restores your HP.</p><a class="lk" href="#jobs" data-open="#join"><span data-t="k32">All vacancies →</span></a></div>
+    <div class="jobs"><button class="job" type="button" data-job="0"><span class="mono">Replay Lab</span><span><span data-t="k33">Frontend developer (React)</span><small><span data-t="k34">remote</span></small></span><span class="ar">↗</span></button><button class="job" type="button" data-job="1"><span class="mono">Arena Cup</span><span><span data-t="k35">Tournament producer</span><small><span data-t="k36">office or remote</span></small></span><span class="ar">↗</span></button><button class="job" type="button" data-job="2"><span class="mono">Squadfinder</span><span><span data-t="k37">Community manager</span><small><span data-t="k38">remote</span></small></span><span class="ar">↗</span></button><button class="job" type="button" data-job="3"><span class="mono">PXL House</span><span><span data-t="k39">Product designer</span><small><span data-t="k40">remote</span></small></span><span class="ar">↗</span></button>
+      <button class="job all" type="button" data-open="#join"><span class="mono"><span data-t="k41">join</span></span><span><span data-t="k42">Send your CV anyway</span></span><span class="ar">↗</span></button></div>
+  </div>
+</section>
+
+<section class="house" data-house><div class="w"><h2><span data-t="k43">home of gaming</span><span data-t="k44">and esports</span></h2></div><div class="cube " aria-hidden="true" style="--s:clamp(90px,13vw,190px)"><div class="cube__in"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></section>
+</main>
+
+<footer class="ft" id="contacts" data-pixfoot>
+  <div class="ft__edge" aria-hidden="true"><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:80px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:0px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:80px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:0px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:80px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:0px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:0px"></i><i style="--h:40px"></i><i style="--h:80px"></i><i style="--h:80px"></i><i style="--h:40px"></i><i style="--h:0px"></i><i style="--h:40px"></i></div>
+  <canvas aria-hidden="true"></canvas>
+  <div class="w ft__in">
+    <div class="ft__top">
+      <div><a class="ft__mail" href="#contacts">hello@pxl.house</a><p style="margin-top:14px"><span data-t="k45">Move the mouse over the footer.</span></p></div>
+      <div><h3 data-t="k46">Products</h3><ul><li><a href="#products">Replay Lab</a></li><li><a href="#products">Squadfinder</a></li><li><a href="#products">Arena Cup</a></li><li><a href="#products">Loot Ledger</a></li></ul></div>
+      <div><h3 data-t="k47">Careers</h3><ul><li><a href="#jobs"><span data-t="k48">Vacancies</span></a></li><li><a href="#jobs">jobs@pxl.house</a></li></ul></div>
+      <div><h3 data-t="k49">Social</h3><ul><li><a href="#contacts">Discord</a></li><li><a href="#contacts">YouTube</a></li><li><a href="#contacts">Telegram</a></li></ul></div>
+    </div>
+    <div class="ft__bot"><span><span data-th="k50">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span><span>© 2026 PXL House</span></div>
+  </div>
+</footer>
+
+<dialog class="mdl" id="job" aria-labelledby="job-t"><div class="mdl__in">
+  <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k51">×</button>
+  <h2 class="mdl__t" id="job-t"></h2><div class="job-d" data-jd></div>
+  <form class="fm" data-form><div data-hide-sent class="fm">
+    <label><span><span data-t="k52">Telegram or email</span> *</span><input name="c" required></label>
+    <label><span><span data-t="k53">Link to CV or portfolio</span> <small><span data-t="k54">optional</span></small></span><input name="cv"></label>
+    <button class="btn" type="submit"><span data-t="k55">Apply</span></button></div>
+    <p data-ok hidden><span data-t="k56">Thanks! Your request has been received.</span></p></form>
+</div></dialog>
+<dialog class="mdl " id="join" aria-labelledby="join-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k57">×</button>
+    <h2 class="mdl__t" id="join-t"><span data-t="k58">Tell us about yourself</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k59">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        
+        <label><span><span data-t="k60">Comment</span> <small><span data-t="k61">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k62"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k63">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k64">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var lime = '#C4FF2E';
+  /* hero: rounded squares follow the cursor, an SVG goo filter melts them into one blob */
+  var hero = document.querySelector('[data-goo]'), cv = hero.querySelector('canvas'), cx = cv.getContext('2d');
+  var cells = [], W = 0, H = 0, S = 46, base = [];
+  function fit() { W = hero.clientWidth; H = hero.clientHeight; cv.width = W; cv.height = H; S = W < 700 ? 34 : 46;
+    base = []; var gx = Math.floor(W / S), gy = Math.floor(H / S), cxm = gx / 2, cym = gy / 2;
+    var R = W < 700 ? [[.08, .3, .84, .14], [.2, .42, .5, .16], [.5, .2, .3, .14], [.3, .56, .45, .1]] : [[.22, .26, .3, .2], [.42, .38, .34, .2], [.18, .5, .26, .14], [.58, .2, .16, .14]];
+    R.forEach(function (q) { for (var y = Math.floor(q[1] * gy); y < Math.ceil((q[1] + q[3]) * gy); y++) for (var x = Math.floor(q[0] * gx); x < Math.ceil((q[0] + q[2]) * gx); x++) base.push({ x: x, y: y, ph: (x + y) * .5 }); }); }
+  fit(); addEventListener('resize', fit);
+  hero.addEventListener('pointermove', function (e) { var r = hero.getBoundingClientRect(), x = Math.floor((e.clientX - r.left) / S), y = Math.floor((e.clientY - r.top) / S);
+    for (var i = -1; i <= 1; i++) for (var j = -1; j <= 1; j++) if (Math.abs(i) + Math.abs(j) < 2) cells.push({ x: x + i, y: y + j, a: 1 }); });
+  function draw(t) {
+    cx.clearRect(0, 0, W, H); cx.fillStyle = lime;
+    base.forEach(function (b) { var k = reduce ? 1 : .9 + Math.sin(t / 1100 + b.ph) * .1; var s = S * k; cx.beginPath(); cx.roundRect(b.x * S + (S - s) / 2, b.y * S + (S - s) / 2, s, s, 10); cx.fill(); });
+    cells = cells.filter(function (c) { c.a -= .014; if (c.a <= 0) return false; var s = S * Math.min(1, c.a * 1.4); cx.beginPath(); cx.roundRect(c.x * S + (S - s) / 2, c.y * S + (S - s) / 2, s, s, 10); cx.fill(); return true; });
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+  /* cubes follow the mouse a little */
+  addEventListener('pointermove', function (e) { var rx = (e.clientY / innerHeight - .5) * -30, ry = (e.clientX / innerWidth - .5) * 40;
+    document.querySelectorAll('.cube').forEach(function (c) { c.style.perspective = '700px'; c.firstElementChild.style.animationPlayState = 'paused'; c.firstElementChild.style.transform = 'rotateX(' + (rx - 24) + 'deg) rotateY(' + ry + 'deg)'; });
+    clearTimeout(window.__ct); window.__ct = setTimeout(function () { document.querySelectorAll('.cube__in').forEach(function (c) { c.style.transform = ''; c.style.animationPlayState = ''; }); }, 1500); });
+  /* statement: words light up as the section scrolls through the screen */
+  var say = document.querySelector('[data-say]');
+  function split() { say.querySelectorAll('p').forEach(function (p) { if (p.querySelector('.wd')) return; p.innerHTML = p.textContent.split(' ').map(function (w) { return '<span class="wd">' + w + '</span>'; }).join(' '); }); }
+  split(); document.addEventListener('langchange', split);
+  function lit() { var r = say.getBoundingClientRect(), p = Math.min(1, Math.max(0, (innerHeight * .85 - r.top) / (r.height * .9))), ws = say.querySelectorAll('.wd'), n = Math.round(p * ws.length); ws.forEach(function (w, i) { w.classList.toggle('on', i < n); }); }
+  addEventListener('scroll', lit, { passive: true }); lit();
+  /* product cards: the fill starts where the cursor enters */
+  document.querySelectorAll('[data-pr]').forEach(function (c) { c.addEventListener('pointerenter', function (e) { var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); }); });
+  /* counters */
+  var fmt = function (n) { return n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e3 ? Math.round(n / 1e3) + 'K' : String(n); };
+  var io = new IntersectionObserver(function (es) { es.forEach(function (en) { if (!en.isIntersecting) return; io.unobserve(en.target); var b = en.target, to = +b.getAttribute('data-n'), t0 = performance.now(); (function st(now) { var k = Math.min(1, (now - t0) / 1300); b.textContent = fmt(Math.round(to * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(st); })(t0); }); }, { threshold: .6 });
+  if (!reduce) document.querySelectorAll('[data-n]').forEach(function (b) { io.observe(b); });
+  /* vacancies open in a window with a short form */
+  var JOBS = [{"en":"Frontend developer (React)","ru":"Frontend-разработчик (React)","team":"Replay Lab"},{"en":"Tournament producer","ru":"Продюсер турниров","team":"Arena Cup"},{"en":"Community manager","ru":"Комьюнити-менеджер","team":"Squadfinder"},{"en":"Product designer","ru":"Продуктовый дизайнер","team":"PXL House"}];
+  var JD = { en: ['Remote or our office, flexible hours', 'Real players as your users from day one', 'Bonuses twice a month and health insurance'], ru: ['Удалённо или в офисе, гибкий график', 'Живые игроки как пользователи с первого дня', 'Бонусы дважды в месяц и страховка'] };
+  document.querySelectorAll('[data-job]').forEach(function (b) { b.addEventListener('click', function () { var j = JOBS[+b.getAttribute('data-job')], l = window.TPL ? TPL.lang() : 'en'; document.getElementById('job-t').textContent = j[l] + ' · ' + j.team; document.querySelector('[data-jd]').innerHTML = '<ul>' + JD[l].map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>'; document.getElementById('job').showModal(); }); });
+  /* the big text block: the cube drifts with the scroll */
+  var house = document.querySelector('[data-house]');
+  addEventListener('scroll', function () { var r = house.getBoundingClientRect(); house.style.setProperty('--py', ((r.top - innerHeight / 2) * -.15).toFixed(1) + 'px'); }, { passive: true });
+  /* footer: big smooth squares paint under the mouse and fade */
+  var ft = document.querySelector('[data-pixfoot]'), fc = ft.querySelector('canvas'), fx = fc.getContext('2d'), fcell = {}, fr = 0, FS = 40;
+  function ffit() { fc.width = ft.clientWidth; fc.height = ft.clientHeight; } ffit(); addEventListener('resize', ffit);
+  function fdraw() { fr = 0; fx.clearRect(0, 0, fc.width, fc.height); var any = false; Object.keys(fcell).forEach(function (k) { var c = fcell[k]; c.a -= .02; if (c.a <= 0) { delete fcell[k]; return; } any = true; fx.globalAlpha = Math.min(1, c.a); fx.fillStyle = c.c; fx.beginPath(); fx.roundRect(c.x * FS + 2, c.y * FS + 2, FS - 4, FS - 4, 10); fx.fill(); }); fx.globalAlpha = 1; if (any) fr = requestAnimationFrame(fdraw); }
+  ft.addEventListener('pointermove', function (e) { var r = ft.getBoundingClientRect(), x = Math.floor((e.clientX - r.left) / FS), y = Math.floor((e.clientY - r.top) / FS); fcell[x + ':' + y] = { x: x, y: y, a: 1.5, c: (x + y) % 3 ? lime : '#1B1C1A' }; if (!fr) fr = requestAnimationFrame(fdraw); }, { passive: true });
+})();
+</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k66">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"О нас","k2":"Продукты","k3":"Карьера","k4":"Контакты","k5":"Сервисы для геймеров, которые делают те, кто <i>живёт</i> в играх","k6":"Поводите курсором по карточке: зелёное тянется за вами.","k7":"Наши продукты ↓","k8":"В команду","k9":"Страсть к играм + серьёзные технологии","k10":"= честные эмоции от соревновательной игры","k11":"Четыре продукта, <i>один</i> аккаунт","k12":"Всё, что нужно игроку между матчами: разбор, команда, турниры и инвентарь. Наведите на карточку.","k13":"аналитика","k14":"Replay Lab","k15":"Записи матчей превращаются в тепловые карты, ошибки и план тренировки на следующую игру.","k16":"сообщество","k17":"Squadfinder","k18":"Тиммейты по рангу, роли, языку и часам, в которые вы правда играете.","k19":"киберспорт","k20":"Arena Cup","k21":"Еженедельные онлайн-кубки с сеткой, античитом и призами, которые приходят за день.","k22":"инструменты","k23":"Loot Ledger","k24":"Инвентарь из разных игр в одном месте, с ценами и историей.","k25":"игроков в месяц","k26":"проведённых кубков","k27":"человек в команде","k28":"часа на выплату приза","k29":"ищем","k30":"игроков","k31":"Простое общение, бонусы дважды в месяц, страховка, которая восполняет HP.","k32":"Все вакансии →","k33":"Frontend-разработчик (React)","k34":"удалённо","k35":"Продюсер турниров","k36":"офис или удалённо","k37":"Комьюнити-менеджер","k38":"удалённо","k39":"Продуктовый дизайнер","k40":"удалённо","k41":"в команду","k42":"Прислать резюме без вакансии","k43":"дом гейминга","k44":"и киберспорта","k45":"Проведите мышью по футеру.","k46":"Продукты","k47":"Карьера","k48":"Вакансии","k49":"Соцсети","k50":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k51":"Закрыть","k52":"Telegram или почта","k53":"Ссылка на резюме или портфолио","k54":"необязательно","k55":"Откликнуться","k56":"Спасибо! Заявка принята.","k57":"Закрыть","k58":"Расскажите о себе","k59":"Телефон или мессенджер","k60":"Комментарий","k61":"необязательно","k62":"Пара слов о задаче","k63":"Отправить заявку","k64":"Спасибо! Перезвоним в течение 15 минут.","k65":"PXL House - сервисы для геймеров","k66":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k77">RESPAWN - computer club</title>
+<meta name="description" content="RESPAWN - computer club">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Russo+One&family=Rubik:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #0C0C0E; --fg: #F4F2F2; --mut: #9A9396; --acc: #E10600; --acc-fg: #fff; --card: #151417; --line: #2A272B; --r: 6px; --fh: "Russo One", sans-serif; --fb: Rubik, sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+.logo { font: 400 1.4rem var(--fh); letter-spacing: .06em; } .logo i { color: var(--acc); font-style: normal; }
+.btn { clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px); text-transform: uppercase; letter-spacing: .08em; font-size: .86rem; }
+.sh h2 { text-transform: uppercase; } .sh h2 em { font-style: normal; color: var(--acc); }
+.hero { position: relative; min-height: min(92vh, 800px); display: grid; align-items: center; overflow: hidden; isolation: isolate; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; opacity: .55; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(60% 60% at 20% 50%, rgba(12,12,14,.2), #0C0C0E 85%); }
+.splat { position: absolute; z-index: -1; background: var(--acc); border-radius: 46% 54% 38% 62% / 52% 40% 60% 48%; filter: blur(.5px); animation: sp 9s ease-in-out infinite; opacity: .9; }
+.splat.a { width: 260px; height: 220px; right: 8%; top: 12%; } .splat.b { width: 120px; height: 100px; right: 30%; bottom: 14%; animation-delay: -3s; }
+.splat.c { width: 40px; height: 40px; right: 24%; top: 10%; border-radius: 50%; animation-delay: -5s; }
+@keyframes sp { 50% { border-radius: 60% 40% 55% 45% / 40% 60% 42% 58%; transform: rotate(12deg) scale(1.05); } }
+.hero .num { font: 400 clamp(90px, 18vw, 260px)/.8 var(--fh); color: transparent; -webkit-text-stroke: 2px rgba(244,242,242,.25); position: absolute; right: 4%; bottom: 4%; z-index: -1; }
+.hero h1 { font: 400 clamp(48px, 9vw, 130px)/.9 var(--fh); text-transform: uppercase; }
+.hero h1 em { font-style: normal; color: var(--acc); display: block; }
+.hero p { color: #C9C3C5; max-width: 42ch; margin: 18px 0 26px; font-size: 1.08rem; }
+.zones { display: grid; gap: 14px; }
+@media (min-width: 860px) { .zones { grid-template-columns: repeat(2, 1fr); } }
+.z { position: relative; overflow: hidden; border-radius: 6px; min-height: 280px; display: grid; align-content: end; padding: 22px; isolation: isolate; border: 1px solid var(--line); transition: border-color .3s; }
+.z img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 1s; }
+.z::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 20%, rgba(12,12,14,.95)); z-index: -1; }
+.z:hover { border-color: var(--acc); } .z:hover img { transform: scale(1.06); }
+.z b { font: 400 2rem var(--fh); text-transform: uppercase; } .z em { position: absolute; top: 18px; right: 18px; font-style: normal; background: var(--acc); padding: 6px 12px; font-weight: 700; clip-path: polygon(8px 0, 100% 0, 100% 100%, 0 100%, 0 8px); }
+.z i { position: absolute; top: 14px; left: 18px; font: 400 3.6rem/1 var(--fh); font-style: normal; color: transparent; -webkit-text-stroke: 1.5px rgba(244,242,242,.5); }
+.z span { color: #C9C3C5; }
+.map { display: grid; gap: 24px; }
+@media (min-width: 900px) { .map { grid-template-columns: 1.3fr 1fr; align-items: center; } }
+.hall { background: var(--card); border: 1px solid var(--line); padding: 20px; border-radius: 6px; }
+.hall .scr { text-align: center; font: 400 .72rem var(--fh); letter-spacing: .3em; color: var(--mut); border-bottom: 3px solid var(--acc); padding-bottom: 8px; margin-bottom: 18px; }
+.seats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.seats button { aspect-ratio: 1; border: 1px solid var(--line); background: #1D1B1F; color: var(--fg); font: 400 .8rem var(--fh); cursor: pointer; border-radius: 6px; transition: background .2s, transform .2s; }
+.seats button:hover:not(:disabled) { transform: scale(1.08); border-color: var(--acc); }
+.seats button:disabled { background: repeating-linear-gradient(45deg, #2A272B 0 6px, #1D1B1F 6px 12px); color: #5A5459; cursor: not-allowed; }
+.seats button[aria-pressed="true"] { background: var(--acc); border-color: var(--acc); }
+.seats .vip { border-color: #8A6A00; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 14px; color: var(--mut); font-size: .84rem; } .legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; }
+.pick { background: var(--card); border: 1px solid var(--line); padding: 24px; display: grid; gap: 10px; border-radius: 6px; }
+.pick b { font: 400 2.4rem var(--fh); color: var(--acc); }
+.tour { display: grid; gap: 20px; align-items: center; background: linear-gradient(120deg, #1A0606, #0C0C0E 60%); border: 1px solid #3A1414; padding: clamp(22px, 4vw, 44px); border-radius: 6px; position: relative; overflow: hidden; }
+@media (min-width: 900px) { .tour { grid-template-columns: 1fr 1fr; } }
+.tour h2 { font: 400 clamp(32px, 4.6vw, 60px)/1 var(--fh); text-transform: uppercase; } .tour h2 em { font-style: normal; color: var(--acc); display: block; }
+.cd { display: flex; gap: 10px; } .cd div { background: #0C0C0E; border: 1px solid var(--line); padding: 14px; min-width: 76px; text-align: center; border-radius: 6px; } .cd b { display: block; font: 400 2.2rem var(--fh); } .cd span { color: var(--mut); font-size: .76rem; text-transform: uppercase; }
+.gal { display: grid; gap: 10px; grid-template-columns: repeat(2, 1fr); } @media (min-width: 900px) { .gal { grid-template-columns: repeat(4, 1fr); } }
+.gal button { border: 0; padding: 0; aspect-ratio: 1; overflow: hidden; border-radius: 6px; } .gal img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s, filter .4s; filter: grayscale(.6); } .gal button:hover img { transform: scale(1.08); filter: none; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top">RES<i>PAWN</i></a>
+  <nav class="nav" data-nav><a href="#zones"><span data-t="k1">Zones</span></a><a href="#seats"><span data-t="k2">Book a seat</span></a><a href="#cup"><span data-t="k3">Tournament</span></a><a href="#contact"><span data-t="k4">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k5">Book</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k6"><span></span></button></div>
+</header>
+<main id="top">
+<section class="hero"><img src="../_img/cy-3.webp" srcset="../_img/cy-3-sm.webp 700w, ../_img/cy-3.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span class="splat a"></span><span class="splat b"></span><span class="splat c"></span><span class="num" aria-hidden="true">24/7</span>
+  <div class="w"><h1 class="rv"><span data-th="k7">Play like<em>a pro</em></span></h1>
+    <p class="rv d1" data-t="k8">A computer club with 40 gaming PCs, a bootcamp for teams and PS5 zones. Open around the clock, coffee and snacks at the bar.</p>
+    <p class="rv d2" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#seats"><span data-t="k9">Pick a seat</span></a><a class="btn btn--o" href="#zones"><span data-t="k10">Zones and prices</span></a></p></div>
+</section>
+<section class="w sec" id="zones"><div class="sh rv"><span class="k" data-t="k11">Zones</span><h2 data-th="k12">Four ways to <em>play</em></h2></div>
+  <div class="zones"><div class="z rv"><img src="../_img/cy-1.webp" srcset="../_img/cy-1-sm.webp 700w, ../_img/cy-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>01</i><em><span data-t="k13">$2 / hour</span></em><b data-t="k14">Standard</b><span data-t="k15">RTX 4060, 165 Hz, mechanical keyboards</span></div><div class="z rv d1"><img src="../_img/cy-5.webp" srcset="../_img/cy-5-sm.webp 700w, ../_img/cy-5.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>02</i><em><span data-t="k16">$4 / hour</span></em><b data-t="k17">Bootcamp</b><span data-t="k18">A closed room for five, RTX 4080, 360 Hz</span></div><div class="z rv"><img src="../_img/cy-4.webp" srcset="../_img/cy-4-sm.webp 700w, ../_img/cy-4.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>03</i><em><span data-t="k19">$6 / hour</span></em><b data-t="k20">Streamer</b><span data-t="k21">Two monitors, a camera, light and a mic</span></div><div class="z rv d1"><img src="../_img/cy-6.webp" srcset="../_img/cy-6-sm.webp 700w, ../_img/cy-6.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><i>04</i><em><span data-t="k22">$3 / hour</span></em><b data-t="k23">Console</b><span data-t="k24">PS5 and a 65-inch TV, two gamepads</span></div></div></section>
+<section class="w sec" id="seats"><div class="sh rv"><span class="k" data-t="k25">Booking</span><h2 data-th="k26">Pick a <em>free</em> seat</h2><p data-t="k27">Grey seats are taken now. Tap a free one and book it in the window, without calling.</p></div>
+  <div class="map rv"><div class="hall"><div class="scr"><span data-t="k28">STAGE AND SCREEN</span></div>
+    <div class="seats" data-seats><button type="button" data-seat="1" class="" aria-pressed="false">1</button><button type="button" data-seat="2" class="" aria-pressed="false">2</button><button type="button" data-seat="3" disabled class="" aria-pressed="false">3</button><button type="button" data-seat="4" class="" aria-pressed="false">4</button><button type="button" data-seat="5" class="" aria-pressed="false">5</button><button type="button" data-seat="6" disabled class="" aria-pressed="false">6</button><button type="button" data-seat="7" disabled class="" aria-pressed="false">7</button><button type="button" data-seat="8" class="" aria-pressed="false">8</button><button type="button" data-seat="9" class="" aria-pressed="false">9</button><button type="button" data-seat="10" class="" aria-pressed="false">10</button><button type="button" data-seat="11" class="" aria-pressed="false">11</button><button type="button" data-seat="12" disabled class="" aria-pressed="false">12</button><button type="button" data-seat="13" class="" aria-pressed="false">13</button><button type="button" data-seat="14" class="" aria-pressed="false">14</button><button type="button" data-seat="15" disabled class="" aria-pressed="false">15</button><button type="button" data-seat="16" class="" aria-pressed="false">16</button><button type="button" data-seat="17" class="" aria-pressed="false">17</button><button type="button" data-seat="18" class="" aria-pressed="false">18</button><button type="button" data-seat="19" class="vip" aria-pressed="false">19</button><button type="button" data-seat="20" disabled class="vip" aria-pressed="false">20</button><button type="button" data-seat="21" disabled class="vip" aria-pressed="false">21</button><button type="button" data-seat="22" class="vip" aria-pressed="false">22</button><button type="button" data-seat="23" class="vip" aria-pressed="false">23</button><button type="button" data-seat="24" disabled class="vip" aria-pressed="false">24</button></div>
+    <div class="legend"><span><i style="background:#1D1B1F;border:1px solid #2A272B"></i><span data-t="k29">free</span></span><span><i style="background:#2A272B"></i><span data-t="k30">taken</span></span><span><i style="background:#E10600"></i><span data-t="k31">your choice</span></span><span><i style="border:1px solid #8A6A00"></i><span data-t="k32">19-24 bootcamp</span></span></div></div>
+    <div class="pick"><span data-t="k33">Your seat</span><b data-seatn>—</b><span data-t="k34">Tap a free seat on the map.</span><button class="btn" type="button" data-open="#order" data-book disabled><span data-t="k35">Book this seat</span></button></div></div></section>
+<section class="w sec" id="cup"><div class="tour rv">
+  <div><span data-t="k36">Weekend cup</span><h2><span data-th="k37">5v5 cup<em>prize $500</em></span></h2><p data-t="k38">Saturday at 18:00. Entry is free for teams that book the bootcamp.</p></div>
+  <div><div class="cd" data-cd><div><b data-u="d">0</b><span data-t="k39">days</span></div><div><b data-u="h">0</b><span data-t="k40">hours</span></div><div><b data-u="m">0</b><span data-t="k41">min</span></div><div><b data-u="s">0</b><span data-t="k42">sec</span></div></div><p style="margin-top:16px"><button class="btn" type="button" data-open="#order" data-pick="1"><span data-t="k43">Register a team</span></button></p></div>
+</div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k44">Inside</span><h2 data-th="k45">How it <em>looks</em></h2></div>
+  <div class="gal"><button type="button" data-zoom="cy-1"><img src="../_img/cy-1.webp" srcset="../_img/cy-1-sm.webp 700w, ../_img/cy-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></button><button type="button" data-zoom="cy-2"><img src="../_img/cy-2.webp" srcset="../_img/cy-2-sm.webp 700w, ../_img/cy-2.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></button><button type="button" data-zoom="cy-7"><img src="../_img/cy-7.webp" srcset="../_img/cy-7-sm.webp 700w, ../_img/cy-7.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></button><button type="button" data-zoom="cy-4"><img src="../_img/cy-4.webp" srcset="../_img/cy-4-sm.webp 700w, ../_img/cy-4.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></button></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k46">Questions</span><h2 data-th="k47">Before you <em>come</em></h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k48">Can I bring my own keyboard and mouse?</span></summary><p data-t="k49">Yes, plug them in at any seat. We also have headsets and mousepads for free.</p></details><details class="rv"><summary><span data-t="k50">Is there a night package?</span></summary><p data-t="k51">From 23:00 to 8:00 for the price of four hours.</p></details><details class="rv"><summary><span data-t="k52">From what age?</span></summary><p data-t="k53">From 14 with parents' permission, after 22:00 from 18.</p></details></div></section>
+<section class="w sec" id="contact"><div class="sh rv"><span class="k" data-t="k54">Contacts</span><h2 data-th="k55">Find the <em>club</em></h2></div>
+  <div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k56">Address</span></dt><dd><span data-t="k57">Basement, 77 Arena Street, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k58">Phone</span></dt><dd>+995 555 24 07 24</dd></div>
+  <div><dt><span data-t="k59">Hours</span></dt><dd><span data-t="k60">24/7</span></dd></div>
+  
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k61">Book a seat</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Didube%2C%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></section>
+</main>
+<footer class="w ft"><span>© 2026 RESPAWN club</span><span><span data-th="k62">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k63">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k64">Book a seat</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k65">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k66">Service</span> <small><span data-t="k67">optional</span></small></span><select name="service"><option value="0" data-t="k68">Seat in the hall</option><option value="1" data-t="k69">Bootcamp for a team</option><option value="2" data-t="k70">Streamer room</option><option value="3" data-t="k71">PS5 zone</option></select></label>
+        <label><span><span data-t="k72">Comment</span> <small><span data-t="k73">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k74"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k75">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k76">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<dialog class="lb" id="lb"><img src="" alt=""><p data-lbc></p></dialog>
+<script>(function(){var d=document.getElementById('lb');document.addEventListener('click',function(e){var z=e.target.closest('[data-zoom]');if(z){d.querySelector('img').src='../_img/'+z.getAttribute('data-zoom')+'.webp';var c=z.querySelector('[data-cap]');d.querySelector('[data-lbc]').textContent=c?c.textContent:'';d.showModal();return;}if(e.target===d||e.target.closest('#lb img'))d.close();});})();</script>
+<script>(function(){var seats=document.querySelector('[data-seats]'),n=document.querySelector('[data-seatn]'),bk=document.querySelector('[data-book]');
+seats.addEventListener('click',function(e){var b=e.target.closest('[data-seat]');if(!b||b.disabled)return;seats.querySelectorAll('[data-seat]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});var s=+b.getAttribute('data-seat');n.textContent='#'+s;bk.disabled=false;bk.setAttribute('data-pick',s>=19?'1':'0');var m=document.querySelector('#order textarea');if(m)m.value=(window.TPL&&TPL.lang()==='ru'?'Место №':'Seat #')+s;});
+var end=new Date();end.setDate(end.getDate()+((6-end.getDay()+7)%7||7));end.setHours(18,0,0,0);
+function tick(){var d=Math.max(0,end-new Date()),u={d:Math.floor(d/864e5),h:Math.floor(d/36e5)%24,m:Math.floor(d/6e4)%60,s:Math.floor(d/1e3)%60};for(var k in u)document.querySelector('[data-u="'+k+'"]').textContent=String(u[k]).padStart(2,'0');}
+tick();setInterval(tick,1000);})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k78">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Зоны","k2":"Бронь места","k3":"Турнир","k4":"Контакты","k5":"Забронировать","k6":"Меню","k7":"Играй как<em>профи</em>","k8":"Компьютерный клуб на 40 игровых ПК, буткемп для команд и зоны PS5. Открыто круглосуточно, кофе и перекус у бара.","k9":"Выбрать место","k10":"Зоны и цены","k11":"Зоны","k12":"Четыре способа <em>играть</em>","k13":"$2 / час","k14":"Стандарт","k15":"RTX 4060, 165 Гц, механические клавиатуры","k16":"$4 / час","k17":"Буткемп","k18":"Закрытая комната на пятерых, RTX 4080, 360 Гц","k19":"$6 / час","k20":"Стример","k21":"Два монитора, камера, свет и микрофон","k22":"$3 / час","k23":"Консоли","k24":"PS5 и телевизор 65 дюймов, два геймпада","k25":"Бронь","k26":"Выберите <em>свободное</em> место","k27":"Серые места сейчас заняты. Нажмите на свободное и забронируйте в окне, без звонка.","k28":"СЦЕНА И ЭКРАН","k29":"свободно","k30":"занято","k31":"ваш выбор","k32":"19-24 буткемп","k33":"Ваше место","k34":"Нажмите на свободное место на схеме.","k35":"Забронировать место","k36":"Кубок выходного дня","k37":"Кубок 5 на 5<em>приз $500</em>","k38":"Суббота, 18:00. Участие бесплатно для команд, которые бронируют буткемп.","k39":"дней","k40":"часов","k41":"мин","k42":"сек","k43":"Записать команду","k44":"Внутри","k45":"Как это <em>выглядит</em>","k46":"Вопросы","k47":"Перед <em>визитом</em>","k48":"Можно со своей клавиатурой и мышью?","k49":"Да, подключайте на любом месте. Гарнитуры и коврики тоже выдаём бесплатно.","k50":"Есть ночной пакет?","k51":"С 23:00 до 8:00 по цене четырёх часов.","k52":"С какого возраста?","k53":"С 14 лет с разрешением родителей, после 22:00 с 18.","k54":"Контакты","k55":"Как найти <em>клуб</em>","k56":"Адрес","k57":"Цокольный этаж, ул. Арены, 77, Тбилиси","k58":"Телефон","k59":"Часы работы","k60":"Круглосуточно","k61":"Забронировать место","k62":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k63":"Закрыть","k64":"Бронь места","k65":"Телефон или мессенджер","k66":"Услуга","k67":"необязательно","k68":"Место в зале","k69":"Буткемп для команды","k70":"Комната стримера","k71":"Зона PS5","k72":"Комментарий","k73":"необязательно","k74":"Пара слов о задаче","k75":"Отправить заявку","k76":"Спасибо! Перезвоним в течение 15 минут.","k77":"RESPAWN - компьютерный клуб","k78":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

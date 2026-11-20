@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k105">Klyuch - real estate agency</title>
+<meta name="description" content="Klyuch - real estate agency">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #FFFFFF; --fg: #0F1B2D; --mut: #5D6B80; --acc: #0E7C66; --acc-fg: #fff; --card: #F4F7F9; --line: #E1E7ED; --r: 14px; --fh: Manrope, sans-serif; --fb: Manrope, sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+.logo b { width: 36px; height: 36px; border-radius: 50%; background: var(--acc); color: #fff; display: grid; place-items: center; }
+.sh h2 { font-weight: 800; letter-spacing: -.03em; } .sh h2 em { font-style: normal; color: var(--acc); }
+.hero { position: relative; border-radius: 0 0 34px 34px; overflow: hidden; min-height: min(80vh, 680px); display: grid; align-items: center; color: #fff; isolation: isolate; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,27,45,.82), rgba(15,27,45,.2)); z-index: -1; }
+.hero h1 { font: 800 clamp(40px, 6vw, 84px)/1 var(--fh); letter-spacing: -.035em; max-width: 13ch; }
+.hero p { max-width: 44ch; margin: 18px 0 26px; font-size: 1.1rem; color: #D7DEE8; }
+.qs { display: flex; gap: 8px; flex-wrap: wrap; background: rgba(255,255,255,.12); backdrop-filter: blur(10px); padding: 8px; border-radius: 18px; max-width: 640px; }
+.qs a { padding: 10px 16px; border-radius: 12px; background: #fff; color: var(--fg); text-decoration: none; font-weight: 700; transition: background .2s, color .2s; } .qs a:hover { background: var(--acc); color: #fff; }
+.flt { display: grid; gap: 12px; background: var(--card); border-radius: 20px; padding: 18px; margin-bottom: 20px; }
+@media (min-width: 900px) { .flt { grid-template-columns: auto auto 1fr auto; align-items: center; } }
+.flt .seg { display: flex; gap: 6px; flex-wrap: wrap; } .flt button { border: 1.5px solid var(--line); background: #fff; padding: 9px 14px; border-radius: 10px; font: 700 .9rem var(--fb); cursor: pointer; } .flt button[aria-pressed="true"] { background: var(--fg); color: #fff; border-color: var(--fg); }
+.flt label { display: grid; gap: 4px; font-weight: 700; font-size: .86rem; } .flt input { accent-color: #0E7C66; }
+.flt .cnt { font-weight: 800; color: var(--acc); }
+.lst { display: grid; gap: 18px; } @media (min-width: 700px) { .lst { grid-template-columns: repeat(2, 1fr); } } @media (min-width: 1100px) { .lst { grid-template-columns: repeat(3, 1fr); } }
+.ob { border: 1px solid var(--line); background: #fff; border-radius: 20px; overflow: hidden; padding: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; transition: transform .35s, box-shadow .35s; }
+.ob:hover { transform: translateY(-6px); box-shadow: 0 24px 40px -26px rgba(15,27,45,.45); }
+.ob .im { display: block; position: relative; aspect-ratio: 4 / 3; overflow: hidden; } .ob img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s; } .ob:hover img { transform: scale(1.06); }
+.ob .tg { position: absolute; left: 12px; top: 12px; background: #fff; border-radius: 8px; padding: 4px 10px; font-weight: 700; font-size: .8rem; }
+.ob .tx { display: grid; gap: 4px; padding: 16px; } .ob strong { font: 800 1.4rem var(--fh); } .ob b { font-weight: 700; } .ob small { color: var(--mut); }
+.ob .meta { display: flex; gap: 14px; color: var(--mut); font-size: .88rem; margin-top: 6px; }
+.ob.is-hidden { display: none; }
+dialog.ob-d { width: min(900px, calc(100% - 20px)); border-radius: 20px; }
+.ob-d .mdl__in { display: grid; gap: 18px; } @media (min-width: 760px) { .ob-d .mdl__in { grid-template-columns: 1.2fr 1fr; } }
+.ob-d img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; }
+.ob-d h2 { font: 800 1.7rem var(--fh); } .ob-d .pr { font: 800 2rem var(--fh); color: var(--acc); } .ob-d dl { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 16px; } .ob-d dt { color: var(--mut); font-size: .84rem; } .ob-d dd { margin: 0; font-weight: 700; }
+.mort { display: grid; gap: 20px; background: var(--fg); color: #fff; border-radius: 28px; padding: clamp(22px, 4vw, 44px); }
+@media (min-width: 900px) { .mort { grid-template-columns: 1.2fr 1fr; } }
+.mort h2 { font: 800 clamp(28px, 3.6vw, 44px)/1.05 var(--fh); } .mort label { display: grid; gap: 6px; font-weight: 600; margin-top: 16px; } .mort input { accent-color: #34D3A9; }
+.mort .out { background: #fff; color: var(--fg); border-radius: 20px; padding: 24px; display: grid; gap: 8px; align-content: center; } .mort .out b { font: 800 clamp(36px, 5vw, 56px)/1 var(--fh); color: var(--acc); }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top"><b>К</b>Klyuch</a>
+  <nav class="nav" data-nav><a href="#catalog"><span data-t="k1">Catalogue</span></a><a href="#mortgage"><span data-t="k2">Mortgage</span></a><a href="#contact"><span data-t="k3">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k4">Sell my flat</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k5"><span></span></button></div>
+</header>
+<main id="top">
+<section class="hero"><img src="../_img/re-6.webp" srcset="../_img/re-6-sm.webp 700w, ../_img/re-6.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><div class="w">
+  <h1 class="rv"><span data-t="k6">A home you will not want to leave</span></h1>
+  <p class="rv d1" data-t="k7">Flats and houses in Tbilisi checked by our lawyer before they get into the catalogue. Viewings any day, the deal in one office.</p>
+  <div class="qs rv d2"><a href="#catalog" data-qf="flat"><span data-t="k8">Flats</span></a><a href="#catalog" data-qf="house"><span data-t="k9">Houses</span></a><a href="#mortgage"><span data-t="k10">Mortgage</span></a></div></div>
+</section>
+<section class="w sec" id="catalog"><div class="sh rv"><span class="k" data-t="k11">Catalogue</span><h2 data-th="k12">Find <em>your</em> place</h2><p data-t="k13">Filter by type, rooms and price. Tap a card to see the details and book a viewing.</p></div>
+  <div class="flt rv"><div class="seg" data-ft><button type="button" data-v="all" aria-pressed="true"><span data-t="k14">All</span></button><button type="button" data-v="flat" aria-pressed="false"><span data-t="k15">Flats</span></button><button type="button" data-v="house" aria-pressed="false"><span data-t="k16">Houses</span></button></div>
+    <div class="seg" data-fr><button type="button" data-v="0" aria-pressed="true"><span data-t="k17">Any rooms</span></button><button type="button" data-v="1" aria-pressed="false"><span data-t="k18">1</span></button><button type="button" data-v="2" aria-pressed="false"><span data-t="k19">2</span></button><button type="button" data-v="3" aria-pressed="false"><span data-t="k20">3+</span></button></div>
+    <label><span><span data-t="k21">Up to</span> $<span data-pmax>450 000</span></span><input type="range" min="80000" max="450000" step="10000" value="450000" data-fp></label>
+    <span class="cnt" data-cnt></span></div>
+  <div class="lst"><button class="ob rv" type="button" data-ob="o1" data-type="flat" data-rooms="2" data-price="145000"><span class="im"><img src="../_img/re-3.webp" srcset="../_img/re-3-sm.webp 700w, ../_img/re-3.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span class="tg"><span data-t="k22">Flat</span></span></span><span class="tx"><strong>$145,000</strong><b data-t="k23">Bright 2-room flat</b><small data-t="k24">Vake, 7th floor</small><span class="meta"><span>2 <span data-t="k25">rooms</span></span><span>64 <span data-t="k26">m²</span></span><span>$2,266/<span data-t="k27">m²</span></span></span></span></button><button class="ob rv" type="button" data-ob="o2" data-type="house" data-rooms="5" data-price="420000"><span class="im"><img src="../_img/re-6.webp" srcset="../_img/re-6-sm.webp 700w, ../_img/re-6.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span class="tg"><span data-t="k28">House</span></span></span><span class="tx"><strong>$420,000</strong><b data-t="k29">House with a garden</b><small data-t="k30">Tskneti, 6 sotkas</small><span class="meta"><span>5 <span data-t="k31">rooms</span></span><span>240 <span data-t="k32">m²</span></span><span>$1,750/<span data-t="k33">m²</span></span></span></span></button><button class="ob rv" type="button" data-ob="o3" data-type="flat" data-rooms="3" data-price="198000"><span class="im"><img src="../_img/re-4.webp" srcset="../_img/re-4-sm.webp 700w, ../_img/re-4.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span class="tg"><span data-t="k34">Flat</span></span></span><span class="tx"><strong>$198,000</strong><b data-t="k35">Family 3-room flat</b><small data-t="k36">Saburtalo, 4th floor</small><span class="meta"><span>3 <span data-t="k37">rooms</span></span><span>88 <span data-t="k38">m²</span></span><span>$2,250/<span data-t="k39">m²</span></span></span></span></button><button class="ob rv" type="button" data-ob="o4" data-type="house" data-rooms="4" data-price="310000"><span class="im"><img src="../_img/re-2.webp" srcset="../_img/re-2-sm.webp 700w, ../_img/re-2.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span class="tg"><span data-t="k40">House</span></span></span><span class="tx"><strong>$310,000</strong><b data-t="k41">Modern townhouse</b><small data-t="k42">Digomi, 3 floors</small><span class="meta"><span>4 <span data-t="k43">rooms</span></span><span>180 <span data-t="k44">m²</span></span><span>$1,722/<span data-t="k45">m²</span></span></span></span></button><button class="ob rv" type="button" data-ob="o5" data-type="flat" data-rooms="1" data-price="89000"><span class="im"><img src="../_img/re-5.webp" srcset="../_img/re-5-sm.webp 700w, ../_img/re-5.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span class="tg"><span data-t="k46">Flat</span></span></span><span class="tx"><strong>$89,000</strong><b data-t="k47">Studio with a balcony</b><small data-t="k48">Old Tbilisi, 3rd floor</small><span class="meta"><span>1 <span data-t="k49">rooms</span></span><span>42 <span data-t="k50">m²</span></span><span>$2,119/<span data-t="k51">m²</span></span></span></span></button><button class="ob rv" type="button" data-ob="o6" data-type="house" data-rooms="3" data-price="265000"><span class="im"><img src="../_img/re-1.webp" srcset="../_img/re-1-sm.webp 700w, ../_img/re-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span class="tg"><span data-t="k52">House</span></span></span><span class="tx"><strong>$265,000</strong><b data-t="k53">Red brick house</b><small data-t="k54">Okrokana, garage</small><span class="meta"><span>3 <span data-t="k55">rooms</span></span><span>150 <span data-t="k56">m²</span></span><span>$1,767/<span data-t="k57">m²</span></span></span></span></button><button class="ob rv" type="button" data-ob="o7" data-type="flat" data-rooms="2" data-price="132000"><span class="im"><img src="../_img/re-7.webp" srcset="../_img/re-7-sm.webp 700w, ../_img/re-7.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span class="tg"><span data-t="k58">Flat</span></span></span><span class="tx"><strong>$132,000</strong><b data-t="k59">Flat with a home office</b><small data-t="k60">Didube, 9th floor</small><span class="meta"><span>2 <span data-t="k61">rooms</span></span><span>58 <span data-t="k62">m²</span></span><span>$2,276/<span data-t="k63">m²</span></span></span></span></button></div></section>
+<section class="w sec" id="mortgage"><div class="mort rv"><div><h2><span data-t="k64">How much is the monthly payment?</span></h2><p data-t="k65">Move the sliders. Our broker finds the best rate among five banks for free.</p>
+  <label><span><span data-t="k66">Price</span>: $<span data-mv="p">150 000</span></span><input type="range" min="50000" max="500000" step="5000" value="150000" data-m="p"></label>
+  <label><span><span data-t="k67">Down payment</span>: <span data-mv="d">20</span>%</span><input type="range" min="10" max="70" step="5" value="20" data-m="d"></label>
+  <label><span><span data-t="k68">Years</span>: <span data-mv="y">15</span></span><input type="range" min="5" max="25" step="1" value="15" data-m="y"></label>
+  <label><span><span data-t="k69">Rate</span>: <span data-mv="r">9</span>%</span><input type="range" min="5" max="14" step=".5" value="9" data-m="r"></label></div>
+  <div class="out"><span><span data-t="k70">Monthly payment</span></span><b data-pay></b><span data-over></span><button class="btn" type="button" data-open="#order" style="margin-top:8px"><span data-t="k71">Get a broker call</span></button></div></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k72">Questions</span><h2 data-th="k73">Before the <em>deal</em></h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k74">How do you check a flat?</span></summary><p data-t="k75">Our lawyer checks the registry, debts, owners and permits before the flat appears in the catalogue.</p></details><details class="rv"><summary><span data-t="k76">What is your fee?</span></summary><p data-t="k77">The seller pays 2%. For buyers the search and viewings are free.</p></details><details class="rv"><summary><span data-t="k78">Can I buy from abroad?</span></summary><p data-t="k79">Yes, by power of attorney, with video viewings and online payment.</p></details></div></section>
+<section class="w sec" id="contact"><div class="sh rv"><span class="k" data-t="k80">Contacts</span><h2 data-th="k81">Visit the <em>office</em></h2></div>
+  <div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k82">Address</span></dt><dd><span data-t="k83">20 Pekini Avenue, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k84">Phone</span></dt><dd>+995 555 60 60 60</dd></div>
+  <div><dt><span data-t="k85">Hours</span></dt><dd><span data-t="k86">Every day, 10:00-20:00</span></dd></div>
+  
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k87">Book a viewing</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Pekini%20Avenue%2C%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></section>
+</main>
+<footer class="w ft"><span>© 2026 Klyuch real estate</span><span><span data-th="k88">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl ob-d" id="obj" aria-labelledby="obj-t"><div class="mdl__in"><button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k89">×</button><img src="" alt="" data-oi><div><h2 id="obj-t" data-ot></h2><p data-op style="color:var(--mut)"></p><p class="pr" data-opr></p><dl data-odl></dl><button class="btn" type="button" data-open="#order" data-close><span data-t="k90">Book a viewing</span></button></div></div></dialog>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k91">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k92">Book a viewing</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k93">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k94">Service</span> <small><span data-t="k95">optional</span></small></span><select name="service"><option value="0" data-t="k96">Buy a flat</option><option value="1" data-t="k97">Buy a house</option><option value="2" data-t="k98">Sell my property</option><option value="3" data-t="k99">Mortgage broker</option></select></label>
+        <label><span><span data-t="k100">Comment</span> <small><span data-t="k101">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k102"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k103">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k104">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<script>(function(){var O=[["o1","re-3","flat",2,145000,64,"Bright 2-room flat","Светлая двушка","Vake, 7th floor","Ваке, 7 этаж"],["o2","re-6","house",5,420000,240,"House with a garden","Дом с садом","Tskneti, 6 sotkas","Цхнети, 6 соток"],["o3","re-4","flat",3,198000,88,"Family 3-room flat","Трёшка для семьи","Saburtalo, 4th floor","Сабуртало, 4 этаж"],["o4","re-2","house",4,310000,180,"Modern townhouse","Современный таунхаус","Digomi, 3 floors","Дигоми, 3 этажа"],["o5","re-5","flat",1,89000,42,"Studio with a balcony","Студия с балконом","Old Tbilisi, 3rd floor","Старый Тбилиси, 3 этаж"],["o6","re-1","house",3,265000,150,"Red brick house","Дом из красного кирпича","Okrokana, garage","Окрокана, гараж"],["o7","re-7","flat",2,132000,58,"Flat with a home office","Квартира с кабинетом","Didube, 9th floor","Дидубе, 9 этаж"]],f={t:'all',r:0,p:450000},q=function(s){return document.querySelector(s);},ru=function(){return window.TPL&&TPL.lang()==='ru';};
+function apply(){var n=0;document.querySelectorAll('[data-ob]').forEach(function(c){var ok=(f.t==='all'||c.getAttribute('data-type')===f.t)&&(!f.r||(f.r===3?+c.getAttribute('data-rooms')>=3:+c.getAttribute('data-rooms')===f.r))&&+c.getAttribute('data-price')<=f.p;c.classList.toggle('is-hidden',!ok);if(ok)n++;});q('[data-cnt]').textContent=(ru()?'Найдено: ':'Found: ')+n;q('[data-pmax]').textContent=f.p.toLocaleString('ru-RU');}
+function seg(sel,key,num){q(sel).addEventListener('click',function(e){var b=e.target.closest('[data-v]');if(!b)return;f[key]=num?+b.getAttribute('data-v'):b.getAttribute('data-v');this.querySelectorAll('[data-v]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});apply();});}
+seg('[data-ft]','t');seg('[data-fr]','r',true);q('[data-fp]').addEventListener('input',function(){f.p=+this.value;apply();});
+document.querySelectorAll('[data-qf]').forEach(function(a){a.addEventListener('click',function(){var b=q('[data-ft] [data-v="'+a.getAttribute('data-qf')+'"]');if(b)b.click();});});
+var d=q('#obj');document.querySelectorAll('[data-ob]').forEach(function(c){c.addEventListener('click',function(){var o=O.find(function(x){return x[0]===c.getAttribute('data-ob');}),r=ru();d.querySelector('[data-oi]').src='../_img/'+o[1]+'.webp';d.querySelector('[data-ot]').textContent=r?o[7]:o[6];d.querySelector('[data-op]').textContent=r?o[9]:o[8];d.querySelector('[data-opr]').textContent='$'+o[4].toLocaleString('en-US');
+d.querySelector('[data-odl]').innerHTML=[[r?'Комнат':'Rooms',o[3]],[r?'Площадь':'Area',o[5]+(r?' м²':' m²')],[r?'Цена за м²':'Price per m²','$'+Math.round(o[4]/o[5]).toLocaleString('en-US')],[r?'Проверено юристом':'Checked by a lawyer','✓']].map(function(x){return '<div><dt>'+x[0]+'</dt><dd>'+x[1]+'</dd></div>';}).join('');var m=q('#order textarea');if(m)m.value=(r?'Показ: ':'Viewing: ')+(r?o[7]:o[6])+', '+(r?o[9]:o[8]);d.showModal();});});
+function mort(){var g=function(k){return +q('[data-m="'+k+'"]').value;},P=g('p'),D=g('d'),Y=g('y'),R=g('r')/1200,L=P*(1-D/100),n=Y*12,pay=L*R/(1-Math.pow(1+R,-n));['p','d','y','r'].forEach(function(k){q('[data-mv="'+k+'"]').textContent=k==='p'?P.toLocaleString('ru-RU'):g(k);});q('[data-pay]').textContent='$'+Math.round(pay).toLocaleString('en-US');q('[data-over]').textContent=(ru()?'Переплата за срок: $':'Total interest: $')+Math.round(pay*n-L).toLocaleString('en-US');}
+document.querySelectorAll('[data-m]').forEach(function(i){i.addEventListener('input',mort);});document.addEventListener('langchange',function(){apply();mort();});apply();mort();})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k106">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Каталог","k2":"Ипотека","k3":"Контакты","k4":"Продать квартиру","k5":"Меню","k6":"Дом, из которого не захочется уезжать","k7":"Квартиры и дома в Тбилиси, которые проверил наш юрист, прежде чем они попали в каталог. Показы в любой день, сделка в одном офисе.","k8":"Квартиры","k9":"Дома","k10":"Ипотека","k11":"Каталог","k12":"Найдите <em>своё</em> место","k13":"Фильтруйте по типу, комнатам и цене. Нажмите на карточку, чтобы увидеть детали и записаться на показ.","k14":"Все","k15":"Квартиры","k16":"Дома","k17":"Любые","k18":"1","k19":"2","k20":"3+","k21":"До","k22":"Квартира","k23":"Светлая двушка","k24":"Ваке, 7 этаж","k25":"комн.","k26":"м²","k27":"м²","k28":"Дом","k29":"Дом с садом","k30":"Цхнети, 6 соток","k31":"комн.","k32":"м²","k33":"м²","k34":"Квартира","k35":"Трёшка для семьи","k36":"Сабуртало, 4 этаж","k37":"комн.","k38":"м²","k39":"м²","k40":"Дом","k41":"Современный таунхаус","k42":"Дигоми, 3 этажа","k43":"комн.","k44":"м²","k45":"м²","k46":"Квартира","k47":"Студия с балконом","k48":"Старый Тбилиси, 3 этаж","k49":"комн.","k50":"м²","k51":"м²","k52":"Дом","k53":"Дом из красного кирпича","k54":"Окрокана, гараж","k55":"комн.","k56":"м²","k57":"м²","k58":"Квартира","k59":"Квартира с кабинетом","k60":"Дидубе, 9 этаж","k61":"комн.","k62":"м²","k63":"м²","k64":"Какой будет платёж в месяц?","k65":"Двигайте ползунки. Наш брокер бесплатно найдёт лучшую ставку среди пяти банков.","k66":"Цена","k67":"Первый взнос","k68":"Срок, лет","k69":"Ставка","k70":"Платёж в месяц","k71":"Позвать брокера","k72":"Вопросы","k73":"Перед <em>сделкой</em>","k74":"Как вы проверяете квартиру?","k75":"Наш юрист проверяет реестр, долги, собственников и разрешения до того, как квартира появится в каталоге.","k76":"Сколько стоят ваши услуги?","k77":"Платит продавец, 2%. Для покупателей подбор и показы бесплатны.","k78":"Можно купить из-за границы?","k79":"Да, по доверенности, с видеопоказом и оплатой онлайн.","k80":"Контакты","k81":"Приходите в <em>офис</em>","k82":"Адрес","k83":"пр. Пекина, 20, Тбилиси","k84":"Телефон","k85":"Часы работы","k86":"Каждый день, 10:00-20:00","k87":"Записаться на показ","k88":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k89":"Закрыть","k90":"Записаться на показ","k91":"Закрыть","k92":"Запись на показ","k93":"Телефон или мессенджер","k94":"Услуга","k95":"необязательно","k96":"Купить квартиру","k97":"Купить дом","k98":"Продать недвижимость","k99":"Ипотечный брокер","k100":"Комментарий","k101":"необязательно","k102":"Пара слов о задаче","k103":"Отправить заявку","k104":"Спасибо! Перезвоним в течение 15 минут.","k105":"Ключ - агентство недвижимости","k106":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

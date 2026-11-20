@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k93">Maria Lee - English tutor</title>
+<meta name="description" content="Maria Lee - English tutor">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #F6EED9; --fg: #1F3A2B; --mut: #5F6B5C; --acc: #F2B825; --acc-fg: #1F3A2B; --card: #FFF9EA; --line: #DCCFAE; --r: 14px; --rb: 999px; --fh: Fraunces, serif; --fb: "DM Sans", sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+.top { background: var(--fg); color: var(--bg); }
+.top .hd { color: var(--bg); } .top .nav a { color: #C9D4C0; } .top .lang { border-color: #4B6650; } .top .lang button { color: #C9D4C0; } .top .lang button[aria-pressed="true"] { background: var(--acc); color: var(--fg); }
+.hero { display: grid; gap: 30px; padding-block: 30px 0; align-items: end; position: relative; }
+@media (min-width: 960px) { .hero { grid-template-columns: 1.1fr .9fr; } }
+.hero .big { font: 800 clamp(60px, 11vw, 168px)/.8 var(--fh); color: var(--acc); letter-spacing: -.02em; }
+.hero .big span { display: block; color: transparent; -webkit-text-stroke: 2px var(--acc); }
+.hero p { color: #C9D4C0; max-width: 44ch; margin: 22px 0; font-size: 1.05rem; }
+.hero .tag { font: 700 .8rem "Space Mono", monospace; color: var(--acc); letter-spacing: .1em; }
+.hero .pic { position: relative; align-self: end; justify-self: center; width: min(100%, 420px); }
+.hero .pic img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 220px 220px 0 0; filter: sepia(.15); }
+.star { position: absolute; width: 46px; height: 46px; background: var(--acc); clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%); animation: tw 3s ease-in-out infinite; }
+.star.a { left: -10px; top: 12%; } .star.b { right: 0; top: 46%; width: 30px; height: 30px; animation-delay: -1.5s; }
+@keyframes tw { 50% { transform: scale(.7) rotate(45deg); } }
+.hello { display: grid; gap: 30px; }
+@media (min-width: 900px) { .hello { grid-template-columns: 1fr 1fr; } }
+.hello h2 { font: 800 clamp(44px, 6vw, 84px)/.95 var(--fh); } .hello h2 em { font-style: italic; color: #B07A00; }
+.card { background: var(--card); border: 2px solid var(--fg); border-radius: 18px; padding: 22px; box-shadow: 6px 6px 0 var(--fg); }
+.tl { display: grid; gap: 14px; }
+.tl li { display: grid; grid-template-columns: 76px 1fr; gap: 12px; }
+.tl i { font: 700 .82rem "Space Mono", monospace; font-style: normal; background: var(--acc); border-radius: 8px; padding: 3px 8px; align-self: start; text-align: center; }
+.tl b { display: block; } .tl span { color: var(--mut); font-size: .92rem; }
+.grid3 { display: grid; gap: 16px; }
+@media (min-width: 900px) { .grid3 { grid-template-columns: repeat(3, 1fr); } }
+.lv { display: grid; gap: 8px; } .lv div { display: flex; justify-content: space-between; border-bottom: 1px dashed var(--line); padding-bottom: 6px; } .lv em { font: 700 .8rem "Space Mono", monospace; font-style: normal; color: #B07A00; }
+.hob { display: flex; gap: 8px; flex-wrap: wrap; } .hob span { border: 2px solid var(--fg); border-radius: 999px; padding: 6px 14px; font-weight: 500; transition: background .25s; } .hob span:hover { background: var(--acc); }
+.test { background: var(--fg); color: var(--bg); border-radius: 26px; padding: clamp(22px, 4vw, 46px); display: grid; gap: 18px; }
+.test h2 { font: 800 clamp(32px, 4.4vw, 56px)/1 var(--fh); } .test h2 em { color: var(--acc); font-style: italic; }
+.qs { display: grid; gap: 14px; }
+.qq { background: #2B4A38; border-radius: 16px; padding: 16px; display: grid; gap: 10px; }
+.qq b { font: 600 1.1rem var(--fh); }
+.qq div { display: flex; gap: 8px; flex-wrap: wrap; }
+.qq button { border: 2px solid #4B6650; background: none; color: var(--bg); border-radius: 999px; padding: 8px 16px; cursor: pointer; font: 500 .95rem var(--fb); transition: background .2s, border-color .2s; }
+.qq button[aria-pressed="true"] { background: var(--acc); color: var(--fg); border-color: var(--acc); }
+.score { font: 800 2rem var(--fh); color: var(--acc); min-height: 2.4rem; }
+.price { display: grid; gap: 14px; }
+@media (min-width: 900px) { .price { grid-template-columns: repeat(3, 1fr); } }
+.pp { border: 2px solid var(--fg); border-radius: 20px; padding: 24px; background: var(--card); display: grid; gap: 10px; transition: transform .35s, box-shadow .35s; }
+.pp:hover { transform: translate(-4px, -4px); box-shadow: 8px 8px 0 var(--fg); }
+.pp b { font: 800 1.5rem var(--fh); } .pp strong { font: 800 2.4rem var(--fh); color: #B07A00; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<div class="top"><header class="hd w"><a class="logo" href="#top"><span class="fh" style="font-size:1.4rem">Maria Lee</span></a>
+  <nav class="nav" data-nav><a href="#about"><span data-t="k1">About</span></a><a href="#test"><span data-t="k2">Level test</span></a><a href="#prices"><span data-t="k3">Prices</span></a><a href="#contact"><span data-t="k4">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k5">Free lesson</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k6"><span></span></button></div>
+</header>
+<section class="w hero" id="top">
+  <div class="rv"><span class="tag">ENGLISH TUTOR · A1 → C1</span><h1 class="big"><span data-th="k7">English<span>tutor</span></span></h1>
+    <p data-t="k8">Speak, not only fill in gaps. Lessons online and in person for adults and teenagers: travel, work, exams and the courage to talk.</p>
+    <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="button" data-open="#order"><span data-t="k9">Book a free lesson</span></button><a class="btn btn--o" style="color:var(--bg);box-shadow:inset 0 0 0 1.5px var(--bg)" href="#test"><span data-t="k10">Check my level</span></a></p></div>
+  <div class="pic rv d1"><img src="../_img/tu-me.webp" srcset="../_img/tu-me-sm.webp 700w, ../_img/tu-me.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Maria Lee" loading="lazy" decoding="async"><span class="star a"></span><span class="star b"></span></div>
+</section></div>
+<main>
+<section class="w sec" id="about"><div class="hello">
+  <div class="rv"><h2><span data-th="k11">Hello,<br>I'm <em>Maria!</em></span></h2>
+    <p data-t="k12">Twelve years of teaching, a CELTA certificate and a year in London. I believe grammar is a tool, not a goal, so we speak from the first minute.</p></div>
+  <div class="card rv d1"><b data-t="k13">Education and experience</b>
+    <ol class="tl" style="margin-top:14px"><li><i>2012</i><span><b data-t="k14">Linguistics, Tbilisi State University</b><span data-t="k15">English and German</span></span></li><li><i>2015</i><span><b data-t="k16">CELTA, Cambridge</b><span data-t="k17">teaching adults</span></span></li><li><i>2018</i><span><b data-t="k18">Language school, London</b><span data-t="k19">a year of teaching</span></span></li><li><i>2020</i><span><b data-t="k20">Own practice</b><span data-t="k21">300+ students</span></span></li></ol></div>
+</div></section>
+<section class="w sec"><div class="grid3">
+  <div class="card rv"><b data-t="k22">Languages</b><div class="lv" style="margin-top:12px"><div><span data-t="k23">English</span><em>C2</em></div><div><span data-t="k24">Russian</span><em>native</em></div><div><span data-t="k25">Georgian</span><em>B2</em></div><div><span data-t="k26">German</span><em>B1</em></div></div></div>
+  <div class="card rv d1"><b data-t="k27">Formats</b><div class="lv" style="margin-top:12px"><div><span data-t="k28">One to one</span><em>60 min</em></div><div><span data-t="k29">Pair</span><em>60 min</em></div><div><span data-t="k30">Speaking club</span><em>90 min</em></div><div><span data-t="k31">IELTS prep</span><em>90 min</em></div></div></div>
+  <div class="card rv d2"><b data-t="k32">Hobbies and interests</b><div class="hob" style="margin-top:12px"><span data-t="k33">Travel</span><span data-t="k34">Podcasts</span><span data-t="k35">Film</span><span data-t="k36">Hiking</span><span data-t="k37">Cooking</span><span data-t="k38">Books</span></div></div>
+</div></section>
+<section class="w sec" id="test"><div class="test rv">
+  <h2><span data-th="k39">What is your level? <em>Five questions</em></span></h2>
+  <div class="qs"><div class="qq" data-q="0" data-ok="1"><b>1. She ___ to work by bus every day.</b><div><button type="button" data-a="0" aria-pressed="false">go</button><button type="button" data-a="1" aria-pressed="false">goes</button><button type="button" data-a="2" aria-pressed="false">going</button></div></div><div class="qq" data-q="1" data-ok="0"><b>2. I have lived here ___ 2019.</b><div><button type="button" data-a="0" aria-pressed="false">since</button><button type="button" data-a="1" aria-pressed="false">for</button><button type="button" data-a="2" aria-pressed="false">from</button></div></div><div class="qq" data-q="2" data-ok="1"><b>3. If I ___ more time, I would travel.</b><div><button type="button" data-a="0" aria-pressed="false">have</button><button type="button" data-a="1" aria-pressed="false">had</button><button type="button" data-a="2" aria-pressed="false">will have</button></div></div><div class="qq" data-q="3" data-ok="1"><b>4. The report ___ by Friday.</b><div><button type="button" data-a="0" aria-pressed="false">must finish</button><button type="button" data-a="1" aria-pressed="false">must be finished</button><button type="button" data-a="2" aria-pressed="false">must finishing</button></div></div><div class="qq" data-q="4" data-ok="1"><b>5. Hardly ___ the door when the phone rang.</b><div><button type="button" data-a="0" aria-pressed="false">I had opened</button><button type="button" data-a="1" aria-pressed="false">had I opened</button><button type="button" data-a="2" aria-pressed="false">I opened</button></div></div></div>
+  <div class="score" data-score><span data-t="k40">Answer all five to see your level</span></div>
+  <p><button class="btn" type="button" data-open="#order"><span data-t="k41">Book a lesson for my level</span></button></p>
+</div></section>
+<section class="w sec" id="prices"><div class="sh rv"><span class="k" data-t="k42">Prices</span><h2 data-th="k43">Simple <em>prices</em></h2><p data-t="k44">The first lesson is free: we meet, check the level and make a plan.</p></div>
+  <div class="price"><div class="pp rv"><b data-t="k45">One lesson</b><strong>$20</strong><p data-t="k46">60 minutes online or in person</p><button class="btn" type="button" data-open="#order" data-pick="0"><span data-t="k47">Choose</span></button></div><div class="pp rv d1"><b data-t="k48">8 lessons</b><strong>$144</strong><p data-t="k49">twice a week for a month, $18 a lesson</p><button class="btn" type="button" data-open="#order" data-pick="1"><span data-t="k50">Choose</span></button></div><div class="pp rv d2"><b data-t="k51">IELTS course</b><strong>$320</strong><p data-t="k52">16 lessons with mock tests</p><button class="btn" type="button" data-open="#order" data-pick="3"><span data-t="k53">Choose</span></button></div></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k54">Reviews</span><h2 data-th="k55">Students <em>say</em></h2></div>
+  <div class="rev"><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k56">I passed IELTS with 7.0 after two months with Maria.</span></blockquote><figcaption><span data-t="k57">Nino, 24</span></figcaption></figure><figure class="rv d1"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k58">For the first time I am not afraid to speak at work calls.</span></blockquote><figcaption><span data-t="k59">Alexey, 38</span></figcaption></figure><figure class="rv d2"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k60">My son now watches series in English without subtitles.</span></blockquote><figcaption><span data-t="k61">Tamara, mother of a 15-year-old</span></figcaption></figure></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k62">Questions</span><h2 data-th="k63">Good to <em>know</em></h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k64">Do you teach children?</span></summary><p data-t="k65">From 12 years old. Younger children learn better with a specialist in early teaching.</p></details><details class="rv"><summary><span data-t="k66">What do I need for online lessons?</span></summary><p data-t="k67">A laptop or a tablet with a camera and headphones. Materials are shared on screen.</p></details><details class="rv"><summary><span data-t="k68">Can I move a lesson?</span></summary><p data-t="k69">Yes, up to 12 hours before, free of charge.</p></details></div></section>
+<section class="w sec" id="contact"><div class="sh rv"><span class="k" data-t="k70">Contacts</span><h2 data-th="k71">Lessons in the <em>centre</em> or online</h2></div>
+  <div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k72">Address</span></dt><dd><span data-t="k73">Book Café, 3 Library Street, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k74">Phone</span></dt><dd>+995 555 12 34 56</dd></div>
+  <div><dt><span data-t="k75">Hours</span></dt><dd><span data-t="k76">Mon-Sat, 9:00-21:00</span></dd></div>
+  
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k77">Book a free lesson</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Old%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></section>
+</main>
+<footer class="w ft"><span>© 2026 Maria Lee</span><span><span data-th="k78">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k79">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k80">Book a free lesson</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k81">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k82">Service</span> <small><span data-t="k83">optional</span></small></span><select name="service"><option value="0" data-t="k84">One lesson</option><option value="1" data-t="k85">8 lessons</option><option value="2" data-t="k86">Speaking club</option><option value="3" data-t="k87">IELTS course</option></select></label>
+        <label><span><span data-t="k88">Comment</span> <small><span data-t="k89">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k90"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k91">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k92">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<script>(function(){var A={},S=document.querySelector('[data-score]'),L=[['A2','Elementary: you understand simple phrases. We start with speaking basics.','Elementary: понимаете простые фразы. Начнём с основ разговора.'],['B1','Intermediate: you can talk about everyday things. Time to speak freely.','Intermediate: говорите о повседневном. Пора говорить свободно.'],['B2','Upper-intermediate: confident. Work English and IELTS are next.','Upper-intermediate: уверенно. Дальше рабочий английский и IELTS.'],['C1','Advanced: excellent. We polish style and idioms.','Advanced: отлично. Шлифуем стиль и идиомы.']];
+document.querySelectorAll('[data-q]').forEach(function(q){q.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;q.querySelectorAll('[data-a]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});A[q.getAttribute('data-q')]=+b.getAttribute('data-a')===+q.getAttribute('data-ok');
+if(Object.keys(A).length===5){var n=0;for(var k in A)if(A[k])n++;var l=L[Math.max(0,Math.min(3,n-1))],ru=window.TPL&&TPL.lang()==='ru';S.textContent=l[0]+' · '+(ru?l[2]:l[1])+' ('+n+'/5)';}});});})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k94">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Обо мне","k2":"Тест уровня","k3":"Цены","k4":"Контакты","k5":"Пробный урок","k6":"Меню","k7":"English<span>tutor</span>","k8":"Говорить, а не только заполнять пропуски. Уроки онлайн и вживую для взрослых и подростков: путешествия, работа, экзамены и смелость заговорить.","k9":"Записаться на пробный","k10":"Проверить уровень","k11":"Привет,<br>я <em>Мария!</em>","k12":"Двенадцать лет преподавания, сертификат CELTA и год в Лондоне. Считаю, что грамматика - инструмент, а не цель, поэтому говорим с первой минуты.","k13":"Образование и опыт","k14":"Лингвистика, ТГУ","k15":"английский и немецкий","k16":"CELTA, Кембридж","k17":"обучение взрослых","k18":"Языковая школа, Лондон","k19":"год преподавания","k20":"Своя практика","k21":"300+ учеников","k22":"Языки","k23":"Английский","k24":"Русский","k25":"Грузинский","k26":"Немецкий","k27":"Форматы","k28":"Индивидуально","k29":"В паре","k30":"Разговорный клуб","k31":"Подготовка к IELTS","k32":"Хобби и интересы","k33":"Путешествия","k34":"Подкасты","k35":"Кино","k36":"Походы","k37":"Кулинария","k38":"Книги","k39":"Какой у вас уровень? <em>Пять вопросов</em>","k40":"Ответьте на все пять, чтобы узнать уровень","k41":"Записаться на урок своего уровня","k42":"Цены","k43":"Простые <em>цены</em>","k44":"Первый урок бесплатно: знакомимся, проверяем уровень и составляем план.","k45":"Одно занятие","k46":"60 минут онлайн или вживую","k47":"Выбрать","k48":"8 занятий","k49":"два раза в неделю месяц, $18 за урок","k50":"Выбрать","k51":"Курс IELTS","k52":"16 уроков с пробными тестами","k53":"Выбрать","k54":"Отзывы","k55":"Ученики <em>говорят</em>","k56":"Сдала IELTS на 7.0 после двух месяцев с Марией.","k57":"Нино, 24","k58":"Впервые не боюсь говорить на рабочих созвонах.","k59":"Алексей, 38","k60":"Сын теперь смотрит сериалы на английском без субтитров.","k61":"Тамара, мама подростка 15 лет","k62":"Вопросы","k63":"Полезно <em>знать</em>","k64":"Вы занимаетесь с детьми?","k65":"С 12 лет. Детям младше лучше подойдёт специалист по раннему обучению.","k66":"Что нужно для онлайн-уроков?","k67":"Ноутбук или планшет с камерой и наушники. Материалы показываю на экране.","k68":"Можно перенести урок?","k69":"Да, бесплатно за 12 часов.","k70":"Контакты","k71":"Уроки в <em>центре</em> или онлайн","k72":"Адрес","k73":"Книжное кафе, ул. Библиотечная, 3, Тбилиси","k74":"Телефон","k75":"Часы работы","k76":"Пн-Сб, 9:00-21:00","k77":"Пробный урок","k78":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k79":"Закрыть","k80":"Запись на пробный урок","k81":"Телефон или мессенджер","k82":"Услуга","k83":"необязательно","k84":"Одно занятие","k85":"8 занятий","k86":"Разговорный клуб","k87":"Курс IELTS","k88":"Комментарий","k89":"необязательно","k90":"Пара слов о задаче","k91":"Отправить заявку","k92":"Спасибо! Перезвоним в течение 15 минут.","k93":"Мария Ли - репетитор английского","k94":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

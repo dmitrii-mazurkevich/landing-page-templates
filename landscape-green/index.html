@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k86">Green Quarter - landscape design</title>
+<meta name="description" content="Green Quarter - landscape design">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #0F2A1E; --fg: #F1EDE0; --mut: #A9BBA6; --acc: #C9A45C; --acc-fg: #0F2A1E; --card: #153526; --line: #264A37; --r: 22px; --rb: 999px; --fh: "Playfair Display", serif; --fb: Manrope, sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+.sh h2 { font-weight: 700; } .sh h2 em { color: var(--acc); }
+.hero { position: relative; padding-block: 40px 70px; overflow: hidden; }
+.hero .tag { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--mut); }
+.hero h1 { font: 700 clamp(46px, 7.4vw, 110px)/.98 var(--fh); margin: 20px 0; max-width: 11ch; }
+.hero h1 em { color: #A6C77A; }
+.hero p { color: var(--mut); max-width: 46ch; font-size: 1.08rem; }
+.hero .leaf { position: absolute; right: -6%; top: -4%; width: min(52vw, 640px); aspect-ratio: 1; border-radius: 50% 0 50% 50%; overflow: hidden; transform: rotate(-8deg); z-index: -1; opacity: .9; animation: sway 8s ease-in-out infinite; }
+.hero .leaf img { width: 100%; height: 100%; object-fit: cover; }
+@keyframes sway { 50% { transform: rotate(-4deg) translateY(10px); } }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #0F2A1E 35%, rgba(15,42,30,.3)); z-index: -1; }
+.hero .w { position: relative; z-index: 1; }
+.feat { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 30px; color: var(--mut); font-size: .9rem; }
+.feat span::before { content: "✦ "; color: var(--acc); }
+.ba { position: relative; border-radius: 28px; overflow: hidden; aspect-ratio: 16 / 9; user-select: none; touch-action: none; cursor: ew-resize; }
+.ba img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ba .after { clip-path: inset(0 0 0 var(--x, 50%)); }
+.ba .bar { position: absolute; top: 0; bottom: 0; left: var(--x, 50%); width: 3px; background: var(--fg); transform: translateX(-50%); }
+.ba .bar::after { content: "⇆"; position: absolute; top: 50%; left: 50%; width: 52px; height: 52px; border-radius: 50%; background: var(--fg); color: var(--bg); display: grid; place-items: center; transform: translate(-50%, -50%); font-size: 1.3rem; }
+.ba .lb1, .ba .lb2 { position: absolute; top: 16px; background: rgba(15,42,30,.8); padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: .84rem; }
+.ba .lb1 { left: 16px; } .ba .lb2 { right: 16px; }
+.svc { display: grid; gap: 14px; }
+@media (min-width: 900px) { .svc { grid-template-columns: repeat(4, 1fr); } }
+.sv { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 24px; display: grid; gap: 12px; align-content: start; transition: transform .4s, background .4s, color .4s; }
+.sv:hover { transform: translateY(-8px); background: #A6C77A; color: #0F2A1E; }
+.sv:hover span { color: #0F2A1E; }
+.sv i { width: 54px; height: 54px; border-radius: 16px; background: rgba(201,164,92,.15); color: var(--acc); display: grid; place-items: center; } .sv:hover i { background: #0F2A1E; }
+.sv i svg { width: 28px; height: 28px; } .sv b { font: 700 1.3rem var(--fh); } .sv span { color: var(--mut); font-size: .92rem; }
+.prj { display: grid; gap: 16px; }
+@media (min-width: 760px) { .prj { grid-template-columns: repeat(2, 1fr); } }
+.p { border: 0; padding: 0; background: var(--card); border-radius: 26px; overflow: hidden; text-align: left; color: inherit; font: inherit; border: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; transition: border-color .3s; }
+.p:hover { border-color: var(--acc); }
+.p .im { overflow: hidden; } .p img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s; } .p:hover img { transform: scale(1.07); }
+.p span.t { padding: 22px; display: grid; gap: 8px; align-content: center; } .p b { font: 700 1.4rem/1.1 var(--fh); } .p small { color: var(--mut); }
+.nums { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border-radius: 24px; overflow: hidden; }
+@media (min-width: 900px) { .nums { grid-template-columns: repeat(4, 1fr); } }
+.nums div { background: var(--bg); padding: 26px; } .nums b { display: block; font: 700 clamp(36px, 4.4vw, 58px)/1 var(--fh); color: #A6C77A; } .nums span { color: var(--mut); }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top"><span style="font:700 1.3rem 'Playfair Display'"><span data-t="k1">Green Quarter</span></span></a>
+  <nav class="nav" data-nav><a href="#before"><span data-t="k2">Before and after</span></a><a href="#services"><span data-t="k3">Services</span></a><a href="#work"><span data-t="k4">Projects</span></a><a href="#contact"><span data-t="k5">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k6">Free visit</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k7"><span></span></button></div>
+</header>
+<main id="top">
+<section class="hero"><div class="leaf" aria-hidden="true"><img src="../_img/la-4.webp" srcset="../_img/la-4-sm.webp 700w, ../_img/la-4.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></div><div class="w">
+  <span class="tag rv"><span data-t="k8">Landscape design studio</span></span>
+  <h1 class="rv d1"><span data-th="k9">Gardens for a <em>better</em> life</span></h1>
+  <p class="rv d2" data-t="k10">We turn an empty plot into a garden that is easy to look after: a plan, plants that survive your winter, paths, light and watering.</p>
+  <p class="rv d3" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><button class="btn" type="button" data-open="#order"><span data-t="k11">Book a free visit</span></button><a class="btn btn--o" href="#before"><span data-t="k12">See before and after</span></a></p>
+  <div class="feat rv d3"><span><span data-t="k13">Modern design</span></span><span><span data-t="k14">Plants with a guarantee</span></span><span><span data-t="k15">Built for growth</span></span></div>
+</div></section>
+<section class="w sec" id="before"><div class="sh rv"><span class="k" data-t="k16">Before and after</span><h2 data-th="k17">Drag the <em>line</em></h2><p data-t="k18">The same plot in May and a year later. Drag the round handle left and right.</p></div>
+  <div class="ba rv" data-ba><img src="../_img/la-2.webp" srcset="../_img/la-2-sm.webp 700w, ../_img/la-2.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Before" class="before" loading="lazy" decoding="async"><img src="../_img/la-1.webp" srcset="../_img/la-1-sm.webp 700w, ../_img/la-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="After" class="after" loading="lazy" decoding="async"><span class="bar" aria-hidden="true"></span><span class="lb1" data-t="k19">Before</span><span class="lb2" data-t="k20">After</span></div></section>
+<section class="w sec" id="services"><div class="sh rv"><span class="k" data-t="k21">Services</span><h2 data-th="k22">From plan to <em>bloom</em></h2></div>
+  <div class="svc"><div class="sv rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg></i><b data-t="k23">Garden plan</b><span data-t="k24">A drawing with zones, paths and plants, in 3D if you want.</span></div><div class="sv rv d1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21V11"/><path d="M12 11c0-4 3-7 8-7 0 5-3 8-8 7zM12 13c0-3-2-6-7-6 0 4 2 7 7 6z"/></svg></i><b data-t="k25">Planting</b><span data-t="k26">Trees, shrubs and flower beds from local nurseries.</span></div><div class="sv rv d2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg></i><b data-t="k27">Watering</b><span data-t="k28">Automatic drip watering that saves up to 40% of water.</span></div><div class="sv rv d3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3 11v2h6v-2a6 6 0 0 0-3-11z"/></svg></i><b data-t="k29">Garden light</b><span data-t="k30">Paths and trees lit so the garden lives in the evening.</span></div></div></section>
+<section class="w sec" id="work"><div class="sh rv"><span class="k" data-t="k31">Projects</span><h2 data-th="k32">Gardens we <em>planted</em></h2><p data-t="k33">Click a project to see it large.</p></div>
+  <div class="prj"><button class="p rv" type="button" data-zoom="la-1"><span class="im"><img src="../_img/la-1.webp" srcset="../_img/la-1-sm.webp 700w, ../_img/la-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><span class="t"><b data-t="k34">English garden</b><small data-cap><span data-t="k35">12 sotkas · 2025</span></small></span></button><button class="p rv d1" type="button" data-zoom="la-3"><span class="im"><img src="../_img/la-3.webp" srcset="../_img/la-3-sm.webp 700w, ../_img/la-3.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><span class="t"><b data-t="k36">Brick path and beds</b><small data-cap><span data-t="k37">6 sotkas · 2025</span></small></span></button><button class="p rv" type="button" data-zoom="la-6"><span class="im"><img src="../_img/la-6.webp" srcset="../_img/la-6-sm.webp 700w, ../_img/la-6.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><span class="t"><b data-t="k38">Terrace lawn</b><small data-cap><span data-t="k39">9 sotkas · 2024</span></small></span></button><button class="p rv d1" type="button" data-zoom="la-5"><span class="im"><img src="../_img/la-5.webp" srcset="../_img/la-5-sm.webp 700w, ../_img/la-5.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><span class="t"><b data-t="k40">Cottage garden</b><small data-cap><span data-t="k41">4 sotkas · 2024</span></small></span></button></div></section>
+<section class="w sec"><div class="nums rv"><div><b>120+</b><span data-t="k42">gardens</span></div><div><b>15</b><span data-t="k43">years</span></div><div><b>8 000</b><span data-t="k44">plants a year</span></div><div><b>3</b><span data-t="k45">years guarantee</span></div></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k46">Reviews</span><h2 data-th="k47">Owners <em>say</em></h2></div>
+  <div class="rev"><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k48">We were afraid of a garden that needs a gardener. This one needs us twice a month.</span></blockquote><figcaption><span data-t="k49">Family Kapanadze</span></figcaption></figure><figure class="rv d1"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k50">Every plant survived the winter, as promised.</span></blockquote><figcaption><span data-t="k51">Irakli, house in Tskneti</span></figcaption></figure><figure class="rv d2"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k52">The evening light changed everything. We live outside now.</span></blockquote><figcaption><span data-t="k53">Natia and Sandro</span></figcaption></figure></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k54">Questions</span><h2 data-th="k55">Before the <em>first</em> visit</h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k56">When is the best time to start?</span></summary><p data-t="k57">The plan can be made any time, planting goes in spring and autumn.</p></details><details class="rv"><summary><span data-t="k58">Do you look after the garden later?</span></summary><p data-t="k59">Yes, a monthly visit: pruning, feeding and checking the watering.</p></details><details class="rv"><summary><span data-t="k60">What does a garden cost?</span></summary><p data-t="k61">From $18 per square metre with plants and work. The exact price comes after the visit.</p></details></div></section>
+<section class="w sec" id="contact"><div class="sh rv"><span class="k" data-t="k62">Contacts</span><h2 data-th="k63">Visit the <em>studio</em></h2></div>
+  <div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k64">Address</span></dt><dd><span data-t="k65">Garden centre, 3 Tsavkisi Road, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k66">Phone</span></dt><dd>+995 555 70 70 10</dd></div>
+  <div><dt><span data-t="k67">Hours</span></dt><dd><span data-t="k68">Mon-Sat, 9:00-19:00</span></dd></div>
+  
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k69">Book a free visit</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Tskneti%2C%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></section>
+</main>
+<footer class="w ft"><span>© 2026 Green Quarter</span><span><span data-th="k70">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k71">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k72">Book a free visit</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k73">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k74">Service</span> <small><span data-t="k75">optional</span></small></span><select name="service"><option value="0" data-t="k76">Garden plan</option><option value="1" data-t="k77">Planting</option><option value="2" data-t="k78">Watering</option><option value="3" data-t="k79">Garden light</option><option value="4" data-t="k80">Monthly care</option></select></label>
+        <label><span><span data-t="k81">Comment</span> <small><span data-t="k82">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k83"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k84">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k85">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<dialog class="lb" id="lb"><img src="" alt=""><p data-lbc></p></dialog>
+<script>(function(){var d=document.getElementById('lb');document.addEventListener('click',function(e){var z=e.target.closest('[data-zoom]');if(z){d.querySelector('img').src='../_img/'+z.getAttribute('data-zoom')+'.webp';var c=z.querySelector('[data-cap]');d.querySelector('[data-lbc]').textContent=c?c.textContent:'';d.showModal();return;}if(e.target===d||e.target.closest('#lb img'))d.close();});})();</script>
+<script>(function(){var b=document.querySelector('[data-ba]'),down=false;function set(e){var r=b.getBoundingClientRect();b.style.setProperty('--x',Math.max(0,Math.min(100,(e.clientX-r.left)/r.width*100))+'%');}
+b.addEventListener('pointerdown',function(e){down=true;b.setPointerCapture(e.pointerId);set(e);});b.addEventListener('pointermove',function(e){if(down)set(e);});b.addEventListener('pointerup',function(){down=false;});})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k87">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Зелёный квартал","k2":"До и после","k3":"Услуги","k4":"Проекты","k5":"Контакты","k6":"Бесплатный выезд","k7":"Меню","k8":"Студия ландшафтного дизайна","k9":"Сады для <em>лучшей</em> жизни","k10":"Превращаем пустой участок в сад, за которым легко ухаживать: план, растения, которые переживут вашу зиму, дорожки, свет и полив.","k11":"Заказать бесплатный выезд","k12":"Смотреть до и после","k13":"Современный дизайн","k14":"Растения с гарантией","k15":"Сад, который растёт","k16":"До и после","k17":"Потяните <em>линию</em>","k18":"Один и тот же участок в мае и через год. Тяните круглую ручку влево и вправо.","k19":"До","k20":"После","k21":"Услуги","k22":"От плана до <em>цветения</em>","k23":"План сада","k24":"Чертёж с зонами, дорожками и растениями, по желанию в 3D.","k25":"Посадка","k26":"Деревья, кустарники и клумбы из местных питомников.","k27":"Полив","k28":"Автоматический капельный полив, экономит до 40% воды.","k29":"Свет в саду","k30":"Подсветка дорожек и деревьев, чтобы сад жил и вечером.","k31":"Проекты","k32":"Сады, которые мы <em>посадили</em>","k33":"Нажмите на проект, чтобы открыть крупно.","k34":"Английский сад","k35":"12 соток · 2025","k36":"Кирпичная дорожка и клумбы","k37":"6 соток · 2025","k38":"Газон на террасах","k39":"9 соток · 2024","k40":"Сад у дома","k41":"4 сотки · 2024","k42":"садов","k43":"лет","k44":"растений в год","k45":"года гарантии","k46":"Отзывы","k47":"Хозяева <em>говорят</em>","k48":"Боялись сада, которому нужен садовник. Этому нужны мы дважды в месяц.","k49":"Семья Капанадзе","k50":"Все растения пережили зиму, как и обещали.","k51":"Ираклий, дом в Цхнети","k52":"Вечерний свет всё изменил. Теперь живём на улице.","k53":"Натия и Сандро","k54":"Вопросы","k55":"Перед <em>первым</em> выездом","k56":"Когда лучше начинать?","k57":"План можно делать в любое время, посадки идут весной и осенью.","k58":"Вы ухаживаете за садом потом?","k59":"Да, ежемесячный выезд: обрезка, подкормка и проверка полива.","k60":"Сколько стоит сад?","k61":"От $18 за квадратный метр с растениями и работой. Точная цена после выезда.","k62":"Контакты","k63":"Приезжайте в <em>студию</em>","k64":"Адрес","k65":"Садовый центр, Цавкисское шоссе, 3, Тбилиси","k66":"Телефон","k67":"Часы работы","k68":"Пн-Сб, 9:00-19:00","k69":"Бесплатный выезд","k70":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k71":"Закрыть","k72":"Заказать бесплатный выезд","k73":"Телефон или мессенджер","k74":"Услуга","k75":"необязательно","k76":"План сада","k77":"Посадка","k78":"Полив","k79":"Свет в саду","k80":"Уход помесячно","k81":"Комментарий","k82":"необязательно","k83":"Пара слов о задаче","k84":"Отправить заявку","k85":"Спасибо! Перезвоним в течение 15 минут.","k86":"Зелёный квартал - ландшафтный дизайн","k87":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

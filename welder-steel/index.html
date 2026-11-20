@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k96">Steel &amp; Seam - welding and metalwork by Artem Volkov</title>
+<meta name="description" content="Steel &amp; Seam - welding and metalwork by Artem Volkov">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter+Tight:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --r: #E2341D; --ink: #111; --g: #F2F2F0; --muted: #666; }
+body { background: #fff; color: var(--ink); font: 400 16px/1.6 "Inter Tight", sans-serif; }
+.w { max-width: 1240px; margin: 0 auto; padding-inline: clamp(18px, 4vw, 48px); }
+.o { font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .01em; }
+.lbl { font: 600 .76rem/1 "Inter Tight"; letter-spacing: .14em; text-transform: uppercase; display: flex; align-items: center; gap: 8px; }
+.lbl::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--r); }
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; background: var(--ink); color: #fff; text-decoration: none; font: 600 .82rem "Inter Tight"; letter-spacing: .08em; text-transform: uppercase; border: 0; cursor: pointer; transition: background .2s, transform .2s; }
+.btn:hover { background: var(--r); transform: translateY(-2px); }
+.btn--line { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn--line:hover { background: var(--ink); color: #fff; }
+/* header */
+.hd { display: flex; align-items: center; gap: 22px; min-height: 80px; }
+.logo { font: 700 1.25rem "Oswald"; text-transform: uppercase; text-decoration: none; }
+.logo::after { content: "●"; color: var(--r); font-size: .6em; margin-left: 4px; vertical-align: super; }
+.nav { display: none; gap: 28px; margin-left: auto; font: 600 .74rem "Inter Tight"; letter-spacing: .12em; text-transform: uppercase; }
+.nav a { text-decoration: none; } .nav a:hover { color: var(--r); }
+.tools { margin-left: auto; display: flex; gap: 12px; align-items: center; }
+.lang { display: inline-flex; box-shadow: inset 0 0 0 1.5px var(--ink); }
+.lang button { border: 0; background: transparent; padding: 8px 10px; font: 700 .72rem "Inter Tight"; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+@media (min-width: 980px) { .nav { display: flex; } .tools { margin-left: 30px; } .side { display: block; } }
+/* hero */
+.hero { display: grid; gap: 30px; padding-block: 30px 60px; position: relative; }
+.hero .who { font: 600 .82rem "Inter Tight"; letter-spacing: .14em; text-transform: uppercase; }
+.hero h1 { font: 700 clamp(56px, 9.5vw, 138px)/.86 "Oswald"; text-transform: uppercase; margin-top: 18px; position: relative; }
+.stroke { display: block; width: min(420px, 80%); height: 26px; margin-top: 6px; }
+.hero p { max-width: 38ch; margin: 18px 0 26px; color: #333; }
+.pic { position: relative; min-height: 420px; }
+.pic::before { content: ""; position: absolute; inset: 8% 0 0 12%; background: var(--r); }
+.pic img { position: relative; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.15); transition: filter .5s; }
+.pic:hover img { filter: grayscale(0); }
+.side { display: none; position: absolute; right: -6px; top: 50%; transform: rotate(90deg) translateX(50%); transform-origin: right center; font: 600 .7rem "Inter Tight"; letter-spacing: .18em; text-transform: uppercase; white-space: nowrap; }
+.side::before { content: "● "; color: var(--r); }
+@media (min-width: 980px) { .hero { grid-template-columns: 1.15fr 1fr; align-items: center; } .pic { min-height: 560px; } }
+/* about + numbers */
+.ab { display: grid; gap: 34px; padding-block: 50px; border-top: 1px solid #ddd; }
+.ab h2 { font: 700 clamp(26px, 2.8vw, 38px)/1.1 "Oswald"; text-transform: uppercase; margin: 14px 0; }
+.ab p { color: #444; max-width: 46ch; }
+.sig { font: italic 600 1.6rem "Oswald"; margin-top: 20px; display: block; color: var(--muted); }
+.big { font: 700 clamp(80px, 10vw, 150px)/.9 "Oswald"; }
+.big + span { color: var(--r); font: 700 .8rem "Inter Tight"; letter-spacing: .14em; text-transform: uppercase; display: block; border-bottom: 1.5px solid var(--ink); padding-bottom: 14px; margin-bottom: 14px; }
+.stat li { display: grid; grid-template-columns: 70px 1fr; padding: 6px 0; font-size: .92rem; }
+.stat b { font: 700 1.2rem "Oswald"; }
+.ab .shot { position: relative; min-height: 300px; overflow: hidden; }
+.ab .shot img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s; }
+.ab .shot:hover img { transform: scale(1.06); }
+.ab .shot::after { content: ""; position: absolute; right: 0; bottom: 0; width: 45%; height: 30%; background: var(--r); mix-blend-mode: multiply; }
+@media (min-width: 980px) { .ab { grid-template-columns: 1.1fr .8fr 1.1fr; align-items: center; } }
+/* services */
+.svcw { background: var(--g); }
+.svc { display: grid; gap: 1px; background: #ddd; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 980px) { .svc { grid-template-columns: repeat(5, 1fr); } }
+.svc li { background: var(--g); padding: 26px 20px; transition: background .25s, color .25s; cursor: default; }
+.svc li:hover { background: var(--ink); color: #fff; }
+.svc li:hover svg { color: var(--r); }
+.svc svg { width: 32px; height: 32px; margin-bottom: 14px; color: var(--ink); transition: color .25s; }
+.svc b { display: block; font: 700 1rem "Oswald"; text-transform: uppercase; }
+.svc span { font-size: .86rem; color: inherit; opacity: .75; }
+/* skills */
+.sk { display: grid; gap: 30px; padding-block: 56px; }
+.sk h2 { font: 700 clamp(26px, 2.8vw, 38px)/1 "Oswald"; text-transform: uppercase; margin-top: 12px; }
+.bars { display: grid; gap: 18px 50px; }
+.bar b { display: flex; justify-content: space-between; font: 600 .74rem "Inter Tight"; letter-spacing: .12em; text-transform: uppercase; }
+.bar i { display: block; height: 3px; background: #e4e4e4; margin-top: 8px; position: relative; overflow: hidden; }
+.bar i::after { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--v); background: var(--r); transform: scaleX(0); transform-origin: left; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.rv.in .bar i::after { transform: scaleX(1); }
+@media (min-width: 980px) { .sk { grid-template-columns: 1fr 3fr; } .bars { grid-template-columns: 1fr 1fr; } }
+/* works */
+.wk { padding-block: 20px 60px; }
+.wkh { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+.chips { display: flex; gap: 18px; flex-wrap: wrap; }
+.chips button { border: 0; background: none; font: 600 .76rem "Inter Tight"; letter-spacing: .12em; text-transform: uppercase; padding: 6px 0; cursor: pointer; border-bottom: 2px solid transparent; }
+.chips button[aria-pressed="true"], .chips button:hover { border-color: var(--r); }
+.grid { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 980px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+.tile { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--ink); border: 0; padding: 0; cursor: pointer; text-align: left; color: #fff; }
+.tile img { width: 100%; height: 100%; object-fit: cover; opacity: .85; transition: transform .6s, opacity .3s; }
+.tile:hover img { transform: scale(1.08); opacity: .55; }
+.tile b { position: absolute; left: 14px; bottom: 34px; font: 700 1.3rem/1 "Oswald"; text-transform: uppercase; }
+.tile span { position: absolute; left: 14px; bottom: 12px; font: 600 .7rem "Inter Tight"; letter-spacing: .12em; text-transform: uppercase; color: #ffb2a6; }
+/* trust */
+.trust { border-block: 1px solid #ddd; padding-block: 34px; display: grid; gap: 22px; }
+.logos { display: flex; flex-wrap: wrap; gap: 14px 40px; align-items: center; justify-content: space-between; }
+.logos span { font: 700 1.3rem "Oswald"; text-transform: uppercase; color: #9a9a9a; transition: color .2s; }
+.logos span:hover { color: var(--ink); }
+/* reviews */
+.rvs { display: grid; gap: 16px; padding-block: 50px; }
+@media (min-width: 980px) { .rvs { grid-template-columns: repeat(3, 1fr); } }
+.rvs blockquote { margin: 0; background: var(--g); padding: 26px; transition: transform .25s; }
+.rvs blockquote:hover { transform: translateY(-4px); }
+.rvs blockquote::before { content: "“"; display: block; color: var(--r); font: 700 3rem/1 "Oswald"; }
+.rvs cite { display: block; margin-top: 14px; font: 700 .74rem "Inter Tight"; letter-spacing: .12em; text-transform: uppercase; font-style: normal; }
+/* cta + map */
+.cta { display: grid; gap: 26px; padding-block: 40px; align-items: center; }
+.cta h2 { font: 700 clamp(34px, 4.6vw, 64px)/.95 "Oswald"; text-transform: uppercase; margin-bottom: 20px; }
+.cta p { margin-bottom: 22px; max-width: 44ch; }
+.cta h2 em { font-style: normal; color: var(--r); display: block; }
+.cta .mp { min-height: 300px; }
+@media (min-width: 980px) { .cta { grid-template-columns: 1fr 1fr; } }
+.ft { background: var(--ink); color: #ccc; padding-block: 44px 70px; font-size: .88rem; }
+.ftg { display: grid; gap: 24px; }
+.ftg > * { min-width: 0; }
+.ft .cn { font-size: .8rem; opacity: .8; }
+.ft b { color: #fff; font: 700 1.2rem "Oswald"; text-transform: uppercase; }
+.ft a { color: #fff; }
+@media (min-width: 980px) { .ftg { grid-template-columns: 2fr 1fr 1fr; } .ft .cn { grid-column: 1 / -1; } }
+dialog.mdl { background: #fff; border-radius: 0; }
+.mdl__t { font: 700 1.8rem "Oswald"; text-transform: uppercase; margin-bottom: 14px; padding-right: 40px; }
+.mdl .btn { justify-content: center; }
+.dg { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 14px; }
+.dg img { aspect-ratio: 4 / 3; object-fit: cover; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="w hd">
+  <a class="logo" href="#"><span data-t="k1">Artem Volkov</span></a>
+  <nav class="nav"><a href="#about"><span data-t="k2">About</span></a><a href="#services"><span data-t="k3">Services</span></a><a href="#works"><span data-t="k4">Works</span></a><a href="#reviews"><span data-t="k5">Reviews</span></a><a href="#contact"><span data-t="k6">Contact</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn" type="button" data-open="#order"><span data-t="k7">Let's talk ↗</span></button></div>
+</header>
+
+<section class="w hero">
+  <div>
+    <p class="who"><span data-th="k8">Artem Volkov<br>welder, 6th grade</span></p>
+    <h1><span data-t="k9">Welding</span><br><span data-t="k10">and metal</span></h1>
+    <svg class="stroke" viewBox="0 0 420 26" aria-hidden="true"><path d="M6 18C80 6 190 4 300 10s110 8 112 6" fill="none" stroke="#E2341D" stroke-width="10" stroke-linecap="round"/></svg>
+    <p data-t="k11">Fences, gates, stairs and canopies made to measure. I measure, weld in my own workshop and install. One person from the first call to the last bolt.</p>
+    <button class="btn" type="button" data-open="#order"><span data-t="k12">Request a measurement ↗</span></button>
+  </div>
+  <div class="pic"><img src="../_img/we-helmet.webp" srcset="../_img/we-helmet-sm.webp 700w, ../_img/we-helmet.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" decoding="async"></div>
+  <span class="side"><span data-t="k13">Available for new orders</span></span>
+</section>
+
+<section class="w ab" id="about">
+  <div class="rv">
+    <p class="lbl"><span data-t="k14">About me</span></p>
+    <h2 data-t="k15">I weld things that will outlive the house</h2>
+    <p data-t="k16">Twelve years in metal: from factory floors to private houses. I work with black steel, stainless and profile pipe, I paint with powder coating and give a five-year warranty on welds.</p>
+    <span class="sig">A. Volkov</span>
+  </div>
+  <div class="rv d1">
+    <div class="big o">12+</div><span data-t="k17">years of experience</span>
+    <ul class="stat"><li><b>480</b><span data-t="k18">orders completed</span></li><li><b>5</b><span data-t="k19">years warranty on welds</span></li><li><b>3</b><span data-t="k20">days to a drawing</span></li><li><b>0</b><span data-t="k21">extra charges after the estimate</span></li></ul>
+  </div>
+  <div class="shot rv d2"><img src="../_img/we-auto.webp" srcset="../_img/we-auto-sm.webp 700w, ../_img/we-auto.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></div>
+</section>
+
+<section class="svcw" id="services"><div class="w">
+  <p class="lbl" style="padding-top:34px"><span data-t="k22">Services</span></p>
+  <ul class="svc" style="margin-top:18px">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21V7l2-3 2 3v14M10 21V7l2-3 2 3v14M16 21V7l2-3 2 3v14M3 10h18M3 16h18"/></svg><b data-t="k23">Fences</b><span data-t="k24">profile, forged, combined</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="14"/><path d="M12 6v14M3 13h18"/></svg><b data-t="k25">Gates</b><span data-t="k26">swing, sliding, with automation</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20h5v-5h5v-5h5V5h3"/></svg><b data-t="k27">Stairs</b><span data-t="k28">loft, spiral, on a stringer</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 11 12 4l10 7M5 10v10M19 10v10"/></svg><b data-t="k29">Canopies</b><span data-t="k30">for cars, porches, terraces</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m14 4 6 6-10 10H4v-6z"/><path d="m12 6 6 6"/></svg><b data-t="k31">Repairs</b><span data-t="k32">welding on site in a day</span></li>
+  </ul>
+  <div style="height:34px"></div>
+</div></section>
+
+<section class="w sk rv">
+  <div><p class="lbl"><span data-t="k33">Skills</span></p><h2 data-t="k34">What I am good at</h2></div>
+  <div class="bars">
+    <div class="bar"><b data-th="k35"><span>MIG/MAG welding</span><span>95%</span></b><i style="--v:95%"></i></div>
+    <div class="bar"><b data-th="k36"><span>TIG stainless</span><span>85%</span></b><i style="--v:85%"></i></div>
+    <div class="bar"><b data-th="k37"><span>Drawings and estimate</span><span>90%</span></b><i style="--v:90%"></i></div>
+    <div class="bar"><b data-th="k38"><span>Powder coating</span><span>80%</span></b><i style="--v:80%"></i></div>
+  </div>
+</section>
+
+<section class="w wk" id="works">
+  <div class="wkh"><p class="lbl"><span data-t="k39">Featured work</span></p>
+    <div class="chips" data-filters role="group">
+      <button type="button" data-f="all" aria-pressed="true"><span data-t="k40">All</span></button>
+      <button type="button" data-f="fence" aria-pressed="false"><span data-t="k41">Fences</span></button>
+      <button type="button" data-f="gate" aria-pressed="false"><span data-t="k42">Gates</span></button>
+      <button type="button" data-f="stairs" aria-pressed="false"><span data-t="k43">Stairs</span></button>
+      <button type="button" data-f="roof" aria-pressed="false"><span data-t="k44">Canopies</span></button>
+    </div>
+  </div>
+  <div class="grid"><button class="tile" type="button" data-cat="roof" data-open="#work"><img src="../_img/we-ladder.webp" srcset="../_img/we-ladder-sm.webp 700w, ../_img/we-ladder.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><b data-t="k45">Canopy over a porch</b><span data-t="k46">Canopies</span></button><button class="tile" type="button" data-cat="stairs" data-open="#work"><img src="../_img/we-sparks.webp" srcset="../_img/we-sparks-sm.webp 700w, ../_img/we-sparks.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><b data-t="k47">Loft staircase</b><span data-t="k48">Stairs</span></button><button class="tile" type="button" data-cat="gate" data-open="#work"><img src="../_img/we-hero.webp" srcset="../_img/we-hero-sm.webp 700w, ../_img/we-hero.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><b data-t="k49">Sliding gate</b><span data-t="k50">Gates</span></button><button class="tile" type="button" data-cat="fence" data-open="#work"><img src="../_img/we-auto.webp" srcset="../_img/we-auto-sm.webp 700w, ../_img/we-auto.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><b data-t="k51">Fence with a pattern</b><span data-t="k52">Fences</span></button><button class="tile" type="button" data-cat="fix" data-open="#work"><img src="../_img/we-helmet.webp" srcset="../_img/we-helmet-sm.webp 700w, ../_img/we-helmet.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><b data-t="k53">Pipe repair on site</b><span data-t="k54">Repairs</span></button><button class="tile" type="button" data-cat="fence" data-open="#work"><img src="../_img/we-ladder.webp" srcset="../_img/we-ladder-sm.webp 700w, ../_img/we-ladder.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><b data-t="k55">Balcony railings</b><span data-t="k56">Fences</span></button><button class="tile" type="button" data-cat="roof" data-open="#work"><img src="../_img/we-sparks.webp" srcset="../_img/we-sparks-sm.webp 700w, ../_img/we-sparks.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><b data-t="k57">Steel frame for a shed</b><span data-t="k58">Canopies</span></button><button class="tile" type="button" data-cat="gate" data-open="#work"><img src="../_img/we-hero.webp" srcset="../_img/we-hero-sm.webp 700w, ../_img/we-hero.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><b data-t="k59">Garage gate</b><span data-t="k60">Gates</span></button></div>
+</section>
+
+<section class="w trust">
+  <p class="lbl"><span data-t="k61">Trusted by</span></p>
+  <div class="logos"><span>СтройГрад</span><span>Loft Home</span><span>Дачный двор</span><span>Ferrum</span><span>Северный парк</span><span>Kuznya</span></div>
+</section>
+
+<section class="w rvs" id="reviews">
+  <blockquote><span data-t="k62">He drew the gate in an evening and installed it on Saturday. Five years and not a squeak.</span><cite><span data-t="k63">Sergey, private house</span></cite></blockquote>
+  <blockquote><span data-t="k64">The stairs became the main thing in the apartment. Guests always ask who made them.</span><cite><span data-t="k65">Alina, loft apartment</span></cite></blockquote>
+  <blockquote><span data-t="k66">A fair estimate and no surprises. We already ordered the second canopy.</span><cite><span data-t="k67">Café &quot;Dvor&quot;</span></cite></blockquote>
+</section>
+
+<section class="w cta" id="contact">
+  <div><h2><span data-t="k68">Let's weld</span><em><span data-t="k69">something solid</span></em></h2>
+    <p data-t="k70">Send a photo of the place and rough sizes, I will reply with a price range the same day.</p>
+    <p style="margin-top:20px"><button class="btn" type="button" data-open="#order"><span data-t="k71">Get in touch ↗</span></button></p></div>
+  <div class="mp"><iframe class="map-frame" src="https://maps.google.com/maps?q=%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C%2C%20%D0%A2%D0%B8%D1%85%D0%BE%D1%80%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div>
+</section>
+
+<footer class="ft">
+  <div class="w ftg">
+    <div><b><span data-t="k72">Artem Volkov</span></b><p data-t="k73">Welding and metalwork made to measure.</p></div>
+    <div><b><span data-t="k74">Contacts</span></b><p>+7 900 000-00-00<br>steel@example.com</p></div>
+    <div><b><span data-t="k75">Workshop</span></b><p data-t="k76">Kazan, Tikhoretskaya St. Mon-Sat 8:00-19:00</p></div>
+    <div class="cn"><span data-th="k77">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></div>
+  </div>
+</footer>
+
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k78">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k79">Request a measurement</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k80">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k81">Service</span> <small><span data-t="k82">optional</span></small></span><select name="service"><option value="0" data-t="k83">Fence</option><option value="1" data-t="k84">Gate</option><option value="2" data-t="k85">Stairs</option><option value="3" data-t="k86">Canopy</option><option value="4" data-t="k87">Repair</option></select></label>
+        <label><span><span data-t="k88">Comment</span> <small><span data-t="k89">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k90"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k91">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k92">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<dialog class="mdl" id="work" aria-label="Work"><div class="mdl__in"><button class="mdl__x" type="button" data-close aria-label="Close">×</button><h2 class="mdl__t" data-t="k93">From sketch to install</h2><div class="dg"><img src="../_img/we-sparks.webp" srcset="../_img/we-sparks-sm.webp 700w, ../_img/we-sparks.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><img src="../_img/we-ladder.webp" srcset="../_img/we-ladder-sm.webp 700w, ../_img/we-ladder.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></div><p data-t="k94">Measurement, drawing in 3 days, welding in the workshop, powder coating and installation in one day. In the demo the photos are from Unsplash.</p><p style="margin-top:14px"><button class="btn" type="button" data-close data-open="#order"><span data-t="k95">Order the same</span></button></p></div></dialog>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k97">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Артём Волков","k2":"Обо мне","k3":"Услуги","k4":"Работы","k5":"Отзывы","k6":"Контакты","k7":"Обсудить ↗","k8":"Артём Волков<br>сварщик 6 разряда","k9":"Сварка","k10":"и металл","k11":"Заборы, ворота, лестницы и навесы по размеру. Замеряю, варю в своей мастерской и монтирую. Один человек от первого звонка до последнего болта.","k12":"Вызвать на замер ↗","k13":"Беру новые заказы","k14":"Обо мне","k15":"Варю то, что переживёт дом","k16":"Двенадцать лет в металле: от цеха до частных домов. Работаю с чёрной сталью, нержавейкой и профтрубой, крашу порошковой краской и даю пять лет гарантии на швы.","k17":"лет опыта","k18":"выполненных заказов","k19":"лет гарантии на швы","k20":"дня до чертежа","k21":"доплат после сметы","k22":"Услуги","k23":"Заборы","k24":"профильные, кованые, комбинированные","k25":"Ворота","k26":"распашные, откатные, с автоматикой","k27":"Лестницы","k28":"лофт, винтовые, на косоуре","k29":"Навесы","k30":"для машины, крыльца, террасы","k31":"Ремонт","k32":"сварка на месте за день","k33":"Навыки","k34":"В чём я силён","k35":"<span>Полуавтомат MIG/MAG</span><span>95%</span>","k36":"<span>Аргон, нержавейка</span><span>85%</span>","k37":"<span>Чертёж и смета</span><span>90%</span>","k38":"<span>Порошковая покраска</span><span>80%</span>","k39":"Работы","k40":"Все","k41":"Ограждения","k42":"Ворота","k43":"Лестницы","k44":"Навесы","k45":"Навес над крыльцом","k46":"Навесы","k47":"Лестница в стиле лофт","k48":"Лестницы","k49":"Откатные ворота","k50":"Ворота","k51":"Забор с узором","k52":"Ограждения","k53":"Ремонт трубы на месте","k54":"Ремонт","k55":"Перила балкона","k56":"Ограждения","k57":"Каркас сарая","k58":"Навесы","k59":"Гаражные ворота","k60":"Ворота","k61":"Доверяют","k62":"Нарисовал ворота за вечер и поставил в субботу. Пять лет, ни одного скрипа.","k63":"Сергей, частный дом","k64":"Лестница стала главным в квартире. Гости всегда спрашивают, кто делал.","k65":"Алина, квартира-лофт","k66":"Честная смета и никаких сюрпризов. Уже заказали второй навес.","k67":"Кафе «Двор»","k68":"Давайте сварим","k69":"что-то надёжное","k70":"Пришлите фото места и примерные размеры, отвечу с вилкой цены в тот же день.","k71":"Связаться ↗","k72":"Артём Волков","k73":"Сварка и металлоконструкции по размеру.","k74":"Контакты","k75":"Мастерская","k76":"Казань, ул. Тихорецкая. Пн-Сб 8:00-19:00","k77":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k78":"Закрыть","k79":"Вызвать на замер","k80":"Телефон или мессенджер","k81":"Услуга","k82":"необязательно","k83":"Забор","k84":"Ворота","k85":"Лестница","k86":"Навес","k87":"Ремонт","k88":"Комментарий","k89":"необязательно","k90":"Пара слов о задаче","k91":"Отправить заявку","k92":"Спасибо! Перезвоним в течение 15 минут.","k93":"От эскиза до монтажа","k94":"Замер, чертёж за 3 дня, сварка в мастерской, порошковая покраска и монтаж за один день. В демо фото с Unsplash.","k95":"Хочу так же","k96":"Сталь и шов - сварка и металлоконструкции, Артём Волков","k97":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

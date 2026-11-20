@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k85">Tahira - social media and content</title>
+<meta name="description" content="Tahira - social media and content">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #0B1A3A; --fg: #EAF1FF; --mut: #9FB0D3; --acc: #4DA3FF; --acc-fg: #0B1A3A; --card: #11244D; --line: #1F3466; --r: 20px; --rb: 999px; --fh: "Plus Jakarta Sans", sans-serif; --fb: "Plus Jakarta Sans", sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+.logo i { width: 30px; height: 30px; border-radius: 9px; background: var(--acc); display: grid; place-items: center; color: var(--bg); font-style: normal; font-weight: 800; }
+.sh h2 { font-weight: 800; } .sh h2 em { font-style: normal; color: var(--acc); }
+.hero { display: grid; gap: 30px; align-items: center; padding-block: 30px 40px; }
+@media (min-width: 960px) { .hero { grid-template-columns: 1.1fr .9fr; } }
+.hero h1 { font: 800 clamp(40px, 6vw, 84px)/1 var(--fh); letter-spacing: -.03em; text-transform: uppercase; }
+.hero h1 em { font-style: normal; color: var(--acc); display: block; }
+.hero p { color: var(--mut); font-size: 1.08rem; max-width: 46ch; margin: 18px 0 24px; }
+.soc { display: flex; gap: 8px; margin-top: 20px; } .soc span { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; font-size: .78rem; font-weight: 700; transition: background .3s, color .3s; } .soc span:hover { background: var(--acc); color: var(--bg); }
+.ph { position: relative; justify-self: center; width: min(100%, 440px); }
+.ph img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 10px solid var(--card); }
+.ph::before { content: ""; position: absolute; inset: -8%; border-radius: 50%; border: 1.5px dashed var(--line); animation: spin 40s linear infinite; }
+.ph i { position: absolute; width: 16px; height: 16px; border-radius: 50%; background: var(--acc); top: 4%; left: 50%; animation: spin 40s linear infinite; transform-origin: 0 230px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.logos { display: flex; gap: clamp(20px, 5vw, 60px); justify-content: space-between; flex-wrap: wrap; padding-block: 26px; border-block: 1px solid var(--line); font: 800 1.2rem var(--fh); color: #5B6B8C; }
+.logos span { transition: color .3s; } .logos span:hover { color: var(--fg); }
+.ab { display: grid; gap: 30px; align-items: center; }
+@media (min-width: 900px) { .ab { grid-template-columns: 1fr 1fr; } }
+.ab img { width: 100%; border-radius: 30px; aspect-ratio: 4 / 3; object-fit: cover; }
+.nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 20px; }
+.nums div { background: var(--card); border-radius: 18px; padding: 16px; } .nums b { display: block; font: 800 2rem var(--fh); color: var(--acc); } .nums span { color: var(--mut); font-size: .86rem; }
+.cal { display: grid; gap: 18px; }
+@media (min-width: 900px) { .cal { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: stretch; } }
+.days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; align-content: start; }
+.days button { aspect-ratio: .7; border-radius: 16px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; display: grid; place-content: center; gap: 6px; font: 700 .9rem var(--fb); transition: transform .3s, background .3s; }
+.days button i { width: 10px; height: 10px; border-radius: 50%; margin: 0 auto; background: var(--dc); }
+.days button:hover { transform: translateY(-4px); }
+.days button[aria-pressed="true"] { background: var(--dc); color: var(--bg); }
+.post { background: var(--card); border-radius: 24px; padding: 24px; display: grid; gap: 12px; align-content: start; border: 1px solid var(--line); }
+.post .tp { display: inline-block; justify-self: start; padding: 4px 12px; border-radius: 999px; background: var(--dc, var(--acc)); color: var(--bg); font-weight: 800; font-size: .8rem; }
+.post b { font: 800 1.5rem var(--fh); } .post p { color: var(--mut); }
+.post .mock { height: 120px; border-radius: 16px; background: repeating-linear-gradient(135deg, #16305F 0 14px, #1A3770 14px 28px); }
+.cs { display: grid; gap: 14px; }
+@media (min-width: 900px) { .cs { grid-template-columns: repeat(3, 1fr); } }
+.c { background: var(--card); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; transition: transform .35s, border-color .35s; }
+.c:hover { transform: translateY(-6px); border-color: var(--acc); }
+.c img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.c div { padding: 18px; display: grid; gap: 6px; } .c b { font: 800 1.2rem var(--fh); } .c strong { color: var(--acc); font-size: 1.6rem; }
+.svc { display: grid; gap: 12px; }
+@media (min-width: 900px) { .svc { grid-template-columns: repeat(4, 1fr); } }
+.svc div { border-radius: 22px; padding: 22px; background: linear-gradient(160deg, #13295A, #0E1F45); border: 1px solid var(--line); min-height: 190px; display: grid; align-content: space-between; transition: transform .3s; }
+.svc div:hover { transform: translateY(-6px); }
+.svc b { font: 800 1.25rem var(--fh); } .svc span { color: var(--mut); font-size: .92rem; } .svc em { font-style: normal; color: var(--acc); font-weight: 800; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top"><i>T</i>Tahira</a>
+  <nav class="nav" data-nav><a href="#about"><span data-t="k1">About</span></a><a href="#plan"><span data-t="k2">Content plan</span></a><a href="#work"><span data-t="k3">Cases</span></a><a href="#contact"><span data-t="k4">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k5">Get an audit</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k6"><span></span></button></div>
+</header>
+<main id="top">
+<section class="w hero">
+  <div class="rv"><h1><span data-th="k7">Hey, I'm Tahira.<em>I grow brands</em></span></h1>
+    <p data-t="k8">Social media for small brands: a strategy, a content plan, reels and stories that bring buyers, not only likes. Every month a short report in numbers.</p>
+    <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="button" data-open="#order"><span data-t="k9">Free audit of my account</span></button><a class="btn btn--o" href="#plan"><span data-t="k10">See a content plan</span></a></p>
+    <div class="soc"><span>IG</span><span>TT</span><span>YT</span><span>TG</span></div></div>
+  <div class="ph rv d1"><img src="../_img/sm-me.webp" srcset="../_img/sm-me-sm.webp 700w, ../_img/sm-me.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Tahira" loading="lazy" decoding="async"><i></i></div>
+</section>
+<div class="w"><div class="logos rv"><span>candlecraft</span><span>Clay & Co</span><span>BRÜH coffee</span><span>tbilisi.run</span><span>Lume Studio</span></div></div>
+<section class="w sec" id="about"><div class="ab">
+  <div class="rv"><img src="../_img/sm-2.webp" srcset="../_img/sm-2-sm.webp 700w, ../_img/sm-2.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></div>
+  <div class="rv d1"><div class="sh rv"><span class="k" data-t="k11">About me</span><h2 data-th="k12">I am available for <em>new brands</em></h2><p data-t="k13">Six years in social media, from a coffee shop with 300 followers to a fashion brand with 120 thousand. I plan, shoot on a phone, edit and answer comments, or teach your team to do it.</p></div>
+    <div class="nums"><div><b>40+</b><span data-t="k14">brands</span></div><div><b>×3.2</b><span data-t="k15">average reach</span></div><div><b>6</b><span data-t="k16">years</span></div></div></div>
+</div></section>
+<section class="w sec" id="plan"><div class="sh rv"><span class="k" data-t="k17">Content plan</span><h2 data-th="k18">A week of a candle <em>brand</em></h2><p data-t="k19">This is how a real plan looks. Tap a day to see the post.</p></div>
+  <div class="cal rv"><div class="days" role="group"><button type="button" data-day="0" style="--dc:#4DA3FF" aria-pressed="true"><span data-t="k20">Mon</span><i></i></button><button type="button" data-day="1" style="--dc:#9B8CFF" aria-pressed="false"><span data-t="k21">Tue</span><i></i></button><button type="button" data-day="2" style="--dc:#31D0AA" aria-pressed="false"><span data-t="k22">Wed</span><i></i></button><button type="button" data-day="3" style="--dc:#FFB547" aria-pressed="false"><span data-t="k23">Thu</span><i></i></button><button type="button" data-day="4" style="--dc:#4DA3FF" aria-pressed="false"><span data-t="k24">Fri</span><i></i></button><button type="button" data-day="5" style="--dc:#FF6FA8" aria-pressed="false"><span data-t="k25">Sat</span><i></i></button><button type="button" data-day="6" style="--dc:#5B6B8C" aria-pressed="false"><span data-t="k26">Sun</span><i></i></button></div>
+  <div class="post" data-post style="--dc:#4DA3FF"><span class="tp" data-tp><span data-t="k27">Reel</span></span><b data-pt><span data-t="k28">Monday</span></b><p data-pp><span data-t="k29">Behind the scenes: how a candle is poured, 15 seconds with music.</span></p><span class="mock" aria-hidden="true"></span></div></div></section>
+<section class="w sec" id="work"><div class="sh rv"><span class="k" data-t="k30">Recent projects</span><h2 data-th="k31">Numbers, not <em>likes</em></h2></div>
+  <div class="cs"><div class="c rv"><img src="../_img/sm-3.webp" srcset="../_img/sm-3-sm.webp 700w, ../_img/sm-3.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><div><b data-t="k32">Coffee shop</b><strong>+38%</strong><span data-t="k33">orders from Instagram in 3 months</span></div></div><div class="c rv d1"><img src="../_img/sm-4.webp" srcset="../_img/sm-4-sm.webp 700w, ../_img/sm-4.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><div><b data-t="k34">Clothing brand</b><strong>120K</strong><span data-t="k35">followers, from 18K in a year</span></div></div><div class="c rv d2"><img src="../_img/sm-1.webp" srcset="../_img/sm-1-sm.webp 700w, ../_img/sm-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><div><b data-t="k36">Running club</b><strong>×4</strong><span data-t="k37">event sign-ups through stories</span></div></div></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k38">Services</span><h2 data-th="k39">What I <em>provide</em></h2></div>
+  <div class="svc"><div class="rv"><b data-t="k40">Audit</b><span data-t="k41">What works, what to drop, a plan for a month.</span><em>$0</em></div><div class="rv d1"><b data-t="k42">Strategy</b><span data-t="k43">Audience, rubrics, tone of voice and goals.</span><em>$250</em></div><div class="rv d2"><b data-t="k44">Full care</b><span data-t="k45">Plan, content, posting and comments.</span><em>$600 / mo</em></div><div class="rv d3"><b data-t="k46">Training</b><span data-t="k47">I teach your team to shoot and post.</span><em>$180</em></div></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k48">Reviews</span><h2 data-th="k49">Clients <em>say</em></h2></div>
+  <div class="rev"><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k50">Tahira turned our feed into a shop window. Orders come from stories now.</span></blockquote><figcaption><span data-t="k51">candlecraft</span></figcaption></figure><figure class="rv d1"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k52">Clear monthly reports, no fog about &quot;reach&quot;.</span></blockquote><figcaption><span data-t="k53">BRÜH coffee</span></figcaption></figure><figure class="rv d2"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k54">She taught our team to shoot reels in a week.</span></blockquote><figcaption><span data-t="k55">Lume Studio</span></figcaption></figure></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k56">Questions</span><h2 data-th="k57">Before we <em>start</em></h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k58">Which networks do you work with?</span></summary><p data-t="k59">Instagram, TikTok, Telegram and YouTube Shorts. I choose two where your buyers are.</p></details><details class="rv"><summary><span data-t="k60">Do I need a photographer?</span></summary><p data-t="k61">No, most content is shot on a phone. For a big launch I invite a photographer.</p></details><details class="rv"><summary><span data-t="k62">When will I see results?</span></summary><p data-t="k63">First numbers in a month, steady growth in three.</p></details></div></section>
+<section class="w sec" id="contact"><div class="sh rv"><span class="k" data-t="k64">Contacts</span><h2 data-th="k65">Let's <em>talk</em></h2></div>
+  <div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k66">Address</span></dt><dd><span data-t="k67">Cowork Hub, 12 Freedom Square, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k68">Phone</span></dt><dd>+995 555 90 80 70</dd></div>
+  
+  <div><dt>Email</dt><dd>hi@tahira.example</dd></div>
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k69">Get a free audit</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Freedom%20Square%2C%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></section>
+</main>
+<footer class="w ft"><span>© 2026 Tahira</span><span><span data-th="k70">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k71">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k72">Free account audit</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k73">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k74">Service</span> <small><span data-t="k75">optional</span></small></span><select name="service"><option value="0" data-t="k76">Audit</option><option value="1" data-t="k77">Strategy</option><option value="2" data-t="k78">Full care</option><option value="3" data-t="k79">Training</option></select></label>
+        <label><span><span data-t="k80">Comment</span> <small><span data-t="k81">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k82"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k83">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k84">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<script>(function(){var D=[["Mon","Пн","Reel","Рилс","Behind the scenes: how a candle is poured, 15 seconds with music.","За кадром: как заливают свечу, 15 секунд под музыку.","#4DA3FF"],["Tue","Вт","Carousel","Карусель","5 ways to style a shelf, the last slide links to the shop.","5 способов украсить полку, последний слайд ведёт в магазин.","#9B8CFF"],["Wed","Ср","Stories","Сторис","A poll: which scent next? Results go into Friday post.","Опрос: какой аромат следующим? Итоги в пятничном посте.","#31D0AA"],["Thu","Чт","Expert post","Экспертный пост","Why soy wax burns longer: short, with a photo of the process.","Почему соевый воск горит дольше: коротко, с фото процесса.","#FFB547"],["Fri","Пт","Reel","Рилс","Poll results and the new scent in 3 shots.","Итоги опроса и новый аромат в трёх кадрах.","#4DA3FF"],["Sat","Сб","UGC repost","Репост клиента","A customer photo with a thank-you and a code for 10%.","Фото покупательницы с благодарностью и промокодом на 10%.","#FF6FA8"],["Sun","Вс","Rest","Отдых","No post: the audience rests too, stories only if there is news.","Без поста: аудитория тоже отдыхает, сторис только если есть новость.","#5B6B8C"]],N=[['Monday','Понедельник'],['Tuesday','Вторник'],['Wednesday','Среда'],['Thursday','Четверг'],['Friday','Пятница'],['Saturday','Суббота'],['Sunday','Воскресенье']],cur=0,p=document.querySelector('[data-post]');
+function show(i){cur=i;var d=D[i],ru=window.TPL&&TPL.lang()==='ru';p.style.setProperty('--dc',d[6]);p.querySelector('[data-tp]').textContent=ru?d[3]:d[2];p.querySelector('[data-pt]').textContent=ru?N[i][1]:N[i][0];p.querySelector('[data-pp]').textContent=ru?d[5]:d[4];document.querySelectorAll('[data-day]').forEach(function(b){b.setAttribute('aria-pressed',String(+b.getAttribute('data-day')===i));});}
+document.querySelectorAll('[data-day]').forEach(function(b){b.addEventListener('click',function(){show(+b.getAttribute('data-day'));});});document.addEventListener('langchange',function(){show(cur);});})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k86">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Обо мне","k2":"Контент-план","k3":"Кейсы","k4":"Контакты","k5":"Получить аудит","k6":"Меню","k7":"Привет, я Тахира.<em>Я развиваю бренды</em>","k8":"Соцсети для небольших брендов: стратегия, контент-план, рилсы и сторис, которые приводят покупателей, а не только лайки. Каждый месяц короткий отчёт в цифрах.","k9":"Бесплатный аудит аккаунта","k10":"Посмотреть контент-план","k11":"Обо мне","k12":"Беру <em>новые бренды</em>","k13":"Шесть лет в соцсетях: от кофейни с 300 подписчиками до бренда одежды со 120 тысячами. Планирую, снимаю на телефон, монтирую и отвечаю на комментарии или учу этому вашу команду.","k14":"брендов","k15":"средний охват","k16":"лет","k17":"Контент-план","k18":"Неделя бренда <em>свечей</em>","k19":"Так выглядит настоящий план. Нажмите на день, чтобы увидеть пост.","k20":"Пн","k21":"Вт","k22":"Ср","k23":"Чт","k24":"Пт","k25":"Сб","k26":"Вс","k27":"Рилс","k28":"Понедельник","k29":"За кадром: как заливают свечу, 15 секунд под музыку.","k30":"Свежие проекты","k31":"Цифры, а не <em>лайки</em>","k32":"Кофейня","k33":"заказов из Instagram за 3 месяца","k34":"Бренд одежды","k35":"подписчиков, с 18 тысяч за год","k36":"Беговой клуб","k37":"записей на забеги через сторис","k38":"Услуги","k39":"Что я <em>делаю</em>","k40":"Аудит","k41":"Что работает, что убрать, план на месяц.","k42":"Стратегия","k43":"Аудитория, рубрики, тон и цели.","k44":"Ведение","k45":"План, контент, публикации и комментарии.","k46":"Обучение","k47":"Учу вашу команду снимать и выкладывать.","k48":"Отзывы","k49":"Клиенты <em>говорят</em>","k50":"Тахира превратила ленту в витрину. Заказы теперь приходят из сторис.","k51":"candlecraft","k52":"Понятные отчёты каждый месяц, без тумана про «охваты».","k53":"BRÜH coffee","k54":"Научила нашу команду снимать рилсы за неделю.","k55":"Lume Studio","k56":"Вопросы","k57":"Перед <em>стартом</em>","k58":"С какими соцсетями работаете?","k59":"Instagram, TikTok, Telegram и YouTube Shorts. Выбираю две, где ваши покупатели.","k60":"Нужен ли фотограф?","k61":"Нет, большую часть снимаю на телефон. Для крупного запуска приглашаю фотографа.","k62":"Когда будет результат?","k63":"Первые цифры через месяц, устойчивый рост через три.","k64":"Контакты","k65":"Давайте <em>обсудим</em>","k66":"Адрес","k67":"Коворкинг Hub, пл. Свободы, 12, Тбилиси","k68":"Телефон","k69":"Бесплатный аудит","k70":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k71":"Закрыть","k72":"Бесплатный аудит аккаунта","k73":"Телефон или мессенджер","k74":"Услуга","k75":"необязательно","k76":"Аудит","k77":"Стратегия","k78":"Ведение","k79":"Обучение","k80":"Комментарий","k81":"необязательно","k82":"Пара слов о задаче","k83":"Отправить заявку","k84":"Спасибо! Перезвоним в течение 15 минут.","k85":"Тахира - SMM и контент","k86":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

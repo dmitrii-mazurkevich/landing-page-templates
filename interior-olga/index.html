@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k103">Olga Morozova - interior design</title>
+<meta name="description" content="Olga Morozova - interior design">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #F2EBDD; --fg: #2B211B; --mut: #6E6158; --acc: #C8643B; --acc-fg: #fff; --card: #F8F3EA; --line: #DCCFBB; --r: 20px; --rb: 999px; --fh: "DM Serif Display", serif; --fb: Inter, sans-serif; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--fb); }
+.w { max-width: 1200px; margin: 0 auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+h1, h2, h3, .fh { font-family: var(--fh); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 76px; position: relative; z-index: 20; }
+.logo { font: 700 1.2rem var(--fh); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.nav { display: none; gap: 26px; margin-left: auto; font-size: .92rem; }
+.nav a { text-decoration: none; color: var(--mut); transition: color .2s; position: relative; }
+.nav a:hover { color: var(--fg); }
+.nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--acc); transition: right .3s; }
+.nav a:hover::after { right: 0; }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 10px; font: 700 .72rem var(--fb); cursor: pointer; color: var(--mut); }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.burger { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.burger span { width: 16px; height: 2px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+@media (max-width: 959px) { .nav.is-open { display: grid; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 14px clamp(16px, 3.4vw, 40px) 20px; gap: 12px; border-bottom: 1px solid var(--line); } .tools .btn--s { display: none; } }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } .burger { display: none; } }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--rb, var(--r)); background: var(--acc); color: var(--acc-fg); font: 700 .98rem var(--fb); cursor: pointer; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px var(--acc); }
+.btn--o { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.btn--o:hover { background: var(--fg); color: var(--bg); box-shadow: none; }
+.btn--s { min-height: 42px; padding: 0 18px; font-size: .88rem; }
+.sec { padding-block: clamp(60px, 9vw, 110px); }
+.sh { display: grid; gap: 12px; margin-bottom: 34px; max-width: 760px; }
+.sh .k { font: 700 .76rem var(--fb); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sh h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -.02em; }
+.sh p { color: var(--mut); font-size: 1.05rem; }
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px; background: var(--card); transition: border-color .3s; }
+.faq details[open] { border-color: var(--acc); }
+.faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--acc); font-size: 1.3rem; line-height: 1; transition: transform .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { color: var(--mut); margin-top: 8px; }
+.rev { display: grid; gap: 14px; }
+@media (min-width: 860px) { .rev { grid-template-columns: repeat(3, 1fr); } }
+.rev figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: grid; gap: 14px; align-content: space-between; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rev figure:hover { transform: translateY(-6px) rotate(-.5deg); }
+.rev blockquote { margin: 0; font-size: 1.02rem; }
+.rev figcaption { color: var(--mut); font-size: .9rem; }
+.rev .st { color: var(--acc); letter-spacing: 2px; }
+.ct { display: grid; gap: 20px; }
+@media (min-width: 900px) { .ct { grid-template-columns: .9fr 1.1fr; } }
+.ct__i { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; display: grid; gap: 14px; align-content: start; }
+.ct__i dl { display: grid; gap: 12px; margin: 0; }
+.ct__i dt { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+.ct__i dd { margin: 2px 0 0; font-weight: 600; }
+.ct__m { border-radius: var(--r); overflow: hidden; min-height: 340px; border: 1px solid var(--line); }
+.ft { border-top: 1px solid var(--line); padding-block: 26px 80px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; color: var(--mut); font-size: .86rem; }
+.ft a { color: inherit; }
+dialog.mdl { background: var(--card); color: var(--fg); }
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; }
+dialog.lb::backdrop { background: rgba(0,0,0,.82); }
+dialog.lb img { max-height: 86vh; width: auto; border-radius: 12px; }
+dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
+[data-zoom] { cursor: zoom-in; }
+.fm label small { font-weight: 400; color: var(--mut); }
+
+.hero { display: grid; gap: 30px; padding-block: 20px 40px; align-items: end; }
+@media (min-width: 960px) { .hero { grid-template-columns: 1fr 1fr; } }
+.hero .big { font: 400 clamp(64px, 13vw, 190px)/.85 var(--fh); letter-spacing: -.03em; grid-column: 1 / -1; }
+.hero .big em { color: var(--acc); }
+.hero .hi { font-size: 1.05rem; color: var(--mut); }
+.hero .name { font: 400 clamp(34px, 4vw, 56px)/1 var(--fh); margin: 10px 0 14px; }
+.hero .acts { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+.por { position: relative; width: min(100%, 440px); aspect-ratio: 1; justify-self: center; }
+.por::before { content: ""; position: absolute; inset: 6%; border-radius: 50%; background: var(--acc); animation: pulse 6s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.04); } }
+.por img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(0 0 0 0 round 0 0 220px 220px); -webkit-mask: radial-gradient(circle at 50% 56%, #000 44%, transparent 44.3%), linear-gradient(#000 0 0) top / 100% 56% no-repeat; mask: radial-gradient(circle at 50% 56%, #000 44%, transparent 44.3%), linear-gradient(#000 0 0) top / 100% 56% no-repeat; }
+.sign { font: italic 400 1.6rem var(--fh); color: var(--acc); }
+.proj { display: grid; gap: 16px; }
+@media (min-width: 760px) { .proj { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .proj { grid-template-columns: repeat(4, 1fr); } }
+.pj { border: 0; padding: 0; background: none; text-align: left; color: inherit; font: inherit; }
+.pj .im { display: block; aspect-ratio: 3 / 4; border-radius: 18px; overflow: hidden; }
+.pj img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s cubic-bezier(.2,.7,.2,1); }
+.pj:hover img { transform: scale(1.07); }
+.pj b { display: block; font: 400 1.4rem var(--fh); margin-top: 12px; } .pj small { color: var(--mut); }
+.wall { display: grid; gap: 26px; align-items: center; }
+@media (min-width: 900px) { .wall { grid-template-columns: 1.3fr 1fr; } }
+.room { position: relative; border-radius: 26px; overflow: hidden; aspect-ratio: 4 / 3; }
+.room img { width: 100%; height: 100%; object-fit: cover; }
+.room i { position: absolute; inset: 0 0 38% 0; background: var(--wall, #E9DFD0); mix-blend-mode: multiply; transition: background .6s; }
+.sw { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0; }
+.sw button { width: 54px; height: 54px; border-radius: 50%; border: 3px solid var(--bg); box-shadow: 0 0 0 1.5px var(--line); cursor: pointer; transition: transform .3s; }
+.sw button[aria-pressed="true"] { box-shadow: 0 0 0 2.5px var(--fg); transform: scale(1.1); }
+.skills { display: grid; gap: 30px; }
+@media (min-width: 900px) { .skills { grid-template-columns: 1fr 1fr; } }
+.bar { margin-bottom: 14px; } .bar span { display: flex; justify-content: space-between; font-weight: 600; font-size: .92rem; }
+.bar i { display: block; height: 6px; border-radius: 6px; background: var(--line); margin-top: 6px; overflow: hidden; }
+.bar i::after { content: ""; display: block; height: 100%; width: 0; background: var(--acc); border-radius: 6px; transition: width 1.4s cubic-bezier(.2,.7,.2,1); }
+.rv.in .bar i::after, .bar.rv.in i::after { width: var(--v); }
+.svc { display: grid; gap: 10px; }
+.svc li { display: flex; gap: 14px; align-items: center; padding: 14px 18px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); transition: background .3s, color .3s, transform .3s; }
+.svc li:hover { background: var(--acc); color: #fff; transform: translateX(6px); }
+.svc li b { font-weight: 600; } .svc li span { margin-left: auto; font-size: .86rem; opacity: .8; }
+.steps { display: grid; gap: 14px; counter-reset: s; }
+@media (min-width: 900px) { .steps { grid-template-columns: repeat(4, 1fr); } }
+.steps li { border-top: 2px solid var(--fg); padding-top: 14px; }
+.steps b { display: block; font: 400 1.5rem var(--fh); margin-bottom: 6px; }
+.steps li::before { counter-increment: s; content: "0" counter(s); color: var(--acc); font-weight: 700; font-size: .8rem; }
+.cta2 { background: #2B211B; color: #F2EBDD; border-radius: 34px; padding: clamp(28px, 5vw, 60px); display: grid; gap: 20px; }
+.cta2 h2 { font: 400 clamp(36px, 5.4vw, 76px)/1 var(--fh); } .cta2 h2 em { color: #E89A73; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<header class="hd w"><a class="logo" href="#top"><span data-t="k1">Olga Morozova</span><span class="sign">·</span></a>
+  <nav class="nav" data-nav><a href="#work"><span data-t="k2">Projects</span></a><a href="#walls"><span data-t="k3">Try a colour</span></a><a href="#skills"><span data-t="k4">Services</span></a><a href="#contact"><span data-t="k5">Contacts</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn btn--s" type="button" data-open="#order"><span data-t="k6">Book a call</span></button><button class="burger" type="button" data-burger aria-expanded="false" aria-label="Menu" data-ta="aria-label:k7"><span></span></button></div>
+</header>
+<main id="top">
+<section class="w hero">
+  <h1 class="big rv"><span data-th="k8">Inter<em>iors</em></span></h1>
+  <div class="rv d1"><p class="hi" data-t="k9">Hello, I am</p><p class="name" data-t="k10">Olga Morozova</p>
+    <p data-t="k11">An interior designer for flats and small houses. I plan the layout, pick materials and furniture and stay with you until the last shelf is up, so the room looks like the picture.</p>
+    <div class="acts"><button class="btn" type="button" data-open="#order"><span data-t="k12">Discuss my flat</span></button><a class="btn btn--o" href="#work"><span data-t="k13">See projects</span></a></div></div>
+  <div class="por rv d2"><img src="../_img/in-me.webp" srcset="../_img/in-me-sm.webp 700w, ../_img/in-me.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Olga Morozova" loading="lazy" decoding="async"></div>
+</section>
+<section class="w sec" id="work"><div class="sh rv"><span class="k" data-t="k14">Selected projects</span><h2 data-th="k15">Rooms people <em>live</em> in</h2><p data-t="k16">Four of forty finished projects. Click a photo to see it large.</p></div>
+  <div class="proj"><button class="pj rv" type="button" data-zoom="in-1"><span class="im"><img src="../_img/in-1.webp" srcset="../_img/in-1-sm.webp 700w, ../_img/in-1.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><b data-t="k17">Studio in soft clay</b><small data-cap><span data-t="k18">42 m² · Scandi</span></small></button><button class="pj rv d1" type="button" data-zoom="in-4"><span class="im"><img src="../_img/in-4.webp" srcset="../_img/in-4-sm.webp 700w, ../_img/in-4.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><b data-t="k19">Bedroom with a view</b><small data-cap><span data-t="k20">18 m² · modern</span></small></button><button class="pj rv d2" type="button" data-zoom="in-2"><span class="im"><img src="../_img/in-2.webp" srcset="../_img/in-2-sm.webp 700w, ../_img/in-2.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><b data-t="k21">Family living room</b><small data-cap><span data-t="k22">36 m² · japandi</span></small></button><button class="pj rv d3" type="button" data-zoom="in-5"><span class="im"><img src="../_img/in-5.webp" srcset="../_img/in-5-sm.webp 700w, ../_img/in-5.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><b data-t="k23">Fireplace and books</b><small data-cap><span data-t="k24">24 m² · classic</span></small></button></div></section>
+<section class="w sec" id="walls"><div class="wall">
+  <div class="room rv"><img src="../_img/in-7.webp" srcset="../_img/in-7-sm.webp 700w, ../_img/in-7.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="Living room" loading="lazy" decoding="async"><i></i></div>
+  <div class="rv d1"><div class="sh rv"><span class="k" data-t="k25">Try it</span><h2 data-th="k26">What colour should the walls be?</h2><p data-t="k27">Tap a swatch: the walls of this room change colour. In a real project I make such samples for every room before the paint is bought.</p></div>
+    <div class="sw" role="group"><button type="button" style="background:#E9DFD0" data-wall="#E9DFD0" aria-pressed="true" aria-label="Oat" data-ta="aria-label:k28"></button><button type="button" style="background:#C8643B" data-wall="#C8643B" aria-pressed="false" aria-label="Terracotta" data-ta="aria-label:k29"></button><button type="button" style="background:#8A9A7B" data-wall="#8A9A7B" aria-pressed="false" aria-label="Sage" data-ta="aria-label:k30"></button><button type="button" style="background:#6F7F95" data-wall="#6F7F95" aria-pressed="false" aria-label="Steel blue" data-ta="aria-label:k31"></button><button type="button" style="background:#2E2A27" data-wall="#2E2A27" aria-pressed="false" aria-label="Graphite" data-ta="aria-label:k32"></button></div>
+    <p style="color:var(--mut)" data-wname><span data-t="k33">Oat: warm and calm, good for a small north room</span></p></div>
+</div></section>
+<section class="w sec" id="skills"><div class="skills">
+  <div><div class="sh rv"><span class="k" data-t="k34">Skills</span><h2 data-th="k35">Skills and <em>expertise</em></h2></div>
+    <div class="bar rv" style="--v:95%"><span><span data-t="k36">Space planning</span><em>95%</em></span><i></i></div><div class="bar rv" style="--v:88%"><span><span data-t="k37">3D visualisation</span><em>88%</em></span><i></i></div><div class="bar rv" style="--v:84%"><span><span data-t="k38">Lighting design</span><em>84%</em></span><i></i></div><div class="bar rv" style="--v:92%"><span><span data-t="k39">Furniture and decor</span><em>92%</em></span><i></i></div><div class="bar rv" style="--v:80%"><span><span data-t="k40">Site supervision</span><em>80%</em></span><i></i></div></div>
+  <div><div class="sh rv"><span class="k" data-t="k41">Services</span><h2 data-th="k42">What I can do for you</h2></div>
+    <ul class="svc"><li class="rv"><b><span data-t="k43">Consultation</span></b><span><span data-t="k44">from $60</span></span></li><li class="rv d1"><b><span data-t="k45">Planning solution</span></b><span><span data-t="k46">from $8 / m²</span></span></li><li class="rv d2"><b><span data-t="k47">Full design project</span></b><span><span data-t="k48">from $25 / m²</span></span></li><li class="rv d3"><b><span data-t="k49">Furniture selection</span></b><span><span data-t="k50">from $300</span></span></li><li class="rv d3"><b><span data-t="k51">Site supervision</span></b><span><span data-t="k52">by month</span></span></li></ul></div>
+</div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k53">Process</span><h2 data-th="k54">From the first visit to the keys</h2></div>
+  <ol class="steps"><li class="rv"><b data-t="k55">Visit</b><span data-t="k56">I measure the flat and ask how you live.</span></li><li class="rv d1"><b data-t="k57">Plan</b><span data-t="k58">Two or three layouts to choose from.</span></li><li class="rv d2"><b data-t="k59">Design</b><span data-t="k60">Moodboard, 3D views and a list of everything to buy.</span></li><li class="rv d3"><b data-t="k61">Build</b><span data-t="k62">I visit the site and check the builders.</span></li></ol></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k63">Reviews</span><h2 data-th="k64">What clients say</h2></div>
+  <div class="rev"><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k65">We were afraid of the dark green. Now it is the room everyone wants to sit in.</span></blockquote><figcaption><span data-t="k66">Irina and Max, 3-room flat</span></figcaption></figure><figure class="rv d1"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k67">Olga found a place for a wardrobe I thought did not exist.</span></blockquote><figcaption><span data-t="k68">Anna, studio</span></figcaption></figure><figure class="rv d2"><span class="st" aria-hidden="true">★★★★★</span><blockquote><span data-t="k69">The budget was kept to the last rouble, the builders were checked every week.</span></blockquote><figcaption><span data-t="k70">Sergey, house</span></figcaption></figure></div></section>
+<section class="w sec"><div class="sh rv"><span class="k" data-t="k71">Questions</span><h2 data-th="k72">Before we start</h2></div>
+  <div class="faq"><details class="rv" open><summary><span data-t="k73">How long does a design project take?</span></summary><p data-t="k74">Four to eight weeks for a flat, depending on the size and how quickly we agree on decisions.</p></details><details class="rv"><summary><span data-t="k75">Can you work remotely?</span></summary><p data-t="k76">Yes. You send measurements and photos, we talk on video, the builders get detailed drawings.</p></details><details class="rv"><summary><span data-t="k77">Do you buy the furniture?</span></summary><p data-t="k78">I make the list with links and discounts from shops, you buy or I order for you.</p></details></div></section>
+<section class="w sec" id="contact">
+  <div class="cta2 rv"><h2><span data-th="k79">Let's create something <em>great</em></span></h2><p data-t="k80">Tell me about your flat in two lines. The first consultation is free.</p><p><button class="btn" type="button" data-open="#order"><span data-t="k81">Leave a request</span></button></p></div>
+  <div style="margin-top:20px"><div class="ct"><div class="ct__i rv"><dl>
+  <div><dt><span data-t="k82">Address</span></dt><dd><span data-t="k83">14 Studio Lane, Tbilisi</span></dd></div>
+  <div><dt><span data-t="k84">Phone</span></dt><dd>+995 555 01 02 03</dd></div>
+  <div><dt><span data-t="k85">Hours</span></dt><dd><span data-t="k86">Mon-Fri, 10:00-19:00</span></dd></div>
+  
+</dl><button class="btn" type="button" data-open="#order"><span data-t="k87">Book a visit</span></button></div>
+<div class="ct__m rv d1"><iframe class="map-frame" src="https://maps.google.com/maps?q=Vake%2C%20Tbilisi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div></div></div>
+</section>
+</main>
+<footer class="w ft"><span>© 2026 Olga Morozova Interiors</span><span><span data-th="k88">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></span></footer>
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k89">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k90">Tell me about your home</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k91">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k92">Service</span> <small><span data-t="k93">optional</span></small></span><select name="service"><option value="0" data-t="k94">Consultation</option><option value="1" data-t="k95">Planning solution</option><option value="2" data-t="k96">Full design project</option><option value="3" data-t="k97">Furniture selection</option></select></label>
+        <label><span><span data-t="k98">Comment</span> <small><span data-t="k99">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k100"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k101">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k102">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<dialog class="lb" id="lb"><img src="" alt=""><p data-lbc></p></dialog>
+<script>(function(){var d=document.getElementById('lb');document.addEventListener('click',function(e){var z=e.target.closest('[data-zoom]');if(z){d.querySelector('img').src='../_img/'+z.getAttribute('data-zoom')+'.webp';var c=z.querySelector('[data-cap]');d.querySelector('[data-lbc]').textContent=c?c.textContent:'';d.showModal();return;}if(e.target===d||e.target.closest('#lb img'))d.close();});})();</script>
+<script>(function(){var room=document.querySelector('.room i'),nm=document.querySelector('[data-wname]');var T={'#E9DFD0':['Oat: warm and calm, good for a small north room','Овёс: тёплый и спокойный, хорош для маленькой северной комнаты'],'#C8643B':['Terracotta: cosy and bold, one wall is enough','Терракота: уютно и смело, хватит одной стены'],'#8A9A7B':['Sage: fresh and soft, works with wood and linen','Шалфей: свежо и мягко, дружит с деревом и льном'],'#6F7F95':['Steel blue: calm for a bedroom or a study','Стальной: спокойно для спальни или кабинета'],'#2E2A27':['Graphite: deep and dramatic, needs good light','Графит: глубоко и драматично, нужен хороший свет']};
+document.querySelectorAll('[data-wall]').forEach(function(b){b.addEventListener('click',function(){var c=b.getAttribute('data-wall');room.style.setProperty('--wall',c);document.querySelectorAll('[data-wall]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});nm.textContent=T[c][window.TPL&&TPL.lang()==='ru'?1:0];});});})();</script>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k104">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Ольга Морозова","k2":"Проекты","k3":"Примерить цвет","k4":"Услуги","k5":"Контакты","k6":"Записаться","k7":"Меню","k8":"Интерь<em>еры</em>","k9":"Здравствуйте, я","k10":"Ольга Морозова","k11":"Дизайнер интерьеров квартир и небольших домов. Продумываю планировку, подбираю материалы и мебель и остаюсь с вами до последней полки, чтобы комната выглядела как на картинке.","k12":"Обсудить мою квартиру","k13":"Смотреть проекты","k14":"Избранные проекты","k15":"Комнаты, в которых <em>живут</em>","k16":"Четыре из сорока готовых проектов. Нажмите на фото, чтобы открыть крупно.","k17":"Студия в мягкой глине","k18":"42 м² · сканди","k19":"Спальня с видом","k20":"18 м² · модерн","k21":"Гостиная для семьи","k22":"36 м² · джапанди","k23":"Камин и книги","k24":"24 м² · классика","k25":"Попробуйте","k26":"Какого цвета будут стены?","k27":"Нажмите на образец: стены в этой комнате поменяют цвет. В настоящем проекте я делаю такие примерки для каждой комнаты до покупки краски.","k28":"Овёс","k29":"Терракота","k30":"Шалфей","k31":"Стальной","k32":"Графит","k33":"Овёс: тёплый и спокойный, хорош для маленькой северной комнаты","k34":"Навыки","k35":"Навыки и <em>опыт</em>","k36":"Планировка","k37":"3D-визуализация","k38":"Свет","k39":"Мебель и декор","k40":"Авторский надзор","k41":"Услуги","k42":"Что могу для вас сделать","k43":"Консультация","k44":"от $60","k45":"Планировочное решение","k46":"от $8 / м²","k47":"Полный дизайн-проект","k48":"от $25 / м²","k49":"Подбор мебели","k50":"от $300","k51":"Авторский надзор","k52":"помесячно","k53":"Как работаю","k54":"От первого визита до ключей","k55":"Визит","k56":"Обмеряю квартиру и спрашиваю, как вы живёте.","k57":"Планировка","k58":"Два-три варианта планировки на выбор.","k59":"Дизайн","k60":"Мудборд, 3D-виды и список всего, что купить.","k61":"Ремонт","k62":"Езжу на объект и проверяю строителей.","k63":"Отзывы","k64":"Что говорят клиенты","k65":"Мы боялись тёмно-зелёного. Теперь это комната, где все хотят сидеть.","k66":"Ирина и Максим, трёхкомнатная квартира","k67":"Ольга нашла место для гардероба, которого, как мне казалось, не было.","k68":"Анна, студия","k69":"Бюджет сохранили до последнего рубля, строителей проверяли каждую неделю.","k70":"Сергей, дом","k71":"Вопросы","k72":"Перед стартом","k73":"Сколько делается дизайн-проект?","k74":"Четыре-восемь недель для квартиры, зависит от площади и того, как быстро мы принимаем решения.","k75":"Можно работать удалённо?","k76":"Да. Вы присылаете обмеры и фото, мы общаемся по видео, строители получают подробные чертежи.","k77":"Вы покупаете мебель?","k78":"Я составляю список со ссылками и скидками магазинов, покупаете вы или я заказываю за вас.","k79":"Давайте создадим что-то <em>прекрасное</em>","k80":"Расскажите о квартире в двух строках. Первая консультация бесплатно.","k81":"Оставить заявку","k82":"Адрес","k83":"ул. Студийная, 14, Тбилиси","k84":"Телефон","k85":"Часы работы","k86":"Пн-Пт, 10:00-19:00","k87":"Записаться на визит","k88":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k89":"Закрыть","k90":"Расскажите о вашем доме","k91":"Телефон или мессенджер","k92":"Услуга","k93":"необязательно","k94":"Консультация","k95":"Планировочное решение","k96":"Полный дизайн-проект","k97":"Подбор мебели","k98":"Комментарий","k99":"необязательно","k100":"Пара слов о задаче","k101":"Отправить заявку","k102":"Спасибо! Перезвоним в течение 15 минут.","k103":"Ольга Морозова - дизайн интерьеров","k104":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>

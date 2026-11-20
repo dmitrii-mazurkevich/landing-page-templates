@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-t="k80">Vera Orlova - handmade jewellery</title>
+<meta name="description" content="Vera Orlova - handmade jewellery">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+:root { --bg: #2B0A11; --card: #4A1320; --card2: #5E1A2A; --cream: #F3E4D4; --gold: #D9B27C; --muted: #C9A9A0; }
+body { background: var(--bg); color: var(--cream); font: 400 16px/1.65 "Manrope", sans-serif; }
+.w { max-width: 1180px; margin: 0 auto; padding-inline: clamp(14px, 3vw, 36px); }
+.pr { font-family: "Prata", serif; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: var(--gold); color: var(--bg); border: 0; font-weight: 700; text-decoration: none; cursor: pointer; transition: transform .2s, background .2s; }
+.btn:hover { transform: translateY(-2px); background: var(--cream); }
+.btn--line { background: transparent; color: var(--cream); box-shadow: inset 0 0 0 1.5px var(--cream); }
+.btn--line:hover { background: var(--cream); color: var(--bg); }
+.hd { display: flex; align-items: center; gap: 18px; min-height: 72px; }
+.logo { font: 400 1.3rem "Prata"; text-decoration: none; }
+.nav { display: none; gap: 24px; margin-left: auto; font-size: .84rem; }
+.nav a { text-decoration: none; color: var(--muted); } .nav a:hover { color: var(--cream); }
+.tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lang { display: inline-flex; border: 1px solid var(--muted); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; color: var(--cream); padding: 6px 11px; font-weight: 700; font-size: .74rem; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--gold); color: var(--bg); }
+@media (min-width: 960px) { .nav { display: flex; } .tools { margin-left: 26px; } }
+/* hero slide */
+.slide { background: linear-gradient(160deg, var(--card2), var(--card) 60%); border-radius: 22px; position: relative; overflow: hidden; }
+.hero { min-height: min(86vh, 720px); display: grid; align-items: end; padding: 26px; }
+.hero .bigw { position: absolute; left: 50%; top: 4%; transform: translateX(-50%); font: 400 clamp(70px, 17vw, 240px)/1 "Prata"; color: rgba(243,228,212,.12); white-space: nowrap; pointer-events: none; }
+.hero .photo { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: min(62%, 520px); aspect-ratio: 4 / 5; }
+.hero .photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 300px 300px 0 0; }
+.hero .left, .hero .right { position: relative; z-index: 2; }
+.hero .left { font: 700 clamp(18px, 2.2vw, 28px)/1.1 "Manrope"; text-transform: uppercase; letter-spacing: .02em; }
+.hero .right { font: 400 clamp(40px, 6vw, 86px)/.9 "Prata"; text-align: right; color: var(--gold); }
+.hero .meta { position: relative; z-index: 2; display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; border-top: 1px solid rgba(243,228,212,.25); padding-top: 14px; margin-top: 18px; font-size: .82rem; color: var(--muted); }
+.hero .grid { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 10px; min-height: min(60vh, 520px); }
+.hero .cta { position: relative; z-index: 2; display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+/* slides grid */
+.grid2 { display: grid; gap: 16px; margin-top: 16px; }
+@media (min-width: 900px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+.sl { padding: 26px; }
+.sl h2 { font: 400 clamp(28px, 3vw, 40px)/1.05 "Prata"; margin-bottom: 16px; }
+.who { display: grid; grid-template-columns: 140px 1fr; gap: 20px; align-items: start; }
+.who img { border-radius: 16px; aspect-ratio: 3 / 4; object-fit: cover; }
+.who ul { display: grid; gap: 4px; margin-top: 10px; }
+.who li::before { content: "◆ "; color: var(--gold); font-size: .7em; }
+.st { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.st li { background: rgba(0,0,0,.18); border-radius: 14px; padding: 12px 14px; transition: background .25s, transform .25s; }
+.st li:hover { background: var(--gold); color: var(--bg); transform: translateY(-3px); }
+.st i { display: inline-block; font-style: normal; font-weight: 700; font-size: .72rem; background: var(--cream); color: var(--bg); border-radius: 6px; padding: 1px 7px; margin-right: 6px; }
+.st b { font-weight: 700; text-transform: uppercase; font-size: .82rem; letter-spacing: .04em; }
+.st span { display: block; font-size: .82rem; opacity: .85; margin-top: 4px; }
+/* collections */
+.col h2 { font: 400 clamp(28px, 3vw, 40px)/1.05 "Prata"; }
+.colh { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chips button { background: rgba(0,0,0,.2); border: 1px solid rgba(243,228,212,.25); color: var(--cream); border-radius: 10px; padding: 8px 14px; cursor: pointer; font-weight: 600; font-size: .84rem; transition: all .2s; }
+.chips button[aria-pressed="true"], .chips button:hover { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+.items { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 900px) { .items { grid-template-columns: repeat(4, 1fr); } }
+.it { background: rgba(0,0,0,.2); border-radius: 16px; overflow: hidden; border: 0; padding: 0; text-align: left; color: var(--cream); cursor: pointer; transition: transform .3s; }
+.it:hover { transform: translateY(-5px); }
+.it .im { display: block; aspect-ratio: 1; overflow: hidden; }
+.it img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.it:hover img { transform: scale(1.08); }
+.it div { padding: 12px 14px; }
+.it b { display: block; font: 400 1.05rem "Prata"; }
+.it span { color: var(--gold); font-weight: 700; font-size: .88rem; }
+/* custom order */
+.cus { display: grid; gap: 20px; align-items: center; }
+.cus ol { display: grid; gap: 10px; counter-reset: c; }
+.cus li { counter-increment: c; display: grid; grid-template-columns: 42px 1fr; gap: 12px; align-items: center; }
+.cus li::before { content: counter(c); width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--gold); color: var(--gold); font: 400 1.1rem "Prata"; }
+.cus .im { border-radius: 18px; overflow: hidden; aspect-ratio: 4 / 3; }
+.cus .im img { width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 900px) { .cus { grid-template-columns: 1fr 1fr; } }
+/* coop */
+.coop { display: grid; gap: 20px; padding: 30px; align-items: center; margin-top: 16px; }
+.coop h2 { font: 400 clamp(36px, 5vw, 64px)/1 "Prata"; }
+.coop .box { background: rgba(0,0,0,.25); border-radius: 14px; padding: 18px; margin: 16px 0; max-width: 52ch; }
+.coop .round { width: min(280px, 70vw); aspect-ratio: 1; border-radius: 50%; overflow: hidden; justify-self: center; border: 4px solid var(--gold); }
+.coop .round img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s; }
+.coop .round:hover img { transform: scale(1.08) rotate(2deg); }
+@media (min-width: 900px) { .coop { grid-template-columns: 1.4fr 1fr; } }
+.mapb { border-radius: 22px; overflow: hidden; margin-top: 16px; min-height: 300px; }
+.ft { padding-block: 20px 80px; font-size: .82rem; color: var(--muted); }
+.ft a { color: var(--gold); }
+dialog.mdl { background: var(--card); color: var(--cream); border-radius: 20px; }
+.mdl__t { font: 400 1.8rem "Prata"; margin-bottom: 14px; padding-right: 40px; }
+.mdl .fm input, .mdl .fm select, .mdl .fm textarea { border-color: rgba(243,228,212,.35); }
+.mdl .fm option { color: #222; }
+.mdl .btn { justify-content: center; }
+.mdl__x { color: var(--cream); }
+.pv { display: grid; gap: 12px; }
+.pv img { border-radius: 12px; aspect-ratio: 4 / 3; object-fit: cover; }
+</style>
+<script>
+  (function () {
+    var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
+    if (m) l = m[1];
+    if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
+    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    d.setAttribute('data-lang', l);
+    if (l === 'ru') d.className += ' i18n-pending';
+  })();
+</script>
+</head>
+<body>
+<div class="w">
+<header class="hd">
+  <a class="logo" href="#">Vera Orlova</a>
+  <nav class="nav"><a href="#about"><span data-t="k1">About</span></a><a href="#collections"><span data-t="k2">Collections</span></a><a href="#custom"><span data-t="k3">Custom order</span></a><a href="#contact"><span data-t="k4">Contact</span></a></nav>
+  <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="btn" type="button" data-open="#order"><span data-t="k5">Order</span></button></div>
+</header>
+
+<section class="slide hero">
+  <span class="bigw" aria-hidden="true"><span data-t="k6">Jeweller</span></span>
+  <div class="photo"><img src="../_img/je-bench.webp" srcset="../_img/je-bench-sm.webp 700w, ../_img/je-bench.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" decoding="async"></div>
+  <div class="grid">
+    <p class="left"><span data-th="k7">Rings<br>Earrings<br>Necklaces</span></p>
+    <h1 class="right"><span data-th="k8">Made<br>by hand</span></h1>
+  </div>
+  <div class="cta"><button class="btn" type="button" data-open="#order"><span data-t="k9">Order a piece</span></button><a class="btn btn--line" href="#collections"><span data-t="k10">Collections</span></a></div>
+  <div class="meta"><span>inst: vera.orlova.jewel</span><span>tg: @vera_jewel</span><span><span data-t="k11">Gold 585 / 750 · silver 925</span></span></div>
+</section>
+
+<div class="grid2" id="about">
+  <section class="slide sl rv">
+    <h2 data-t="k12">Who am I?</h2>
+    <div class="who"><img src="../_img/je-work.webp" srcset="../_img/je-work-sm.webp 700w, ../_img/je-work.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><div>
+      <p data-t="k13">My path started in an art school with graphics, and for ten years now I have been making jewellery by hand in my own workshop.</p>
+      <ul><li><span data-t="k14">rings and engagement rings</span></li><li><span data-t="k15">earrings and necklaces</span></li><li><span data-t="k16">repair and remaking</span></li><li><span data-t="k17">pieces from your old gold</span></li></ul>
+    </div></div>
+  </section>
+  <section class="slide sl rv d1">
+    <h2 data-t="k18">Stages of work</h2>
+    <ol class="st">
+      <li><i>01</i><b data-t="k19">Meeting</b><span data-t="k20">we talk about the idea and the budget</span></li>
+      <li><i>02</i><b data-t="k21">Sketch</b><span data-t="k22">drawing and 3D model in 2 days</span></li>
+      <li><i>03</i><b data-t="k23">Stones</b><span data-t="k24">choosing stones together</span></li>
+      <li><i>04</i><b data-t="k25">Casting</b><span data-t="k26">wax, casting, setting</span></li>
+      <li><i>05</i><b data-t="k27">Finishing</b><span data-t="k28">polishing and engraving</span></li>
+      <li><i>06</i><b data-t="k29">Handover</b><span data-t="k30">in a box, with a certificate</span></li>
+    </ol>
+  </section>
+</div>
+
+<section class="slide sl col" id="collections" style="margin-top:16px">
+  <div class="colh"><h2 data-t="k31">Collections</h2>
+    <div class="chips" data-filters role="group">
+      <button type="button" data-f="all" aria-pressed="true"><span data-t="k32">All</span></button>
+      <button type="button" data-f="rings" aria-pressed="false"><span data-t="k33">Rings</span></button>
+      <button type="button" data-f="necklaces" aria-pressed="false"><span data-t="k34">Necklaces &amp; earrings</span></button>
+      <button type="button" data-f="men" aria-pressed="false"><span data-t="k35">For him</span></button>
+      <button type="button" data-f="custom" aria-pressed="false"><span data-t="k36">To order</span></button>
+    </div></div>
+  <div class="items"><button class="it" type="button" data-cat="rings" data-open="#piece"><span class="im"><img src="../_img/je-blue.webp" srcset="../_img/je-blue-sm.webp 700w, ../_img/je-blue.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div><b data-t="k37">Blue sapphire ring</b><span data-t="k38">$420</span></div></button><button class="it" type="button" data-cat="rings" data-open="#piece"><span class="im"><img src="../_img/je-diamond.webp" srcset="../_img/je-diamond-sm.webp 700w, ../_img/je-diamond.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div><b data-t="k39">Cocktail ring</b><span data-t="k40">$310</span></div></button><button class="it" type="button" data-cat="rings" data-open="#piece"><span class="im"><img src="../_img/je-rings.webp" srcset="../_img/je-rings-sm.webp 700w, ../_img/je-rings.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div><b data-t="k41">Stacking set</b><span data-t="k42">$260</span></div></button><button class="it" type="button" data-cat="necklaces" data-open="#piece"><span class="im"><img src="../_img/je-necklace.webp" srcset="../_img/je-necklace-sm.webp 700w, ../_img/je-necklace.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div><b data-t="k43">Festive necklace</b><span data-t="k44">$640</span></div></button><button class="it" type="button" data-cat="men" data-open="#piece"><span class="im"><img src="../_img/je-silver.webp" srcset="../_img/je-silver-sm.webp 700w, ../_img/je-silver.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div><b data-t="k45">Silver signet</b><span data-t="k46">$180</span></div></button><button class="it" type="button" data-cat="custom" data-open="#piece"><span class="im"><img src="../_img/je-work.webp" srcset="../_img/je-work-sm.webp 700w, ../_img/je-work.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div><b data-t="k47">Engagement ring to order</b><span data-t="k48">from $500</span></div></button><button class="it" type="button" data-cat="custom" data-open="#piece"><span class="im"><img src="../_img/je-bench.webp" srcset="../_img/je-bench-sm.webp 700w, ../_img/je-bench.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div><b data-t="k49">Repair and resizing</b><span data-t="k50">from $30</span></div></button><button class="it" type="button" data-cat="necklaces" data-open="#piece"><span class="im"><img src="../_img/je-diamond.webp" srcset="../_img/je-diamond-sm.webp 700w, ../_img/je-diamond.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span><div><b data-t="k51">Earrings to the ring</b><span data-t="k52">$290</span></div></button></div>
+</section>
+
+<section class="slide sl" id="custom" style="margin-top:16px"><div class="cus">
+  <div><h2 data-t="k53">Made to order</h2>
+    <ol>
+      <li><span data-t="k54">Send a photo or a reference of what you like</span></li>
+      <li><span data-t="k55">Get a sketch and a price within 2 days</span></li>
+      <li><span data-t="k56">Pay 30% and the piece is ready in 3 weeks</span></li>
+    </ol>
+    <p style="margin-top:18px"><button class="btn" type="button" data-open="#order"><span data-t="k57">Start an order</span></button></p></div>
+  <div class="im"><img src="../_img/je-silver.webp" srcset="../_img/je-silver-sm.webp 700w, ../_img/je-silver.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></div>
+</div></section>
+
+<section class="slide coop" id="contact">
+  <div><h2 data-t="k58">Cooperation</h2>
+    <div class="box"><p data-t="k59">Want a piece nobody else has, or to remake an old one? Write to me and I will make jewellery that becomes a family story.</p></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="button" data-open="#order"><span data-t="k60">Write to Vera</span></button><a class="btn btn--line" href="#collections"><span data-t="k61">See pieces</span></a></div>
+  </div>
+  <div class="round"><img src="../_img/je-diamond.webp" srcset="../_img/je-diamond-sm.webp 700w, ../_img/je-diamond.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"></div>
+</section>
+<div class="mapb"><iframe class="map-frame" src="https://maps.google.com/maps?q=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A1%D1%82%D0%BE%D0%BB%D0%B5%D1%88%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe></div>
+<footer class="ft"><span data-th="k62">Site by <a href="https://github.com/dmitrii-mazurkevich">Dmitrii Mazurkevich</a>.</span></footer>
+</div>
+
+<dialog class="mdl " id="order" aria-labelledby="order-t">
+  <div class="mdl__in">
+    <button class="mdl__x" type="button" data-close aria-label="Close" data-ta="aria-label:k63">×</button>
+    <h2 class="mdl__t" id="order-t"><span data-t="k64">Order jewellery</span></h2>
+    <form class="fm" data-form>
+      <div data-hide-sent class="fm">
+        <label><span><span data-t="k65">Phone or messenger</span> *</span><input name="phone" autocomplete="tel" required></label>
+        <label><span><span data-t="k66">Service</span> <small><span data-t="k67">optional</span></small></span><select name="service"><option value="0" data-t="k68">Ring</option><option value="1" data-t="k69">Earrings</option><option value="2" data-t="k70">Necklace</option><option value="3" data-t="k71">Repair or remake</option></select></label>
+        <label><span><span data-t="k72">Comment</span> <small><span data-t="k73">optional</span></small></span><textarea name="msg" placeholder="A couple of words about the task" data-ta="placeholder:k74"></textarea></label>
+        <button class="btn" type="submit"><span data-t="k75">Send request</span></button>
+      </div>
+      <p data-ok hidden><span data-t="k76">Thank you! We will call you back within 15 minutes.</span></p>
+    </form>
+  </div>
+</dialog>
+<dialog class="mdl" id="piece" aria-label="Piece"><div class="mdl__in"><button class="mdl__x" type="button" data-close aria-label="Close">×</button><h2 class="mdl__t" data-t="k77">Every piece is made once</h2><div class="pv"><img src="../_img/je-rings.webp" srcset="../_img/je-rings-sm.webp 700w, ../_img/je-rings.webp 1400w" sizes="(min-width: 900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><p data-t="k78">Gold 585, natural stones, a certificate and a lifetime of free cleaning. The size is adjusted for free within a month.</p><button class="btn" type="button" data-close data-open="#order"><span data-t="k79">Order like this</span></button></div></div></dialog>
+<a class="pf-back" href="https://github.com/dmitrii-mazurkevich"><span data-t="k81">← Portfolio</span></a>
+<script>window.TPL_RU = {"k1":"Обо мне","k2":"Коллекции","k3":"На заказ","k4":"Контакты","k5":"Заказать","k6":"Ювелир","k7":"Кольца<br>Серьги<br>Колье","k8":"Ручная<br>работа","k9":"Заказать украшение","k10":"Коллекции","k11":"Золото 585 / 750 · серебро 925","k12":"Кто я?","k13":"Мой путь начался в художественной школе с графики, а последние десять лет я делаю украшения руками в своей мастерской.","k14":"кольца и помолвочные кольца","k15":"серьги и колье","k16":"ремонт и переделка","k17":"изделия из вашего старого золота","k18":"Этапы работы","k19":"Знакомство","k20":"обсуждаем идею и бюджет","k21":"Эскиз","k22":"рисунок и 3D-модель за 2 дня","k23":"Камни","k24":"выбираем камни вместе","k25":"Литьё","k26":"воск, литьё, закрепка","k27":"Полировка","k28":"полировка и гравировка","k29":"Передача","k30":"в футляре, с сертификатом","k31":"Коллекции","k32":"Все","k33":"Кольца","k34":"Колье и серьги","k35":"Мужское","k36":"На заказ","k37":"Кольцо с синим сапфиром","k38":"36 000 ₽","k39":"Коктейльное кольцо","k40":"27 000 ₽","k41":"Набор колец","k42":"22 000 ₽","k43":"Праздничное колье","k44":"55 000 ₽","k45":"Серебряная печатка","k46":"15 500 ₽","k47":"Помолвочное кольцо на заказ","k48":"от 45 000 ₽","k49":"Ремонт и изменение размера","k50":"от 2 500 ₽","k51":"Серьги к кольцу","k52":"25 000 ₽","k53":"Индивидуальный заказ","k54":"Пришлите фото или пример того, что нравится","k55":"Получите эскиз и цену в течение 2 дней","k56":"Внесите 30%, и через 3 недели украшение готово","k57":"Начать заказ","k58":"Сотрудничество","k59":"Хотите украшение, которого нет ни у кого, или переделать старое? Напишите мне, и я сделаю вещь, которая станет семейной историей.","k60":"Написать Вере","k61":"Смотреть изделия","k62":"Сайт сделал <a href=\"https://github.com/dmitrii-mazurkevich\">Дмитрий Мазуркевич</a>.","k63":"Закрыть","k64":"Заказать украшение","k65":"Телефон или мессенджер","k66":"Услуга","k67":"необязательно","k68":"Кольцо","k69":"Серьги","k70":"Колье","k71":"Ремонт или переделка","k72":"Комментарий","k73":"необязательно","k74":"Пара слов о задаче","k75":"Отправить заявку","k76":"Спасибо! Перезвоним в течение 15 минут.","k77":"Каждое украшение в одном экземпляре","k78":"Золото 585, натуральные камни, сертификат и бесплатная чистка навсегда. Размер подгоняем бесплатно в течение месяца.","k79":"Хочу похожее","k80":"Вера Орлова - украшения ручной работы","k81":"← Портфолио"};</script>
+<script src="../_kit/kit.js" defer></script>
+</body>
+</html>
