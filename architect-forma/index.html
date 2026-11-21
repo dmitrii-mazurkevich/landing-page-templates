@@ -129,7 +129,7 @@ dialog.lb p { color: #fff; text-align: center; margin-top: 10px; }
     var d = document.documentElement, l = null, m = location.search.match(/[?&]lang=(en|ru)/);
     if (m) l = m[1];
     if (!l) { try { l = localStorage.getItem('tpl-lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'ru') l = /^ru/i.test(navigator.language || '') ? 'ru' : 'en';
+    if (l !== 'en' && l !== 'ru') l = 'en';
     d.setAttribute('data-lang', l);
     if (l === 'ru') d.className += ' i18n-pending';
   })();
